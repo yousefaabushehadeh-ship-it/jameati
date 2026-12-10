@@ -63,7 +63,7 @@ function Header() {
           <NavLink className="nav-link" to="/universities">الجامعات</NavLink>
           <NavLink className="nav-link" to="/organizations">المؤسسات</NavLink>
           <Dropdown label="أدوات المسار" items={TOOLS_MENU} />
-          <Link to="/membership" className="btn btn-gold btn-pill"><Icon name="crown" size={16} /> جامعتي+</Link>
+          <Link to="/membership" className="btn btn-gold btn-pill"><Icon name="crown" size={16} /> الاشتراك والتقديم</Link>
         </nav>
         <div className="header-actions">
           <Link to="/opportunities" className="icon-btn" aria-label="بحث"><Icon name="search" /></Link>
@@ -126,7 +126,7 @@ function Footer() {
   const cols = [
     ['اكتشف', [['/opportunities', 'كل الفرص'], ['/opportunities?category=منح دراسية', 'المنح الدراسية'], ['/opportunities?category=تدريب', 'تدريب'], ['/courses', 'الدورات'], ['/jobs', 'الوظائف'], ['/articles', 'المقالات']]],
     ['الأدلة', [['/universities', 'الجامعات'], ['/organizations', 'المؤسسات'], ['/specialities', 'التخصصات']]],
-    ['أدواتك', [['/membership', 'عضوية جامعتي+'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
+    ['أدواتك', [['/membership', 'الاشتراك السنوي وتقديم المنح'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
     ['جامعتي', [['/about', 'من نحن'], ['/contact', 'تواصل معنا'], ['/contact', 'الأسئلة الشائعة']]],
   ];
   return (

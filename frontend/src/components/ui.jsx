@@ -1,6 +1,6 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
-import { FUNDING, STATUS, deadlineText, CATALOG, num } from '../lib/format';
+import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num } from '../lib/format';
 import Icon from './Icon';
 
 export const Loading = () => <div className="loading"><span className="spinner" /> جاري التحميل…</div>;
@@ -53,7 +53,7 @@ export function OpportunityCard({ o }) {
   const st = STATUS[o.status] || STATUS.UNKNOWN;
   const to = `/opportunities/${o.slug}`;
   return (
-    <article className="card item-card">
+    <article className={`card item-card ${isClosed(o) ? 'item-closed' : ''}`}>
       <Link to={to} className="stretched" aria-label={o.title} />
       <Media image={o.coverImage} icon="cap" locked={o.accessLocked} chip={o.category} brand
         extra={!o.accessLocked && <span className={`media-status st-${st.tone}`}>{st.label}</span>} />
@@ -152,14 +152,14 @@ export function MembershipBanner({ free }) {
   return (
     <div className="member-banner">
       <div>
-        <span className="pill-ghost"><Icon name="crown" size={15} /> عضوية جامعتي+</span>
-        <h3>{free ? `استكشف ${num(free)} اختيارات مجانية، وافتح الباقي بعضوية واحدة` : 'افتح كل المحتوى بعضوية واحدة'}</h3>
+        <span className="pill-ghost"><Icon name="crown" size={15} /> جامعتي+</span>
+        <h3>المنح مجانية للكل، وإذا بدك إحنا منقدّم معك</h3>
         <div className="member-banner-meta">
-          <span><Icon name="check" size={16} /> اختيارات متاحة مجانًا</span>
-          <span><Icon name="lock" size={16} /> المحتوى الكامل والمصادر للأعضاء</span>
+          <span><Icon name="check" size={16} /> الاشتراك السنوي 25 د.أ: استشارة ودورات وأدلة</span>
+          <span><Icon name="cap" size={16} /> تقديم المنحة 150 د.أ: نقدّم معك لآخر لحظة</span>
         </div>
       </div>
-      <Link to="/membership" className="btn btn-white btn-lg">اختر باقتك وشاهد الكل <Icon name="arrow" size={16} /></Link>
+      <Link to="/membership" className="btn btn-white btn-lg">شوف الخيارين <Icon name="arrow" size={16} /></Link>
     </div>
   );
 }
