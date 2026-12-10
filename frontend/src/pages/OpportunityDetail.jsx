@@ -7,6 +7,7 @@ import { Badge, BrandMark, ErrorBox, Loading, LockedNotice } from '../components
 import { FUNDING, STATUS, date, deadlineText, isClosed } from '../lib/format';
 import AiChat from '../components/AiChat';
 import Roadmap from '../components/Roadmap';
+import ApplyWithUs from '../components/ApplyWithUs';
 
 export default function OpportunityDetail() {
   const { slug } = useParams();
@@ -67,10 +68,11 @@ export default function OpportunityDetail() {
             {o.nationalities?.length > 0 && (<><dt>الجنسيات</dt><dd>{o.nationalities.join('، ')}</dd></>)}
             {o.lastVerifiedAt && (<><dt>آخر تحقق</dt><dd>{date(o.lastVerifiedAt)}</dd></>)}
           </dl>
+          {!isClosed(o) && <ApplyWithUs o={o} />}
           {isClosed(o) ? (
             <div className="alert alert-closed">التقديم على هالمنحة مغلق، انتهى آخر موعد.</div>
           ) : (o.applyUrl || o.officialUrl) && (
-            <a className="btn btn-primary btn-block" href={o.applyUrl || o.officialUrl} target="_blank" rel="noreferrer">التقديم من الموقع الرسمي ↗</a>
+            <a className="btn btn-outline btn-block" href={o.applyUrl || o.officialUrl} target="_blank" rel="noreferrer">أو قدّم بنفسك من الموقع الرسمي ↗</a>
           )}
           {user ? (
             <>
@@ -81,13 +83,6 @@ export default function OpportunityDetail() {
             <Link className="btn btn-outline btn-block" to="/login" state={{ from: `/opportunities/${slug}` }}>سجّل دخول عشان تحفظها</Link>
           )}
           {msg && <p className="muted small">{msg}</p>}
-          {!isClosed(o) && (
-            <div className="service-box">
-              <strong>بدك تقدّم؟</strong>
-              <p className="muted small">استشارة مع فريق جامعتي، مراجعة أوراقك، والتقديم معك لحد ما يوصل طلبك.</p>
-              <Link className="btn btn-navy btn-block" to="/membership?plan=CONSULTATION">الاستشارة والتقديم (مدفوعة)</Link>
-            </div>
-          )}
           {o.sourceUrl && <p className="small muted">المصدر: <a href={o.sourceUrl} target="_blank" rel="noreferrer">{o.sourceName || 'الموقع الرسمي'}</a></p>}
         </aside>
       </div>

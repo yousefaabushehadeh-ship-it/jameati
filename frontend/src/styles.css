@@ -458,3 +458,24 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .draft-roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .75rem; margin: .75rem 0; }
 .draft-roadmap label { display: grid; gap: .3rem; font-size: .85rem; font-weight: 700; }
 .draft-roadmap textarea { font: inherit; padding: .5rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+
+/* زر "قدّم معنا" ونافذة التوضيح قبل الدفع */
+.apply-box { margin: 1rem 0; padding: 1.1rem; border-radius: 16px; background: #fff8e6; border: 1px solid #f6dc9a; display: grid; gap: .5rem; }
+.apply-box strong { display: flex; align-items: center; gap: .4rem; color: var(--navy); }
+.apply-box p { margin: 0; }
+.link-btn { background: none; border: 0; padding: 0; color: var(--sky-dark); font: inherit; font-weight: 700; cursor: pointer; }
+.link-btn:hover { text-decoration: underline; }
+.modal-back { position: fixed; inset: 0; background: rgba(11, 43, 99, .55); display: grid; place-items: center; padding: 1rem; z-index: 100; }
+.modal { position: relative; background: #fff; border-radius: 24px; padding: 1.8rem; width: min(520px, 100%); max-height: 92vh; overflow: auto; box-shadow: var(--shadow-hover); }
+.modal h2 { margin: .3rem 0 .6rem; font-size: 1.35rem; }
+.modal-x { position: absolute; inset-inline-end: 1rem; top: .8rem; background: none; border: 0; font-size: 1.8rem; line-height: 1; color: var(--muted); cursor: pointer; }
+.modal-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .55rem; }
+.modal-list li { display: flex; gap: .5rem; align-items: flex-start; }
+.modal-list svg { color: var(--green); flex: 0 0 auto; margin-top: .15rem; }
+.modal-check { display: flex; gap: .5rem; align-items: center; font-weight: 700; margin: .9rem 0; cursor: pointer; }
+.modal-check input { width: 18px; height: 18px; }
+.modal-foot { display: block; margin: .9rem 0 0; text-align: center; }
+.btn.disabled { opacity: .45; pointer-events: auto; cursor: not-allowed; box-shadow: none; }
+.modal .alert-warn, .checkout-summary .alert-warn { flex-wrap: nowrap; align-items: flex-start; }
+.modal .alert-warn svg, .checkout-summary .alert-warn svg { flex: 0 0 auto; margin-top: .2rem; }
+.checkout-summary .alert-warn { font-weight: 500; }

@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom';
 import Icon from './Icon';
+import ApplyWithUs from './ApplyWithUs';
 import { date, isClosed } from '../lib/format';
 
 // أوراق بتنطلب عادةً حسب نوع الفرصة، بتطلع لما الأدمن ما يكون معبّي الأوراق الخاصة بالمنحة
@@ -67,10 +67,10 @@ export default function Roadmap({ o }) {
         </p>
       ),
     },
-    {
+    ...(closed ? [] : [{
       icon: 'cap', title: 'بدك حدا يمشي معك؟',
-      body: <p>فريق جامعتي بيراجع أوراقك وبيقدّم معك خطوة بخطوة. <Link to="/membership?plan=CONSULTATION">الاستشارة والتقديم ←</Link></p>,
-    },
+      body: <p>فريق جامعتي بيقدّملك المنحة بأدق التفاصيل وبيضل معك لآخر لحظة. <ApplyWithUs o={o} compact /></p>,
+    }]),
   ];
 
   return (

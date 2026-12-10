@@ -45,7 +45,7 @@ export default function Opportunities() {
             {Object.entries(STATUS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
           </select>
         </div>
-        {res.items.some((i) => i.accessLocked) && <MembershipBanner free={free} />}
+        <MembershipBanner free={free} />
         <div className="list-toolbar"><span className="muted">عرض {num(res.items.length)} من {num(res.total)} نتيجة</span></div>
         {res.error && <ErrorBox error={res.error} onRetry={res.reload} />}
         {!res.loading && !res.error && res.items.length === 0 && <Empty />}
