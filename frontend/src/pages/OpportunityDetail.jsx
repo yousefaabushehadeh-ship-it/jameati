@@ -4,7 +4,7 @@ import { get, post, del } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
 import { useAuth } from '../lib/auth';
 import { Badge, BrandMark, ErrorBox, Loading, LockedNotice } from '../components/ui';
-import { FUNDING, STATUS, date, deadlineText, isClosed } from '../lib/format';
+import { FUNDING, STATUS, date, deadlineText, isClosed, nationalitiesText } from '../lib/format';
 import AiChat from '../components/AiChat';
 import Roadmap from '../components/Roadmap';
 import ApplyWithUs from '../components/ApplyWithUs';
@@ -65,7 +65,7 @@ export default function OpportunityDetail() {
             <dt>الدولة</dt><dd>{o.country}</dd>
             <dt>آخر موعد</dt><dd>{deadlineText(o)}{o.daysRemaining > 0 && !o.alwaysOpen ? ` (باقي ${o.daysRemaining} يوم)` : ''}</dd>
             {o.degreeLevels?.length > 0 && (<><dt>المراحل</dt><dd>{o.degreeLevels.join('، ')}</dd></>)}
-            {o.nationalities?.length > 0 && (<><dt>الجنسيات</dt><dd>{o.nationalities.join('، ')}</dd></>)}
+            {o.nationalities?.length > 0 && (<><dt>الجنسيات</dt><dd>{nationalitiesText(o.nationalities)}</dd></>)}
             {o.lastVerifiedAt && (<><dt>آخر تحقق</dt><dd>{date(o.lastVerifiedAt)}</dd></>)}
           </dl>
           {!isClosed(o) && <ApplyWithUs o={o} />}

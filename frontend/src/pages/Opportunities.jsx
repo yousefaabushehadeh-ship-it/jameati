@@ -3,7 +3,7 @@ import { get, qs } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
 import { usePaged } from '../lib/usePaged';
 import { Chips, Empty, ErrorBox, Loading, MembershipBanner, OpportunityCard, PageHero } from '../components/ui';
-import { FUNDING, STATUS, num } from '../lib/format';
+import { ARAB_COUNTRIES, FUNDING, STATUS, num } from '../lib/format';
 
 export default function Opportunities() {
   const [params, setParams] = useSearchParams();
@@ -11,7 +11,7 @@ export default function Opportunities() {
 
   const cats = useFetch(() => get('/public/settings?namespace=categories'));
   const res = usePaged(
-    (page) => get(`/public/opportunities${qs({ q: f.q, category: f.category, funding: f.funding, status: f.status, page, size: 12 })}`),
+    (page) => get(`/public/opportunities${qs({ q: f.q, category: f.category, funding: f.funding, status: f.status, nationality: f.nationality, page, size: 12 })}`),
     [params.toString()]
   );
   const set = (k, v) => {
@@ -43,6 +43,10 @@ export default function Opportunities() {
           <select className="select-pill" value={f.status || ''} onChange={(e) => set('status', e.target.value)}>
             <option value="">كل الحالات</option>
             {Object.entries(STATUS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
+          </select>
+          <select className="select-pill" value={f.nationality || ''} onChange={(e) => set('nationality', e.target.value)} aria-label="جنسيتك">
+            <option value="">كل الجنسيات</option>
+            {ARAB_COUNTRIES.map((c) => <option key={c} value={c}>متاحة لجنسية: {c}</option>)}
           </select>
         </div>
         <MembershipBanner free={free} />

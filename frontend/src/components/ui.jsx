@@ -1,6 +1,6 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
-import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num } from '../lib/format';
+import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num, restrictedTo } from '../lib/format';
 import Icon from './Icon';
 
 export const Loading = () => <div className="loading"><span className="spinner" /> جاري التحميل…</div>;
@@ -65,6 +65,7 @@ export function OpportunityCard({ o }) {
             <div className="card-meta">
               {o.funding && <span><Icon name="check" size={15} /> {FUNDING[o.funding]}</span>}
               <span><Icon name="calendar" size={15} /> {deadlineText(o)}</span>
+              {restrictedTo(o.nationalities) && <span className="nat-chip">{restrictedTo(o.nationalities)}</span>}
             </div>
             <div className="card-foot">
               <span className="muted-xs"><Icon name="pin" size={15} /> {o.country || 'عالمي'}</span>

@@ -16,7 +16,11 @@ class OpportunitySearchIntegrationTest {
   @Autowired OpportunityRepository opportunities;
 
   private Opportunity save(String slug, String category, String country, FundingType funding, String degree, String speciality) {
+    return save(slug, category, country, funding, degree, speciality, Set.of());
+  }
+  private Opportunity save(String slug, String category, String country, FundingType funding, String degree, String speciality, Set<String> nationalities) {
     var o = new Opportunity();
+    o.setNationalities(new java.util.HashSet<>(nationalities));
     o.setSlug("search-" + slug);
     o.setTitle(slug);
     o.setShortDescription("opportunity");
@@ -25,8 +29,8 @@ class OpportunitySearchIntegrationTest {
     o.setOrganization("test organization");
     o.setCountry(country);
     o.setFunding(funding);
-    o.setDegreeLevels(Set.of(degree));
-    o.setSpecialities(Set.of(speciality));
+    o.setDegreeLevels(new java.util.HashSet<>(Set.of(degree)));
+    o.setSpecialities(new java.util.HashSet<>(Set.of(speciality)));
     o.setPublished(true);
     return opportunities.save(o);
   }
@@ -62,5 +66,16 @@ class OpportunitySearchIntegrationTest {
     var page=opportunities.findAll(OpportunitySpecifications.publicFilter(new Filter("منح في تركيا",null,"الأردن",null,null,null,null,null),14),PageRequest.of(0,1));
     assertThat(page.getContent()).extracting(Opportunity::getSlug).contains("search-jordan-scholarship").doesNotContain("search-turkey-scholarship");
     assertThat(page.getSize()).isEqualTo(1);
+  }
+
+  @Test void nationalityFilterHidesOnlyScholarshipsRestrictedToOtherCountries() {
+    save("all-nat","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("ALL"));
+    save("vague-nat","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("وفق شروط المنحة"));
+    save("no-nat","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة");
+    save("jordan-only","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("الأردن","فلسطين"));
+    save("egypt-only","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("مصر"));
+    var page=opportunities.findAll(OpportunitySpecifications.publicFilter(new Filter(null,null,null,null,"الأردن",null,null,null),14),PageRequest.of(0,20));
+    assertThat(page.getContent()).extracting(Opportunity::getSlug)
+        .contains("search-all-nat","search-vague-nat","search-no-nat","search-jordan-only").doesNotContain("search-egypt-only");
   }
 }

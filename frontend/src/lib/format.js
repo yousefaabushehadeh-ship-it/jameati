@@ -81,3 +81,25 @@ export function deadlineText(o) {
   if (o.deadline) return date(o.deadline);
   return o.deadlineText || 'غير محدد';
 }
+
+// الجنسيات: نخزّنها بأسماء الدول بالعربي (زي حقل "الجنسية" بملف الطالب)، و'ALL' = كل الجنسيات.
+export const ARAB_COUNTRIES = [
+  'الأردن', 'فلسطين', 'سوريا', 'لبنان', 'العراق', 'مصر', 'السعودية', 'الإمارات', 'الكويت', 'قطر',
+  'البحرين', 'عُمان', 'اليمن', 'ليبيا', 'تونس', 'الجزائر', 'المغرب', 'موريتانيا', 'السودان',
+  'الصومال', 'جيبوتي', 'جزر القمر',
+];
+
+export const isAllNationalities = (list) => !list?.length || list.some((n) => n === 'ALL' || n === 'جميع الجنسيات');
+
+export function nationalitiesText(list) {
+  if (!list?.length) return '';
+  return list.map((n) => (n === 'ALL' ? 'كل الجنسيات' : n)).join('، ');
+}
+
+// لو المنحة مخصصة لجنسيات عربية محددة، بنرجّع نص قصير للبطاقة (مثلًا "للأردنيين وغيرهم").
+export function restrictedTo(list) {
+  if (isAllNationalities(list)) return '';
+  const arab = list.filter((n) => ARAB_COUNTRIES.includes(n));
+  if (!arab.length) return '';
+  return arab.length <= 2 ? `لـ: ${arab.join(' و')}` : `لـ: ${arab.slice(0, 2).join('، ')} +${arab.length - 2}`;
+}
