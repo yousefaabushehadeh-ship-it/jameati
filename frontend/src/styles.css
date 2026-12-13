@@ -91,8 +91,22 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .announce { background: var(--navy); color: #fff; text-align: center; font-size: .82rem; font-weight: 600; padding: .5rem 16px; border-bottom: 1px solid rgba(255, 255, 255, .08); }
 .header { background: var(--navy); position: sticky; top: 0; z-index: 30; box-shadow: 0 4px 20px rgba(11, 43, 99, .18); }
 .header-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 78px; }
-.brand img { height: 58px; width: auto; }
+.brand { flex-shrink: 0; display: flex; align-items: center; }
+.brand img { height: 58px; width: auto; max-width: none; aspect-ratio: 606 / 243; object-fit: contain; }
 .nav { display: flex; align-items: center; gap: .15rem; flex: 1; }
+.header .container { width: min(1340px, 100% - 32px); }
+@media (max-width: 1380px) and (min-width: 1101px) {
+  .header-inner { gap: .75rem; }
+  .brand img { height: 50px; }
+  .nav-link { padding: .5rem .45rem; font-size: .88rem; }
+  .header-actions { gap: .4rem; }
+  .header-actions .btn { padding-inline: 1rem; }
+}
+@media (max-width: 1300px) and (min-width: 1101px) {
+  .brand img { height: 44px; }
+  .nav-link { padding-inline: .35rem; font-size: .85rem; }
+  .header-actions .btn { padding-inline: .8rem; font-size: .85rem; }
+}
 .nav-link {
   color: #fff; font-weight: 700; font-size: .93rem; padding: .5rem .65rem; border-radius: 10px;
   display: inline-flex; align-items: center; gap: .25rem; background: none; border: 0; cursor: pointer; transition: color .15s; white-space: nowrap;
@@ -320,7 +334,7 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .newsletter-ok { color: #86efac; margin: 0; font-weight: 700; }
 .newsletter-err { color: #fda4af; font-size: .85rem; width: 100%; }
 .footer-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 2rem; padding: 2.6rem 0; margin-top: 2.6rem; border-top: 1px solid rgba(255, 255, 255, .1); }
-.footer-about img { height: 64px; width: auto; margin-bottom: 1rem; }
+.footer-about img { height: 64px; width: auto; max-width: none; margin-bottom: 1rem; }
 .footer-about p { font-size: .92rem; line-height: 1.9; }
 .footer-about .link-sky { color: var(--sky); }
 .socials { display: flex; gap: .55rem; margin-top: 1.2rem; }
