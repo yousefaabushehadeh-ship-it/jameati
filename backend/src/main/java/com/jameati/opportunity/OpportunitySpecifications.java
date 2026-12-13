@@ -8,6 +8,23 @@ import org.springframework.data.jpa.domain.Specification;
 
 public final class OpportunitySpecifications {
   private OpportunitySpecifications() {}
+  // أسماء الدول اللي بنستخدمها كقيود جنسية فعلية. أي قيمة ثانية (ALL، "وفق شروط المنحة"...) ما بتعتبر قيد.
+  public static final Set<String> RESTRICTING_COUNTRIES=Set.of(
+      "الأردن","فلسطين","سوريا","لبنان","العراق","مصر","السعودية","الإمارات","الكويت","قطر","البحرين","عُمان","عمان",
+      "اليمن","ليبيا","تونس","الجزائر","المغرب","موريتانيا","السودان","الصومال","جيبوتي","جزر القمر",
+      "إيطاليا","السويد","فرنسا","البرتغال","النرويج","فنلندا","ألمانيا","بلجيكا","أيرلندا","مالطا");
+  /** المنحة بتظهر لجنسية معينة إلا إذا كانت مخصصة لدول محددة ومش من ضمنها هاي الجنسية. */
+  private static Predicate openToNationality(Root<Opportunity> root, CriteriaQuery<?> q, CriteriaBuilder cb, String nationality){
+    Subquery<Long> other=q.subquery(Long.class);
+    Root<Opportunity> o=other.from(Opportunity.class);
+    Join<Opportunity,String> n=o.join("nationalities");
+    other.select(o.get("id")).where(cb.equal(o.get("id"),root.get("id")),n.in(RESTRICTING_COUNTRIES),cb.notEqual(n,nationality));
+    Subquery<Long> mine=q.subquery(Long.class);
+    Root<Opportunity> m=mine.from(Opportunity.class);
+    Join<Opportunity,String> mn=m.join("nationalities");
+    mine.select(m.get("id")).where(cb.equal(m.get("id"),root.get("id")),cb.equal(mn,nationality));
+    return cb.or(cb.exists(mine),cb.not(cb.exists(other)));
+  }
   private static boolean has(String s){return s!=null&&!s.isBlank();}
   private static Expression<String> normalized(CriteriaBuilder cb, Expression<String> value) {
     Expression<String> result = cb.lower(value);
@@ -58,7 +75,7 @@ public final class OpportunitySpecifications {
     if(has(selectedCategory))p=cb.and(p,category(cb,root.get("category"),selectedCategory));
     if(selectedFunding!=null)p=cb.and(p,cb.equal(root.get("funding"),selectedFunding));
     if(has(f.speciality())){Join<Opportunity,String> j=root.join("specialities");p=cb.and(p,cb.equal(j,f.speciality()));q.distinct(true);}
-    if(has(f.nationality())){Join<Opportunity,String> j=root.join("nationalities");p=cb.and(p,cb.or(cb.equal(j,f.nationality()),cb.equal(j,"ALL")));q.distinct(true);}
+    if(has(f.nationality()))p=cb.and(p,openToNationality(root,q,cb,f.nationality().trim()));
     if(has(selectedDegree)){Join<Opportunity,String> j=root.join("degreeLevels");p=cb.and(p,contains(cb,j,selectedDegree));q.distinct(true);}
     if(intent.remote())p=cb.and(p,cb.or(any(cb,root.get("country"),"عن بعد","remote"),any(cb,root.get("title"),"عن بعد","remote"),any(cb,root.get("shortDescription"),"عن بعد","remote")));
     List<Predicate> flexible=new ArrayList<>();

@@ -1,6 +1,6 @@
 import Icon from './Icon';
 import ApplyWithUs from './ApplyWithUs';
-import { date, isClosed } from '../lib/format';
+import { date, isClosed, nationalitiesText } from '../lib/format';
 
 // أوراق بتنطلب عادةً حسب نوع الفرصة، بتطلع لما الأدمن ما يكون معبّي الأوراق الخاصة بالمنحة
 const COMMON_DOCS = {
@@ -34,7 +34,7 @@ export default function Roadmap({ o }) {
   const reqs = [
     ...lines(o.requirements),
     ...(o.degreeLevels?.length ? [`المرحلة: ${o.degreeLevels.join('، ')}`] : []),
-    ...(o.nationalities?.length ? [`الجنسيات: ${o.nationalities.join('، ')}`] : []),
+    ...(o.nationalities?.length ? [`الجنسيات: ${nationalitiesText(o.nationalities)}`] : []),
     ...(o.specialities?.length ? [`التخصصات: ${o.specialities.slice(0, 6).join('، ')}`] : []),
   ];
   if (!lines(o.requirements).length) reqs.push(...eligibilityFromDescription(o.description));

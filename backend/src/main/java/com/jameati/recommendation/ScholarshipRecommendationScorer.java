@@ -39,6 +39,7 @@ public class ScholarshipRecommendationScorer implements RecommendationScorer {
         ScoringSupport.factor("nationality", 20,
             candidate.nationalities().isEmpty()
                 || ScoringSupport.containsIgnoreCase(candidate.nationalities(), "ALL")
+                || candidate.nationalities().stream().noneMatch(com.jameati.opportunity.OpportunitySpecifications.RESTRICTING_COUNTRIES::contains)
                 || ScoringSupport.containsIgnoreCase(candidate.nationalities(), profile.getNationality()),
             "الجنسية ضمن شروط الأهلية"),
         ScoringSupport.factor("funding", 10,
