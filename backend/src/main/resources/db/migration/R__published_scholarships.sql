@@ -394,3 +394,63 @@ insert into opportunity_nationalities (opportunity_id, nationality)
 select o.id, 'ALL' from opportunities o
 where o.slug = 'nl-scholarship-netherlands-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== برنامج متطوعي الأمم المتحدة UNV (تطوع دولي مدفوع المصاريف) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'un-volunteers-talent-pool-2027',
+  'برنامج متطوعي الأمم المتحدة (UNV) للتطوع الدولي',
+  true,
+  'برنامج الأمم المتحدة للمتطوعين بيوفر مهام تطوعية حول العالم مع مخصص معيشة شهري وتأمين وتذاكر سفر. التسجيل مفتوح طول السنة عبر منصة UNV، من عمر 18 سنة.',
+  'برنامج متطوعي الأمم المتحدة (UNV) بيديره برنامج الأمم المتحدة الإنمائي، وبيرسل متطوعين لدعم وكالات الأمم المتحدة بمجالات التنمية والإغاثة والصحة والتعليم وبناء السلام، داخل بلدك أو بدولة ثانية.
+
+الفئات:
+- متطوع شباب الأمم المتحدة أو متطوع جامعي: العمر 18 لـ 26 سنة، وخبرة من 0 لـ 3 سنين.
+- متطوع متخصص: العمر 27 لـ 80 سنة، وخبرة من 3 لـ 15 سنة.
+- متطوع خبير: العمر 35 لـ 80 سنة، وخبرة 15 سنة أو أكثر.
+
+الشروط العامة:
+- دبلوم تقني عالي أو بكالوريوس أو ماجستير لأغلب المهام.
+- إتقان الإنجليزية أو الفرنسية أو الإسبانية (وحدة على الأقل).
+- الخبرة بالتطوع أو العمل بدول نامية ميزة إضافية.
+
+شو بتوفر المهمة؟
+- مخصص معيشة شهري (Volunteer Living Allowance) بيختلف حسب الدولة.
+- تأمين صحي وتأمين حياة.
+- تذاكر السفر في بداية ونهاية المهمة للمتطوعين الدوليين.
+- مدة المهمة بتختلف، وكثير منها من 6 أشهر لسنة وقابلة للتمديد.
+
+كيف تقدّم؟
+- سجّل ملفك بمنصة UNV (Global Talent Pool) وقدّم على المهام المعلنة اللي بتناسبك. التسجيل مفتوح طول السنة.
+
+انتبه: التقديم مجاني تمامًا، وأي جهة بتطلب منك رسوم باسم الأمم المتحدة احتيال.',
+  'تطوع',
+  'برنامج الأمم المتحدة للمتطوعين (UNV)',
+  'دول متعددة',
+  'FULLY_FUNDED',
+  null,
+  'مفتوح طول السنة',
+  true, false, true,
+  'https://www.unv.org/become-volunteer/volunteer-abroad/requirements',
+  'https://app.unv.org/',
+  'UNV', 'https://www.unv.org/become-volunteer/volunteer-abroad/requirements',
+  '2026-12-10 00:00:00', 'Claude', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'un-volunteers-talent-pool-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'un-volunteers-talent-pool-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, 'ALL' from opportunities o
+where o.slug = 'un-volunteers-talent-pool-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
