@@ -8,6 +8,7 @@ import { FUNDING, STATUS, date, deadlineText, isClosed } from '../lib/format';
 import AiChat from '../components/AiChat';
 import Roadmap from '../components/Roadmap';
 import ApplyWithUs from '../components/ApplyWithUs';
+import { coverFor } from '../lib/covers';
 
 export default function OpportunityDetail() {
   const { slug } = useParams();
@@ -42,7 +43,7 @@ export default function OpportunityDetail() {
   return (
     <div className="container section detail">
       <Link to="/opportunities" className="back-link">→ رجوع للفرص</Link>
-      {o.coverImage && <div className="detail-cover-wrap"><img className="detail-cover" src={o.coverImage} alt="" /><BrandMark className="brand-mark-lg" /></div>}
+      <div className="detail-cover-wrap"><img className="detail-cover" src={coverFor(o, 1600)} alt="" /><BrandMark className="brand-mark-lg" /></div>
       <div className="row-wrap">
         {o.category && <Badge tone="sky">{o.category}</Badge>}
         <Badge tone={st.tone}>{st.label}</Badge>
