@@ -454,3 +454,411 @@ insert into opportunity_nationalities (opportunity_id, nationality)
 select o.id, 'ALL' from opportunities o
 where o.slug = 'un-volunteers-talent-pool-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الحكومة الهنغارية Stipendium Hungaricum 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'stipendium-hungaricum-2027',
+  'منحة الحكومة الهنغارية Stipendium Hungaricum 2027/28',
+  true,
+  'منحة حكومية للدراسة في هنغاريا (بكالوريوس، ماجستير، دكتوراه) بإعفاء كامل من الرسوم وراتب شهري وسكن وتأمين صحي، لـ 14 دولة عربية. آخر موعد 15 كانون الثاني 2027.',
+  'منحة Stipendium Hungaricum من الحكومة الهنغارية، وبتديرها مؤسسة Tempus العامة، للدراسة بجامعات هنغاريا بالإنجليزي أو بالهنغاري.
+
+مين بقدر يقدّم؟
+- مواطنين الدول الشريكة، ومنها 14 دولة عربية: مصر، البحرين، المغرب، لبنان، فلسطين، الجزائر، العراق (ومنه إقليم كردستان)، اليمن، سوريا، ليبيا، عُمان، الأردن، الإمارات، السودان.
+- لازم الجهة المرسلة ببلدك (عادة وزارة التعليم العالي) ترشّحك، وإلا طلبك ما بينقبل.
+- مواليد قبل 1 أيلول 2009 (إلا برامج الرقص).
+- مش مسموح لحاملي الجنسية الهنغارية أو الجنسية المزدوجة.
+
+شو بتغطي؟
+- إعفاء كامل من الرسوم الدراسية.
+- راتب شهري: 43,700 فورنت للبكالوريوس والماجستير، و140,000 فورنت للدكتوراه بأول 4 فصول وبيرتفع لـ 180,000 بعدها.
+- سكن جامعي مجاني إذا متوفر، أو 40,000 فورنت شهريًا بدل سكن.
+- تأمين صحي، وتأمين إضافي لحد 65,000 فورنت بالسنة.
+- انتبه: الموقع الرسمي بقول إن هالمبالغ ما بتغطي كل مصاريف المعيشة، فلازم يكون معك مصروف إضافي.
+
+اللغة:
+- كل برنامج إله شروطه. البرامج بالإنجليزي بتطلب مستوى الجامعة المستضيفة، والبرامج بالهنغاري بتطلب لغة كافية أو سنة تحضيرية.
+
+كيف تقدّم؟
+- أونلاين عبر apply.stipendiumhungaricum.hu، وبتختار لحد برنامجين.
+- بعض الجهات المرسلة بالدول العربية إلها إجراءات أو مواعيد داخلية أبكر، فتواصل معها بكير.
+
+آخر موعد: 15 كانون الثاني 2027، الساعة 2 الظهر بتوقيت وسط أوروبا.',
+  'منح دراسية',
+  'الحكومة الهنغارية / Tempus Public Foundation',
+  'هنغاريا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  null,
+  false, false, true,
+  'https://stipendiumhungaricum.hu/',
+  'https://apply.stipendiumhungaricum.hu/',
+  'Stipendium Hungaricum', 'https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'stipendium-hungaricum-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'stipendium-hungaricum-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'البحرين' union all select 'المغرب' union all select 'لبنان' union all select 'فلسطين' union all select 'الجزائر' union all select 'العراق' union all select 'اليمن' union all select 'سوريا' union all select 'ليبيا' union all select 'عُمان' union all select 'الأردن' union all select 'الإمارات' union all select 'السودان') n
+where o.slug = 'stipendium-hungaricum-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة غيتس كامبريدج (بريطانيا) 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'gates-cambridge-2027',
+  'منحة غيتس كامبريدج للماجستير والدكتوراه في جامعة كامبريدج 2027/28',
+  true,
+  'من أقوى المنح بالعالم: ممولة بالكامل للدراسات العليا بجامعة كامبريدج لكل الجنسيات من خارج بريطانيا، بتغطي الرسوم وراتب حوالي 23 ألف جنيه بالسنة وتذاكر الطيران. آخر موعد 6 كانون الثاني 2027 (حسب التخصص).',
+  'منحة Gates Cambridge بتموّلها مؤسسة بيل وميليندا غيتس، وبتنعطى لحوالي 70 طالب كل سنة من خارج بريطانيا لدراسة أي تخصص دراسات عليا بجامعة كامبريدج.
+
+مين بقدر يقدّم؟
+- أي جنسية من خارج بريطانيا (الطلاب العرب مؤهلين).
+- مقدّم على برنامج ماجستير أو دكتوراه بدوام كامل بجامعة كامبريدج.
+- بيختاروا على أساس التميز الأكاديمي، والقيادة، والالتزام بتحسين حياة الآخرين.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة.
+- مخصص معيشة 23,152 جنيه إسترليني لـ 12 شهر (حسب أسعار 2026/27).
+- تذكرة طيران بأول الدراسة وبآخرها.
+- رسوم الفيزا ورسوم التأمين الصحي البريطاني (IHS).
+- منح إضافية حسب الحاجة (تطوير أكاديمي، أطفال، عمل ميداني).
+
+كيف تقدّم؟
+- بتقدّم على البرنامج من بوابة القبول بجامعة كامبريدج، وبتختار منحة غيتس بنفس الطلب وبتكتب الأجوبة الخاصة فيها.
+
+آخر موعد: لغير الأمريكان الموعد حسب التخصص: 8 كانون الأول 2026 (مر) أو 6 كانون الثاني 2027. تأكد من موعد تخصصك بدليل البرامج بجامعة كامبريدج. النتائج بتطلع لحد 8 آذار 2027.',
+  'منح دراسية',
+  'Gates Cambridge Trust / جامعة كامبريدج',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-01-06',
+  null,
+  false, true, true,
+  'https://www.gatescambridge.org/programme/the-scholarship/',
+  'https://www.gatescambridge.org/apply/timeline/',
+  'Gates Cambridge', 'https://www.gatescambridge.org/apply/timeline/',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'gates-cambridge-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'gates-cambridge-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'gates-cambridge-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة وايدنفيلد هوفمان بجامعة أكسفورد 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'weidenfeld-hoffmann-oxford-2027',
+  'منحة وايدنفيلد هوفمان للدراسات العليا بجامعة أكسفورد 2027/28',
+  true,
+  'منحة ممولة بالكامل بأكسفورد مع برنامج قيادة، مخصصة لدول نامية منها 19 دولة عربية: رسوم كاملة ومخصص معيشة لا يقل عن 21,805 جنيه. التقديم مع طلب القبول بموعد كانون الأول أو كانون الثاني.',
+  'منحة Weidenfeld-Hoffmann بجامعة أكسفورد بتجمع بين دراسة ماجستير (أو برامج مختارة) وبرنامج قيادة مدته سنة، لطلاب من دول نامية بدهم يرجعوا يخدموا بلادهم.
+
+مين بقدر يقدّم؟
+- مقيم بشكل اعتيادي بدولة مؤهلة. الدول العربية المؤهلة: الجزائر، البحرين، جزر القمر، جيبوتي، مصر، العراق، الأردن، الكويت، لبنان، ليبيا، موريتانيا، المغرب، عُمان، فلسطين، الصومال، السودان، سوريا، تونس، اليمن. (السعودية والإمارات وقطر مش مؤهلين.)
+- اللاجئين والنازحين بيتم النظر فيهم إذا جنسيتهم مؤهلة.
+- مقدّم على برنامج دوام كامل من حوالي 45 برنامج مؤهل (مثل MPP، MBA، BCL، MSc Economics for Development، Global Governance and Diplomacy، Migration Studies).
+- عندك نية ترجع لبلدك بعد الدراسة، وتربط تخصصك بخدمة الشأن العام ببلدك أو منطقتك.
+
+شو بتغطي؟
+- 100% من الرسوم الدراسية.
+- مخصص معيشة لا يقل عن 21,805 جنيه إسترليني.
+- برنامج قيادة لمدة سنة (نقاشات، مهارات أعمال، تدريب على التواصل).
+
+الأوراق المطلوبة:
+- طلب القبول لأكسفورد كامل، مع اختيار المنحة بقسم Oxford Scholarships.
+- نموذج Weidenfeld-Hoffmann Scholarships Statement 2027/28 مرفوع مع الطلب.
+
+آخر موعد: موعد كانون الأول أو كانون الثاني الخاص ببرنامجك (مكتوب بصفحة البرنامج). الطلبات اللي بتتأجل لموعد آذار ما بتنحسب. المقابلات أونلاين بنيسان 2027 والقرارات آخر أيار 2027.',
+  'منح دراسية',
+  'جامعة أكسفورد / Weidenfeld-Hoffmann Trust',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  null,
+  'حسب موعد البرنامج: كانون الأول 2026 أو كانون الثاني 2027',
+  false, false, true,
+  'https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme',
+  'https://www.ox.ac.uk/weidenfeld',
+  'University of Oxford', 'https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'weidenfeld-hoffmann-oxford-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'weidenfeld-hoffmann-oxford-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'البحرين' union all select 'جزر القمر' union all select 'جيبوتي' union all select 'مصر' union all select 'العراق' union all select 'الأردن' union all select 'الكويت' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'عُمان' union all select 'فلسطين' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن') n
+where o.slug = 'weidenfeld-hoffmann-oxford-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة كلارندون بجامعة أكسفورد 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'clarendon-oxford-2027',
+  'منحة كلارندون للماجستير والدكتوراه بجامعة أكسفورد 2027/28',
+  true,
+  'أكثر من 200 منحة جديدة كل سنة بأكسفورد لكل الجنسيات، بتغطي الرسوم ومخصص معيشة، والتقديم عليها تلقائي مع طلب القبول قبل موعد كانون الأول أو كانون الثاني.',
+  'صندوق Clarendon هو أكبر برنامج منح للدراسات العليا بجامعة أكسفورد، وبيعطي أكثر من 230 منحة جديدة كل سنة.
+
+مين بقدر يقدّم؟
+- كل الجنسيات، وما في حصص حسب البلد أو التخصص.
+- أي برنامج دراسات عليا بيعطي شهادة (ماجستير أو دكتوراه) بأكسفورد.
+- الاختيار على أساس التميز الأكاديمي والإمكانيات بكل التخصصات.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة.
+- مخصص معيشة.
+- بعض المنح بالشراكة مع الكليات أو مموّلين إلهم شروط إضافية.
+
+كيف تقدّم؟
+- ما في طلب منفصل: إذا قدّمت على برنامجك قبل موعد كانون الأول أو كانون الثاني، طلبك بيدخل تلقائيًا بالمنافسة.
+- الطلبات بموعد آذار أو بعده مش مؤهلة لمنح أكسفورد.
+
+آخر موعد: موعد كانون الأول أو كانون الثاني الخاص ببرنامجك (مكتوب بصفحة البرنامج على موقع أكسفورد). مواعيد كانون الأول بكثير من البرامج مرّت، فشوف برامج كانون الثاني.',
+  'منح دراسية',
+  'جامعة أكسفورد / Clarendon Fund',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  null,
+  'حسب موعد البرنامج: كانون الأول 2026 أو كانون الثاني 2027',
+  false, false, true,
+  'https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/about',
+  'https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/when-to-apply',
+  'University of Oxford', 'https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/about',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'clarendon-oxford-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'clarendon-oxford-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'clarendon-oxford-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== زمالة كاوست (السعودية) للماجستير والدكتوراه خريف 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'kaust-fellowship-fall-2027',
+  'زمالة جامعة الملك عبدالله كاوست للماجستير والدكتوراه خريف 2027',
+  true,
+  'زمالة ممولة بالكامل بجامعة كاوست بالسعودية: رسوم كاملة وراتب سنوي 20 ألف دولار للماجستير و25 لـ 30 ألف للدكتوراه وسكن وتأمين صحي. آخر موعد 3 كانون الثاني 2027.',
+  'جامعة الملك عبدالله للعلوم والتقنية (KAUST) بثول بالسعودية بتعطي كل طالب مقبول ببرامج الماجستير والدكتوراه زمالة KAUST Fellowship، والقيمة الكلية تقديريًا 70 لـ 80 ألف دولار بالسنة.
+
+مين بقدر يقدّم؟
+- كل الجنسيات.
+- خريجين أو طلاب بآخر سنة بتخصصات العلوم والهندسة والحوسبة (مثل علوم الحاسوب والذكاء الاصطناعي، الهندسة الكهربائية والكيميائية والميكانيكية، علوم البحار، العلوم البيولوجية).
+- ملاحظة: بعض الطلاب اللي عندهم تمويل أو كفالة خارجية ممكن ما يكونوا مؤهلين للزمالة.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة (لحد 35 ألف دولار بالسنة).
+- راتب سنوي: 20 ألف دولار للماجستير، و25 لـ 30 ألف دولار للدكتوراه حسب المؤهلات والتقدم.
+- سكن بالحرم (مشترك للعزّاب، شقة غرفتين للمتزوجين).
+- تأمين صحي للطالب وعائلته المقيمة بالحرم.
+- مصاريف الفيزا والانتقال والسفر بالبداية والرجوع بعد التخرج.
+
+كيف تقدّم؟
+- أونلاين من بوابة القبول بكاوست (admissions.kaust.edu.sa).
+
+آخر موعد: 3 كانون الثاني 2027 (الجولة الثانية لخريف 2027)، والنتائج لحد 17 آذار 2027، والدراسة بتبلّش 29 آب 2027. المواعيد مبدئية وممكن تتغيّر.',
+  'منح دراسية',
+  'جامعة الملك عبدالله للعلوم والتقنية (KAUST)',
+  'السعودية',
+  'FULLY_FUNDED',
+  '2027-01-03',
+  null,
+  false, true, true,
+  'https://admissions.kaust.edu.sa/fees-funding',
+  'https://admissions.kaust.edu.sa/how-to-apply/admission-timelines',
+  'KAUST Admissions', 'https://admissions.kaust.edu.sa/fees-funding',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'kaust-fellowship-fall-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'kaust-fellowship-fall-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'kaust-fellowship-fall-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة المعهد السويدي للمهنيين SISGP 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'si-global-professionals-2027',
+  'منحة المعهد السويدي للمهنيين (SI Scholarship for Global Professionals) 2027/28',
+  true,
+  'منحة ممولة بالكامل لماجستير في السويد لمواطني مصر والعراق والأردن والمغرب (ضمن 34 دولة): رسوم كاملة و12 ألف كرونة شهريًا ومنحة سفر. لازم تقدّم على الجامعة لحد 15 كانون الثاني 2027.',
+  'منحة المعهد السويدي (Swedish Institute) للمهنيين العالميين لدراسة ماجستير بدوام كامل بجامعة سويدية، للناس اللي عندهم خبرة عملية وقيادية وبدهم يساهموا بتنمية بلادهم.
+
+مين بقدر يقدّم؟
+- مواطني 34 دولة، منها 4 دول عربية بس: مصر، العراق، الأردن، المغرب.
+- خبرة عمل وقيادة موثّقة (التفاصيل الكاملة بشروط المنحة على موقع SI).
+- مقدّم على برنامج ماجستير مؤهل بالسويد يبلّش خريف 2027.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة (المعهد بيدفعها للجامعة مباشرة).
+- مخصص معيشة 12,000 كرونة سويدية بالشهر.
+- منحة سفر لمرة وحدة 15,000 كرونة.
+- عضوية بشبكة SI للمهنيين وبعدها شبكة خريجي السويد.
+
+خطوات التقديم:
+1. قدّم على برامج الماجستير عبر universityadmissions.se من 16 تشرين الأول 2026 لحد 15 كانون الثاني 2027.
+2. قدّم على المنحة نفسها من بوابة المعهد السويدي من 9 لـ 25 شباط 2027.
+
+النتائج: القبول الجامعي 26 آذار 2027، والمنحة 23 نيسان 2027.
+
+آخر موعد: 15 كانون الثاني 2027 لطلب الجامعة (شرط أساسي)، و25 شباط 2027 لطلب المنحة.',
+  'منح دراسية',
+  'المعهد السويدي (Swedish Institute)',
+  'السويد',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  null,
+  false, false, true,
+  'https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/',
+  'https://www.universityadmissions.se/',
+  'Karlstad University (SI scholarship page)', 'https://www.kau.se/en/si-scholarship-global-professionals',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'si-global-professionals-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'si-global-professionals-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'العراق' union all select 'الأردن' union all select 'المغرب') n
+where o.slug = 'si-global-professionals-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة قطر الكاملة للدراسات العليا خريف 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'qatar-university-graduate-scholarship-2027',
+  'منحة جامعة قطر الكاملة للماجستير والدكتوراه خريف 2027',
+  true,
+  'جامعة قطر فتحت منح الدراسات العليا لخريف 2027: للطلاب الدوليين باقة كاملة فيها إعفاء من الرسوم وراتب شهري وبدل سكن وتذاكر وتأمين صحي، لبرامج محددة. التقديم لحد 28 شباط 2027.',
+  'جامعة قطر فتحت التقديم على منح الدراسات العليا للعام 2027/2028 بثلاث فئات، والطلاب الدوليين بقدروا يقدّموا على فئة "الباقة الكاملة" بس.
+
+شو بتغطي الباقة الكاملة للطالب الدولي؟
+- إعفاء كامل من الرسوم الدراسية.
+- راتب شهري: 10,000 ريال قطري للدكتوراه، و6,000 ريال للماجستير.
+- بدل سكن 4,000 ريال شهريًا.
+- تذاكر طيران ورعاية صحية.
+
+البرامج المشمولة:
+- ماجستير: الصحة العامة، التغذية، العلوم الطبية الحيوية، الصيدلة، الحوسبة، علوم وتكنولوجيا المواد.
+- دكتوراه: العلوم الصحية، العلوم البيولوجية والبيئية، علوم الحاسوب، هندسة الحاسوب، الهندسة الكهربائية، الهندسة المدنية.
+
+الشروط:
+- قبول نهائي غير مشروط بواحد من البرامج المشمولة.
+- مقابلة شخصية بيحددها البرنامج.
+- دراسة بدوام كامل.
+
+كيف تقدّم؟
+- أونلاين من بوابة القبول بجامعة قطر (صفحة الدراسات العليا).
+
+آخر موعد: التقديم من 1 كانون الأول 2026 لحد 28 شباط 2027.',
+  'منح دراسية',
+  'جامعة قطر',
+  'قطر',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  null,
+  false, false, true,
+  'https://www.qu.edu.qa/en-us/students/admission/graduate',
+  'https://www.qu.edu.qa/en-us/students/admission/graduate',
+  'وكالة الأنباء القطرية (قنا)', 'https://qna.org.qa/en/News-Area/News/2026-12/8/qu-opens-applications-for-fall-2027-graduate-scholarships-targeting-3-categories-of-outstanding-students',
+  '2026-12-14 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'qatar-university-graduate-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'qatar-university-graduate-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'qatar-university-graduate-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
