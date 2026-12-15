@@ -74,7 +74,7 @@ class OpportunitySearchIntegrationTest {
     save("no-nat","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة");
     save("jordan-only","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("الأردن","فلسطين"));
     save("egypt-only","منح دراسية","قطر",FundingType.FULLY_FUNDED,"ماجستير","الهندسة",Set.of("مصر"));
-    var page=opportunities.findAll(OpportunitySpecifications.publicFilter(new Filter(null,null,null,null,"الأردن",null,null,null),14),PageRequest.of(0,20));
+    var page=opportunities.findAll(OpportunitySpecifications.publicFilter(new Filter(null,null,null,null,"الأردن",null,null,null),14),PageRequest.of(0,500));
     assertThat(page.getContent()).extracting(Opportunity::getSlug)
         .contains("search-all-nat","search-vague-nat","search-no-nat","search-jordan-only").doesNotContain("search-egypt-only");
   }
