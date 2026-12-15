@@ -9,3 +9,23 @@
 2026-12-14 | kaust-fellowship-fall-2027 | السعودية | ALL | https://admissions.kaust.edu.sa/fees-funding
 2026-12-14 | si-global-professionals-2027 | السويد | مصر، العراق، الأردن، المغرب | https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/
 2026-12-14 | qatar-university-graduate-scholarship-2027 | قطر | ALL | https://www.qu.edu.qa/en-us/students/admission/graduate
+2026-12-15 | uppsala-global-scholarship-2027 | السويد | ALL | https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships
+2026-12-15 | anders-wall-uppsala-africa-2027 | السويد | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships
+2026-12-15 | kth-scholarship-2027 | السويد | ALL | https://www.kth.se/en/studies/master/kth-scholarship-1.72827
+2026-12-15 | heinrich-boell-scholarship-2027 | ألمانيا | ALL | https://www.boell.de/en/applying-scholarship
+2026-12-15 | twente-uts-scholarship-2027 | هولندا | ALL | https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship
+2026-12-15 | aalto-excellence-scholarship-2027 | فنلندا | ALL | https://www.aalto.fi/en/study-at-aalto/apply-to-masters-programmes
+2026-12-15 | vu-amsterdam-fellowship-2027 | هولندا | ALL | https://vu.nl/en/education/more-about/incoming-master-scholarships?slug=vufellowship
+2026-12-15 | jj-wbgsp-world-bank-2027 | دول متعددة | ALL | https://www.worldbank.org/en/programs/scholarships/jj-wbgsp
+2026-12-15 | stanford-fisher-summer-fellows-2027 | أمريكا | ALL | https://cddrl.fsi.stanford.edu/content/dhsfapply
+2026-12-15 | liu-international-scholarship-2027 | السويد | ALL | https://liu.se/en/article/scholarships
+2026-12-15 | antwerp-master-mind-2027 | بلجيكا | ALL | https://www.uantwerpen.be/en/study/scholarships/master-mind/
+2026-12-15 | tue-amandus-lundqvist-2027 | هولندا | ALL | https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/amandus-h-lundqvist-scholarship-program/
+2026-12-15 | bristol-think-big-pg-2027 | بريطانيا | ALL | https://www.bristol.ac.uk/fees-funding/awards/think-big-postgraduate
+2026-12-15 | radboud-scholarship-2027 | هولندا | ALL | https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme
+2026-12-15 | nottingham-developing-solutions-2027 | بريطانيا | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-fees-and-finance/scholarships/masters-scholarships/dev-sol-masters.aspx
+2026-12-15 | jonkoping-university-scholarship-2027 | السويد | ALL | https://ju.se/en/study-at-ju/application-and-admission/scholarships-and-funding/scholarships-from-jonkoping-university.html
+2026-12-15 | glasgow-global-leadership-2027 | بريطانيا | ALL | https://www.gla.ac.uk/scholarships/globalleadershipscholarship/
+2026-12-15 | great-scholarships-egypt-2027 | بريطانيا | مصر | https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/egypt
+2026-12-15 | sussex-chancellors-international-2027 | بريطانيا | ALL | https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1970-Chancellor's-International-Scholarships
+2026-12-15 | exeter-excellence-pgt-2027 | بريطانيا | ALL | https://www.exeter.ac.uk/study/funding/award/?id=5911
