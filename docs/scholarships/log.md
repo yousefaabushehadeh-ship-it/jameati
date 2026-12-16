@@ -29,3 +29,23 @@
 2026-12-15 | great-scholarships-egypt-2027 | بريطانيا | مصر | https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/egypt
 2026-12-15 | sussex-chancellors-international-2027 | بريطانيا | ALL | https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1970-Chancellor's-International-Scholarships
 2026-12-15 | exeter-excellence-pgt-2027 | بريطانيا | ALL | https://www.exeter.ac.uk/study/funding/award/?id=5911
+2026-12-16 | reach-oxford-2027 | بريطانيا | الجزائر، جزر القمر، جيبوتي، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن، فلسطين | https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship
+2026-12-16 | khalifa-university-phd-2027 | الإمارات | ALL | https://www.ku.ac.ae/scholarship/phd-scholarship
+2026-12-16 | anso-cas-twas-unesco-phd-2027 | الصين | ALL | https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship
+2026-12-16 | ertegun-oxford-2027 | بريطانيا | ALL | https://www.ertegun.ox.ac.uk/scholarships
+2026-12-16 | embo-postdoctoral-fellowship-2027 | أوروبا ودول متعددة | ALL | https://embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships
+2026-12-16 | helsinki-scholarship-programme-2027 | فنلندا | ALL | https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme
+2026-12-16 | chalmers-scholarships-2027 | السويد | ALL | https://www.chalmers.se/en/education/fees-finance/Pages/scholarships.aspx
+2026-12-16 | gothenburg-axel-adler-2027 | السويد | ALL | https://gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship
+2026-12-16 | stockholm-university-scholarship-2027 | السويد | ALL | https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/scholarships
+2026-12-16 | ki-global-masters-scholarship-2027 | السويد | ALL | https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students
+2026-12-16 | slu-scholarship-2027 | السويد | ALL | https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/
+2026-12-16 | halmstad-tuition-scholarship-2027 | السويد | ALL | https://www.hh.se/scholarships
+2026-12-16 | karlstad-kau-global-2027 | السويد | ALL | https://www.kau.se/en/kau-global-scholarship
+2026-12-16 | orebro-university-scholarship-2027 | السويد | ALL | https://www.oru.se/english/study/master-students/scholarships/ORUscholarship/
+2026-12-16 | bocconi-graduate-merit-awards-2027 | إيطاليا | ALL | https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28
+2026-12-16 | bocconi-graduate-women-stem-2027 | إيطاليا | ALL | https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28
+2026-12-16 | bocconi-ai-award-2027 | إيطاليا | ALL | https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-award-artificial-intelligence-2027-2028
+2026-12-16 | tcd-global-excellence-pg-2027 | إيرلندا | ALL | https://tcd.ie/study/international/scholarships/postgraduate/gexpg.php
+2026-12-16 | sheffield-international-ug-2027 | بريطانيا | ALL | https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027
+2026-12-16 | cardiff-vc-international-ug-2027 | بريطانيا | ALL | https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug
