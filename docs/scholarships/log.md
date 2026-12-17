@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-17 | linnaeus-university-scholarship-2027 | السويد | ALL | https://lnu.se/en/education/study-at-linnaeus-university/scholarships/
+2026-12-17 | uva-amsterdam-merit-science-2027 | هولندا | ALL | https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science
+2026-12-17 | edinburgh-global-ug-maths-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics
+2026-12-17 | malardalen-university-scholarship-2027 | السويد | ALL | https://www.mdu.se/en/malardalen-university/education/international/application-and-admission/malardalen-university-scholarship-programme
+2026-12-17 | boras-tuition-scholarship-2027 | السويد | ALL | https://hb.se/en/International-Student/Fees-and-scholarships/Scholarships
+2026-12-17 | birmingham-mena-chancellors-pg-2027 | بريطانيا | الجزائر، البحرين، مصر، الأردن، الكويت، لبنان، المغرب، عُمان، قطر، السعودية، الإمارات | https://www.birmingham.ac.uk/study/scholarships-funding/middle-east-and-north-africa-postgraduate-chancellors-scholarships
+2026-12-17 | durham-inspiring-excellence-pg-2027 | بريطانيا | ALL | https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/
+2026-12-17 | westminster-serum-pathways-intl-2027 | بريطانيا | ALL | https://www.westminster.ac.uk/study/fees-and-funding/scholarships/pathways-to-excellence-in-health-and-life-sciences-programme
+2026-12-17 | bth-scholarship-2027 | السويد | ALL | https://www.bth.se/english/education/application-and-admission/scholarships
+2026-12-17 | surrey-international-excellence-ug-2027 | بريطانيا | ALL | https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-undergraduate
+2026-12-17 | manchester-global-futures-gulf-2027 | بريطانيا | السعودية، الإمارات | https://www.manchester.ac.uk/study/international/country-specific-information/united-arab-emirates/scholarships/
+2026-12-17 | federation-global-merit-2027 | أستراليا | ALL | https://www.federation.edu.au/study/scholarships/details/international/2027-global-merit-scholarship/
+2026-12-17 | nyuad-financial-aid-2027 | الإمارات | ALL | https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html
+2026-12-17 | cern-summer-student-2027 | سويسرا | ALL | https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+2026-12-17 | gavle-scholarship-2027 | السويد | ALL | https://www.hig.se/engelska/university-of-gavle/study/tuition-fees/scholarships
+2026-12-17 | sodertorn-tuition-waiver-2027 | السويد | ALL | https://www.sh.se/english/sodertorn-university/student/prospective-students/living-costs-and-scholarships
+2026-12-17 | karlstad-uddeholms-scholarship-2027 | السويد | ALL | https://www.kau.se/en/uddeholms-international-programme-scholarship
+2026-12-17 | skovde-masters-scholarship-2027 | السويد | ALL | https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/application-masters-scholarships/
+2026-12-17 | kristianstad-university-scholarship-2027 | السويد | ALL | https://www.hkr.se/en/study-at-hkr/non-exchange-student/scholarship/
+2026-12-17 | westminster-iea-ug-2027 | بريطانيا | ALL | https://www.westminster.ac.uk/study/fees-and-funding/scholarships
 2026-12-14 | stipendium-hungaricum-2027 | هنغاريا | مصر، البحرين، المغرب، لبنان، فلسطين، الجزائر، العراق، اليمن، سوريا، ليبيا، عُمان، الأردن، الإمارات، السودان | https://stipendiumhungaricum.hu/
 2026-12-14 | gates-cambridge-2027 | بريطانيا | ALL | https://www.gatescambridge.org/programme/the-scholarship/
 2026-12-14 | weidenfeld-hoffmann-oxford-2027 | بريطانيا | الجزائر، البحرين، جزر القمر، جيبوتي، مصر، العراق، الأردن، الكويت، لبنان، ليبيا، موريتانيا، المغرب، عُمان، فلسطين، الصومال، السودان، سوريا، تونس، اليمن | https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme
