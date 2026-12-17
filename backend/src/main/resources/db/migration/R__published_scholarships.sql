@@ -3113,3 +3113,1117 @@ select o.id, n.nat from opportunities o
 cross join (select 'ALL' as nat) n
 where o.slug = 'exeter-excellence-pgt-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة Reach Oxford لدراسة البكالوريوس في جامعة أكسفورد 2027 (ممولة بالكامل) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'reach-oxford-2027',
+  'منحة Reach Oxford لدراسة البكالوريوس في جامعة أكسفورد 2027 (ممولة بالكامل)',
+  true,
+  'منحة ممولة بالكامل من جامعة أكسفورد لطلاب البكالوريوس من الدول النامية، ومن ضمنها 16 دولة عربية: رسوم الدراسة ومخصص معيشة وتذكرة سفر سنويًا. آخر موعد 26 كانون الثاني 2027.',
+  'منحة Reach Oxford من جامعة أكسفورد البريطانية لطلاب البكالوريوس من الدول اللي بتستقبل مساعدات تنموية رسمية (قائمة OECD DAC)، للي ظروفهم ما بتسمحلهم يدرسوا ببلدهم أو يمولوا دراستهم.
+
+مين بقدر يقدّم؟
+- مواطن من دولة مؤهلة. الدول العربية المؤهلة: الجزائر، جزر القمر، جيبوتي، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن، وفلسطين (الضفة وغزة).
+- لازم تقدّم على البكالوريوس بأكسفورد وتاخد عرض قبول. الجامعة ما بتدرس طلب المنحة من غير عرض.
+
+شو بتغطي؟
+- رسوم الدراسة كاملة.
+- مخصص لتكاليف المعيشة.
+- تذكرة سفر ذهاب وإياب مرة بالسنة.
+- لمدة البرنامج (3 أو 4 سنين).
+- العدد قليل جدًا: حوالي 2 إلى 3 منح بالسنة، فالمنافسة قوية.
+
+كيف تقدّم؟
+- قدّم على البكالوريوس بأكسفورد عن طريق UCAS (موعده بيكون بتشرين الأول).
+- تفاصيل طلب المنحة لدخول 2027 رح تنزل على صفحة المنحة بكانون الثاني 2027.
+- الاختيار بنيسان 2027 والنتائج لحد آخر أيار 2027.
+
+آخر موعد: 26 كانون الثاني 2027 لطلب المنحة.',
+  'منح دراسية',
+  'جامعة أكسفورد',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-01-26',
+  null,
+  false, true, true,
+  'https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship',
+  'https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship',
+  'University of Oxford', 'https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'reach-oxford-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'reach-oxford-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'جزر القمر' union all select 'جيبوتي' union all select 'مصر' union all select 'العراق' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن' union all select 'فلسطين') n
+where o.slug = 'reach-oxford-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه في جامعة خليفة بأبوظبي للطلاب الدوليين (خريف 2027) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'khalifa-university-phd-2027',
+  'منح الدكتوراه في جامعة خليفة بأبوظبي للطلاب الدوليين (خريف 2027)',
+  true,
+  'جامعة خليفة بأبوظبي بتعطي طلاب الدكتوراه الدوليين منح بمستويات: أعلاها رسوم كاملة وراتب شهري 20,000 درهم (مع التزام عمل). التقديم على دكتوراه خريف 2027 لحد 1 شباط 2027.',
+  'جامعة خليفة للعلوم والتكنولوجيا في أبوظبي بتقدّم منح لطلاب الدكتوراه الدوليين، والتقديم على الدكتوراه لخريف 2027 مفتوح هلأ.
+
+مين بقدر يقدّم؟
+- طالب دولي مقبول ببرنامج دكتوراه بجامعة خليفة.
+- ما في طلب منحة منفصل: الأهلية بتنحدد مع القبول، وبتنوضع بمستوى (Tier) حسب تميّزك الأكاديمي وإمكانياتك البحثية.
+- المقاعد محدودة، وتحقيق شروط المستوى ما بيضمن المنحة.
+
+شو بتغطي؟
+- مسار البحث (مع التزام تشتغل مع الجامعة أو جهة بتحددها بعد التخرج لمدة بتساوي مدة دراستك): المستوى الأول والثاني رسوم كاملة وراتب أساسي 20,000 درهم بالشهر (مع إضافة ممكنة)، والمستوى الثالث إعفاء 75% مع 20,000 درهم، والرابع إعفاء 50% وسكن.
+- مسار الدراسة (بدون التزام عمل): المستوى الأول رسوم كاملة و4,000 درهم بالشهر وسكن، والثاني إعفاء 75% و2,000 درهم وسكن، والثالث والرابع إعفاء جزئي.
+- أغلب المستويات بتشمل الكتب والتأمين الصحي ورسوم الفيزا ودعم للمؤتمرات.
+
+الأوراق المطلوبة: طلب قبول دكتوراه كامل على بوابة الجامعة مع الشهادات والكشوفات واختبار اللغة، وحدد إنك مهتم بالمنحة بالطلب.
+
+آخر موعد: 1 شباط 2027 لطلبات الدكتوراه (خريف 2027). طلبات الماجستير لسا ما فتحت.',
+  'منح دراسية',
+  'جامعة خليفة للعلوم والتكنولوجيا',
+  'الإمارات',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  null,
+  false, true, true,
+  'https://www.ku.ac.ae/scholarship/phd-scholarship',
+  'https://www.ku.ac.ae/postgraduate-admission',
+  'Khalifa University', 'https://www.ku.ac.ae/scholarship/phd-scholarship',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'khalifa-university-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'khalifa-university-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'khalifa-university-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ANSO-CAS-TWAS/UNESCO للدكتوراه في الصين 2027 (ممولة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'anso-cas-twas-unesco-phd-2027',
+  'منحة ANSO-CAS-TWAS/UNESCO للدكتوراه في الصين 2027 (ممولة)',
+  true,
+  'منحة دكتوراه في الصين (جامعة العلوم والتكنولوجيا الصينية USTC أو جامعة الأكاديمية الصينية للعلوم UCAS) لمواطني الدول النامية: رسوم وراتب شهري 6,000 إلى 7,000 يوان لحد 4 سنين وتذكرة سفر. آخر موعد 28 شباط 2027.',
+  'منحة مشتركة بين الأكاديمية الصينية للعلوم (CAS) وتحالف ANSO وأكاديمية العلوم للعالم النامي (TWAS) واليونسكو، للدكتوراه بالصين.
+
+مين بقدر يقدّم؟
+- مواطن من دولة نامية (قائمة TWAS)، ومش صيني.
+- مواليد 1 كانون الثاني 1992 أو بعده، ومعك ماجستير.
+- لغة إنجليزية أو صينية قوية.
+- مش مسجّل دكتوراه بالصين حاليًا، وما بتشتغل بوظيفة ثانية خلال المنحة.
+- بتقدّم على وحدة بس: USTC أو UCAS، مش الثنتين.
+
+شو بتغطي؟
+- إعفاء من رسوم الدراسة ورسوم التقديم.
+- راتب شهري 6,000 أو 7,000 يوان (حسب اجتيازك اختبار التأهيل) لحد 48 شهر.
+- تأمين صحي.
+- تذكرة سفر دولية وحدة وتكلفة فيزا مرة وحدة (من TWAS/اليونسكو).
+- لحد 40 منحة بالسنة، 10 منها بأولوية لأبحاث المناخ، مع أفضلية للدول الأقل نموًا وللنساء.
+
+كيف تقدّم؟
+- قدّم على بوابة القبول بـ USTC أو UCAS، واختار "CAS-ANSO Scholarship" وعلّم على خيار ANSO-CAS-TWAS/UNESCO.
+
+آخر موعد: 28 شباط 2027 (بتوقيت بكين) للمتقدم والمعرّفين. مواعيد USTC وUCAS ممكن تختلف شوي.',
+  'منح دراسية',
+  'الأكاديمية الصينية للعلوم وTWAS واليونسكو',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  null,
+  false, false, true,
+  'https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship',
+  'https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship',
+  'TWAS', 'https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'anso-cas-twas-unesco-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'anso-cas-twas-unesco-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'anso-cas-twas-unesco-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة إرتيغن للدراسات العليا في الإنسانيات بجامعة أكسفورد 2027 (ممولة بالكامل) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ertegun-oxford-2027',
+  'منحة إرتيغن للدراسات العليا في الإنسانيات بجامعة أكسفورد 2027 (ممولة بالكامل)',
+  true,
+  'منحة ممولة بالكامل للماجستير والدكتوراه بتخصصات الإنسانيات بأكسفورد، مفتوحة لكل الجنسيات: رسوم كاملة ومخصص معيشة سنوي (21,805 جنيه بـ 2026-27). آخر موعد أغلب البرامج 7 كانون الثاني 2027.',
+  'منحة إرتيغن (Ertegun Graduate Scholarship) من جامعة أكسفورد للدراسات العليا بالإنسانيات.
+
+مين بقدر يقدّم؟
+- أي جنسية.
+- بتبدأ برنامج دوام كامل جديد (ماجستير أو دكتوراه) بأغلب كليات الإنسانيات، وبعض برامج العلوم الاجتماعية ودراسات المناطق (مثل دراسات الشرق الأوسط والدراسات الصينية واليابانية وجنوب آسيا والآثار الكلاسيكية).
+- البرامج الجزئية مش مشمولة، وما بتنجمع مع منحة ثانية.
+
+شو بتغطي؟
+- رسوم الدراسة كاملة.
+- مخصص معيشة سنوي (21,805 جنيه إسترليني لسنة 2026-27).
+- استخدام بيت إرتيغن (Ertegun House) ومجتمعه الأكاديمي.
+- حوالي 15 منحة بالسنة من أكثر من 1500 متقدم، فالمنافسة عالية جدًا.
+
+كيف تقدّم؟
+- بنموذج طلب الدراسات العليا بأكسفورد، اختار خيار منحة إرتيغن بقسم التمويل.
+- ارفع ملف PDF فيه بيان داعم بيجاوب على 3 أسئلة.
+- المرشحين بيعملوا مقابلة، والعروض الأولى بتطلع لآخر آذار.
+
+آخر موعد: موعد أكسفورد للنظر بالمنح، وهو لأغلب برامج الإنسانيات 7 كانون الثاني 2027 الساعة 12 الظهر بتوقيت بريطانيا. تأكد من موعد برنامجك بالضبط.',
+  'منح دراسية',
+  'جامعة أكسفورد',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-01-07',
+  null,
+  false, false, true,
+  'https://www.ertegun.ox.ac.uk/scholarships',
+  'https://www.ertegun.ox.ac.uk/scholarships',
+  'Ertegun House, University of Oxford', 'https://www.ertegun.ox.ac.uk/scholarships',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ertegun-oxford-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ertegun-oxford-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ertegun-oxford-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== زمالة EMBO لما بعد الدكتوراه في علوم الحياة (موعد 22 كانون الثاني 2027) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'embo-postdoctoral-fellowship-2027',
+  'زمالة EMBO لما بعد الدكتوراه في علوم الحياة (موعد 22 كانون الثاني 2027)',
+  true,
+  'زمالة لحد سنتين لباحثي ما بعد الدكتوراه بعلوم الحياة اللي بدهم ينتقلوا لمختبر ببلد ثاني: راتب ومخصص انتقال ودعم للأطفال. أقرب موعد 22 كانون الثاني 2027.',
+  'زمالات EMBO لما بعد الدكتوراه (EMBO Postdoctoral Fellowships) من المنظمة الأوروبية للبيولوجيا الجزيئية.
+
+مين بقدر يقدّم؟
+- حامل دكتوراه بعلوم الحياة.
+- الانتقال الدولي شرط أساسي: لازم تروح على مختبر ببلد غير بلدك الحالي.
+- معك منشور أو preprint بحثي كمؤلف أول.
+- من دورة خريف 2027 ما رح يُسمح بإعادة التقديم، يعني فرصة وحدة لكل باحث.
+
+شو بتغطي؟
+- راتب أو مخصص شهري لحد سنتين.
+- مخصص انتقال (Relocation).
+- دعم للزملاء اللي عندهم أطفال.
+- دورة EMBO لقيادة المختبرات وعضوية بشبكة زملاء EMBO.
+
+الأوراق المطلوبة: مقترح بحث، سيرة ذاتية وقائمة منشورات، موافقة المختبر المستضيف (كل مختبر بيدعم مرشح واحد بالدورة)، ورسائل توصية حسب الدليل.
+
+آخر موعد: التقديم مفتوح طول السنة، وأقرب موعد قطع 22 كانون الثاني 2027 الساعة 2 الظهر بتوقيت أوروبا الوسطى.',
+  'زمالات',
+  'المنظمة الأوروبية للبيولوجيا الجزيئية EMBO',
+  'أوروبا ودول متعددة',
+  'FULLY_FUNDED',
+  '2027-01-22',
+  null,
+  false, false, true,
+  'https://embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships',
+  'https://embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships',
+  'EMBO', 'https://embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'embo-postdoctoral-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'embo-postdoctoral-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'embo-postdoctoral-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح جامعة هلسنكي للماجستير الدولي 2027 (إعفاء 50% أو 100% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'helsinki-scholarship-programme-2027',
+  'منح جامعة هلسنكي للماجستير الدولي 2027 (إعفاء 50% أو 100% من الرسوم)',
+  true,
+  'جامعة هلسنكي بفنلندا بتعطي طلاب الماجستير من خارج أوروبا إعفاء 50% أو 100% من رسوم الدراسة لسنتين. التقديم من 5 لـ 19 كانون الثاني 2027 على نفس طلب القبول.',
+  'برنامج منح جامعة هلسنكي (University of Helsinki Scholarship Programme) لطلاب الماجستير الدولي اللي بيبدأوا خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب من خارج الاتحاد الأوروبي، ملزم بدفع رسوم الدراسة.
+- مؤهل لبرنامج الماجستير، وبتقدر تحقق شروط الفيزا والإقامة.
+- معدل ونتائج دراسية ممتازة.
+
+شو بتغطي؟
+- إعفاء 50% أو 100% من رسوم الدراسة (أغلب المنح 50%).
+- لمدة سنتين، مع مراجعة التقدم بعد السنة الأولى (لازم 55 ساعة ECTS بالسنة على الأقل).
+- ما في منح لتكاليف المعيشة.
+
+كيف تقدّم؟
+- اختار برنامج الماجستير وجهّز مرفقات الطلب.
+- اطلب الإعفاء على نفس نموذج التقديم على البرنامج.
+- النتيجة بتطلع مع قرار القبول.
+
+آخر موعد: فترة التقديم من 5 لـ 19 كانون الثاني 2027 بس.',
+  'منح دراسية',
+  'جامعة هلسنكي',
+  'فنلندا',
+  'PARTIALLY_FUNDED',
+  '2027-01-19',
+  null,
+  false, false, true,
+  'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme',
+  'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes',
+  'University of Helsinki', 'https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'helsinki-scholarship-programme-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'helsinki-scholarship-programme-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'helsinki-scholarship-programme-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح جامعة تشالمرز السويدية للماجستير 2027 (IPOET وAvancez وAdlerbert) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'chalmers-scholarships-2027',
+  'منح جامعة تشالمرز السويدية للماجستير 2027 (IPOET وAvancez وAdlerbert)',
+  true,
+  'جامعة تشالمرز للتكنولوجيا بالسويد بتعطي طلاب الماجستير الدافعين للرسوم 4 منح لتخفيض الرسوم. التقديم من منتصف كانون الأول 2026 لحد 1 شباط 2027.',
+  'منح جامعة تشالمرز للتكنولوجيا (Chalmers University of Technology) في يوتبوري، للطلاب الجدد بالماجستير اللي بيدفعوا رسوم.
+
+المنح المتاحة:
+- منحة IPOET.
+- منحة Avancez.
+- منحة Adlerbert للدراسة.
+- منحة US Friends of Chalmers.
+
+مين بقدر يقدّم؟
+- طالب جديد بيدفع رسوم (من خارج أوروبا)، قدّم على ماجستير بتشالمرز عبر universityadmissions.se.
+- الوضع المادي ما بيأثر على الأهلية، والاختيار على أساس الجدارة.
+
+شو بتغطي؟
+- تخفيض من رسوم الدراسة، والنسبة بتختلف حسب المنحة (التفاصيل بلائحة المنح على موقع الجامعة).
+- العرض بيضل سارِ لسنتين بشروط.
+
+كيف تقدّم؟
+- قدّم على البرنامج أولًا بـ universityadmissions.se (لازم رقم الطلب).
+- بوابة المنح بتفتح برسالة على حسابك، وفي دليل خطوة بخطوة على صفحة الجامعة.
+
+آخر موعد: 1 شباط 2027 (نفس موعد طلب البرنامج، مش موعد الأوراق الداعمة).',
+  'منح دراسية',
+  'جامعة تشالمرز للتكنولوجيا',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-02-01',
+  null,
+  false, false, true,
+  'https://www.chalmers.se/en/education/fees-finance/Pages/scholarships.aspx',
+  'https://www.chalmers.se/en/education/fees-finance/Pages/scholarships.aspx',
+  'Chalmers University of Technology', 'https://www.chalmers.se/en/education/fees-finance/Pages/scholarships.aspx',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'chalmers-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'chalmers-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'chalmers-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة أكسل أدلر من جامعة يوتبوري 2027 (إعفاء من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'gothenburg-axel-adler-2027',
+  'منحة أكسل أدلر من جامعة يوتبوري 2027 (إعفاء من الرسوم)',
+  true,
+  'جامعة يوتبوري السويدية بتعطي منحة إعفاء من رسوم الدراسة لكل برنامج ماجستير مؤهل وبعض برامج البكالوريوس. التقديم على البرنامج لحد 15 كانون الثاني 2027.',
+  'منحة أكسل أدلر (Axel Adler Scholarship) من جامعة يوتبوري (University of Gothenburg) للطلاب الدافعين للرسوم، دخول خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب ملزم بدفع رسوم الدراسة بالسويد.
+- قدّمت على برنامج دولي حضوري بجامعة يوتبوري كخيارك الأول (البرامج الأونلاين مش مشمولة).
+- برامج البكالوريوس المؤهلة محدودة (مثل هندسة البرمجيات والإدارة، علوم الحاسوب والذكاء الاصطناعي، العلاقات الدولية، الأعمال والاقتصاد).
+
+شو بتغطي؟
+- إعفاء من رسوم الدراسة للبرنامج.
+- ما بتغطي المعيشة أو السفر.
+- منحة وحدة لكل برنامج ماجستير مؤهل، ووحدة لكل بكالوريوس مؤهل.
+
+كيف تقدّم؟
+- قدّم على البرنامج بـ universityadmissions.se كأولوية أولى لحد 15 كانون الثاني 2027، وادفع الرسوم وارفع الأوراق لحد 1 شباط 2027.
+- حوالي 10 شباط 2027 بتوصلك رسالة بالتعليمات: بتكتب سيرة ذاتية ورسالة دافع (لحد 3000 حرف لكل وحدة).
+- النتائج 12 نيسان 2027 للماجستير و15 نيسان للبكالوريوس.
+
+آخر موعد: 15 كانون الثاني 2027 لطلب البرنامج.',
+  'منح دراسية',
+  'جامعة يوتبوري',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-01-15',
+  null,
+  false, false, true,
+  'https://gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship',
+  'https://gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship',
+  'University of Gothenburg', 'https://gu.se/en/study-in-gothenburg/apply/scholarships-for-fee-paying-students/axel-adler-scholarship',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'gothenburg-axel-adler-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'gothenburg-axel-adler-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'gothenburg-axel-adler-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة ستوكهولم للماجستير 2027 (رسوم كاملة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'stockholm-university-scholarship-2027',
+  'منحة جامعة ستوكهولم للماجستير 2027 (رسوم كاملة)',
+  true,
+  'جامعة ستوكهولم بتغطي رسوم الدراسة كاملة لعدد من طلاب الماجستير من خارج أوروبا المقبولين بالجولة الدولية الأولى. التقديم على البرنامج لحد 15 كانون الثاني 2027.',
+  'برنامج منح جامعة ستوكهولم (Stockholm University Scholarship) لطلاب الماجستير من خارج أوروبا.
+
+مين بقدر يقدّم؟
+- مواطن دولة من خارج الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية وسويسرا، وملزم بدفع الرسوم.
+- مقبول ببرنامج ماجستير بجامعة ستوكهولم بالجولة الدولية الأولى (الموعد 15 كانون الثاني 2027).
+- الأولوية للي حاطين جامعة ستوكهولم خيار أول على universityadmissions.se.
+
+شو بتغطي؟
+- رسوم الدراسة كاملة.
+- ما بتغطي تكاليف المعيشة.
+
+كيف تقدّم؟
+- ما في طلب منفصل بالبداية: بعد ما تطلع نتائج القبول، الطلاب المؤهلين بتوصلهم استمارة إلكترونية على إيميل حسابهم بـ University Admissions.
+- الاختيار على أساس التميّز الأكاديمي، والنتائج لحد آخر نيسان.
+
+آخر موعد: 15 كانون الثاني 2027 للتقديم على البرنامج بالجولة الأولى.',
+  'منح دراسية',
+  'جامعة ستوكهولم',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-01-15',
+  null,
+  false, false, true,
+  'https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/scholarships',
+  'https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/scholarships',
+  'Stockholm University', 'https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships/scholarships',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'stockholm-university-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'stockholm-university-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'stockholm-university-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة معهد كارولينسكا للماجستير العالمي 2027 (رسوم كاملة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ki-global-masters-scholarship-2027',
+  'منحة معهد كارولينسكا للماجستير العالمي 2027 (رسوم كاملة)',
+  true,
+  'معهد كارولينسكا بالسويد (من أقوى جامعات الطب بالعالم) بيغطي رسوم الدراسة لعدد من طلاب الماجستير الدافعين للرسوم. التقديم على المنحة من 8 لـ 24 شباط 2027.',
+  'منحة معهد كارولينسكا للماجستير العالمي (KI Global Master''s Scholarship) لدخول خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب بيدفع رسوم طول فترة دراسته.
+- قدّمت على ماجستير عالمي بمعهد كارولينسكا وحاطه خيار أول (برنامجي Molecular Techniques in Life Science وBiostatistics and Data Science مش مشمولين).
+- بس المقبولين بيندرسوا.
+
+شو بتغطي؟
+- رسوم الدراسة.
+- ما بتغطي المعيشة أو السكن أو السفر.
+- العدد محدود (12 منحة بـ 2026).
+
+كيف تقدّم؟
+- قدّم على البرنامج بـ universityadmissions.se وحط KI أول خيار (موعد البرامج 15 كانون الثاني 2027).
+- قدّم طلب المنحة مباشرة لـ KI خلال فترة التقديم (الرابط بينزل على الصفحة لما يفتح).
+- الاختيار حسب تقييم السيرة الذاتية بنموذج KI، والنتائج 26 نيسان 2027.
+
+آخر موعد: فترة طلب المنحة من 8 لـ 24 شباط 2027.',
+  'منح دراسية',
+  'معهد كارولينسكا',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-02-24',
+  null,
+  false, false, true,
+  'https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students',
+  'https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students',
+  'Karolinska Institutet', 'https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ki-global-masters-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'ki-global-masters-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ki-global-masters-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الجامعة السويدية للعلوم الزراعية SLU للماجستير 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'slu-scholarship-2027',
+  'منحة الجامعة السويدية للعلوم الزراعية SLU للماجستير 2027',
+  true,
+  'الجامعة السويدية للعلوم الزراعية (SLU) بتغطي رسوم الدراسة لعدد من الطلاب الدافعين للرسوم بالماجستير. آخر موعد لطلب المنحة 28 شباط 2027.',
+  'منح SLU (الجامعة السويدية للعلوم الزراعية) للطلاب الدافعين للرسوم.
+
+مين بقدر يقدّم؟
+- طالب دافع للرسوم مقبول ببرنامج ماجستير بـ SLU (أغلب البرامج مشمولة، ما عدا برامج قليلة مثل برامج إيراسموس المشتركة وSustainable Development)، أو بكالوريوس Forest and Landscape.
+- حاطط برنامج SLU خيار أول لحد 1 شباط 2027 ودافع رسوم التقديم.
+
+شو بتغطي؟
+- رسوم الدراسة فقط، مش المعيشة أو السفر.
+- المنافسة عالية: حوالي 1% من المتقدمين بياخدوها.
+
+الأوراق المطلوبة: رسالة دافع وعلاماتك السابقة. ما في داعي لسيرة ذاتية أو توصيات.
+
+كيف تقدّم؟
+- بأول شباط بتوصل التعليمات للي دفعوا رسوم التقديم.
+- النتائج بنص نيسان.
+
+آخر موعد: 28 شباط 2027.',
+  'منح دراسية',
+  'الجامعة السويدية للعلوم الزراعية SLU',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  null,
+  false, false, true,
+  'https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/',
+  'https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/',
+  'SLU', 'https://www.slu.se/en/study/application-and-admission/tuition-fees-and-scholarships/scholarships/',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'slu-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'slu-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'slu-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة هالمستاد السويدية 2027 (تخفيض 25% أو 50% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'halmstad-tuition-scholarship-2027',
+  'منحة جامعة هالمستاد السويدية 2027 (تخفيض 25% أو 50% من الرسوم)',
+  true,
+  'جامعة هالمستاد بالسويد بتعطي طلاب البكالوريوس والماجستير من خارج أوروبا تخفيض 25% أو 50% من الرسوم. طلب المنحة من 8 لـ 24 شباط 2027.',
+  'منحة رسوم الدراسة من جامعة هالمستاد (Halmstad University) لخريف 2027.
+
+مين بقدر يقدّم؟
+- طالب من خارج أوروبا وسويسرا ملزم بالرسوم.
+- حاطط برنامج بكالوريوس أو ماجستير بهالمستاد أولوية أولى على University Admissions، ودافع رسوم التقديم.
+- الأولوية للمتقدمين من دول عدد طلابها قليل.
+
+شو بتغطي؟
+- تخفيض 25% أو 50% من رسوم الدراسة، بينخصم من الفاتورة.
+- ما بتغطي المعيشة.
+
+كيف تقدّم؟
+- قدّم على البرنامج لحد 15 كانون الثاني 2027.
+- بتوصلك رسالة فيها رابط استمارة المنحة، وبتحط رقم طلبك.
+- الاختيار حسب علاماتك، مش الخبرة أو الوضع المادي.
+
+آخر موعد: فترة طلب المنحة من 8 لـ 24 شباط 2027.',
+  'منح دراسية',
+  'جامعة هالمستاد',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-02-24',
+  null,
+  false, false, true,
+  'https://www.hh.se/scholarships',
+  'https://www.hh.se/scholarships',
+  'Halmstad University', 'https://www.hh.se/scholarships',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'halmstad-tuition-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'halmstad-tuition-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'halmstad-tuition-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة Kau Global من جامعة كارلستاد السويدية للماجستير 2027 (خصم 50%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'karlstad-kau-global-2027',
+  'منحة Kau Global من جامعة كارلستاد السويدية للماجستير 2027 (خصم 50%)',
+  true,
+  'جامعة كارلستاد بالسويد بتعطي طلاب الماجستير من خارج أوروبا خصم 50% من رسوم الدراسة لكامل البرنامج. التقديم من 1 لـ 15 آذار 2027.',
+  'منحة Kau Global Scholarship من جامعة كارلستاد (Karlstad University) لبرامج الماجستير بخريف 2027.
+
+مين بقدر يقدّم؟
+- مواطن دولة من خارج أوروبا وسويسرا.
+- قدّمت على برنامج ماجستير مؤهل بكارلستاد ودفعت رسوم التقديم.
+- مش مؤهل إذا عايش بالسويد أكثر من سنتين، أو معك ماجستير سويدي، أو أخذت منحة المعهد السويدي.
+
+شو بتغطي؟
+- خصم 50% من رسوم الدراسة، أول فصل وبتتمدد لكامل البرنامج إذا نتائجك منيحة.
+- ما بتغطي المعيشة.
+
+الأوراق المطلوبة: كشف علامات، سيرة ذاتية (3 صفحات بالكثير)، رسالة دافع (500 كلمة)، صورة جواز، ولحد رسالتين توصية (اختياري).
+
+آخر موعد: من 1 لـ 15 آذار 2027 (الرابط بينزل على الصفحة 1 آذار). النتائج آخر نيسان.',
+  'منح دراسية',
+  'جامعة كارلستاد',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-03-15',
+  null,
+  false, false, true,
+  'https://www.kau.se/en/kau-global-scholarship',
+  'https://www.kau.se/en/kau-global-scholarship',
+  'Karlstad University', 'https://www.kau.se/en/kau-global-scholarship',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'karlstad-kau-global-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'karlstad-kau-global-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'karlstad-kau-global-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة أوريبرو السويدية للماجستير 2027/28 (رسوم كاملة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'orebro-university-scholarship-2027',
+  'منحة جامعة أوريبرو السويدية للماجستير 2027/28 (رسوم كاملة)',
+  true,
+  'جامعة أوريبرو بالسويد بتغطي رسوم الدراسة كاملة لـ 4 إلى 5 طلاب ماجستير من خارج أوروبا كل سنة. طلب المنحة من 1 لـ 13 نيسان 2027.',
+  'منحة جامعة أوريبرو (Örebro University Scholarship) لسنة 2027/2028.
+
+مين بقدر يقدّم؟
+- مواطن دولة من خارج أوروبا وسويسرا، ملزم بالرسوم.
+- مقبول ببرنامج ماجستير دولي بأوريبرو عن طريق universityadmissions.se وحاطها أولوية أولى (المقبولين بشروط أو على قائمة الانتظار مش مؤهلين).
+- دافع رسوم التقديم لحد 1 شباط 2027.
+
+شو بتغطي؟
+- رسوم الدراسة 100%.
+- ما بتغطي المعيشة.
+- 4 إلى 5 طلاب بالسنة عادةً.
+
+الأوراق المطلوبة (ملف PDF واحد لحد 4 ميغا): رسالة دافع (صفحة)، سيرة ذاتية (صفحتين)، الشهادات والكشوفات.
+
+آخر موعد: من 1 لـ 13 نيسان 2027 الساعة 12 الظهر بتوقيت وسط أوروبا. النتائج لحد 10 أيار 2027.',
+  'منح دراسية',
+  'جامعة أوريبرو',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-04-13',
+  null,
+  false, false, true,
+  'https://www.oru.se/english/study/master-students/scholarships/ORUscholarship/',
+  'https://www.oru.se/english/study/master-students/scholarships/ORUscholarship/',
+  'Örebro University', 'https://www.oru.se/english/study/master-students/scholarships/ORUscholarship/',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'orebro-university-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'orebro-university-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'orebro-university-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح التميّز من جامعة بوكوني الإيطالية للماجستير 2027-28 (إعفاء كامل من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bocconi-graduate-merit-awards-2027',
+  'منح التميّز من جامعة بوكوني الإيطالية للماجستير 2027-28 (إعفاء كامل من الرسوم)',
+  true,
+  'جامعة بوكوني بميلانو بتعطي أفضل المتقدمين للماجستير (ومن ضمنهم الدوليين) إعفاء كامل من الرسوم. الجولة الثانية للتقديم لحد 26 كانون الثاني 2027 والثالثة لحد 11 آذار.',
+  'منح بوكوني للتميّز للدراسات العليا (Bocconi Graduate Merit Awards) لماجستير العلوم 2027-28.
+
+مين بقدر يقدّم؟
+- متقدم للسنة الأولى بماجستير العلوم (MSc) ببوكوني. المنحة بتشمل فئة المتقدمين الدوليين.
+- ما في طلب منفصل: الاختيار على أساس ملف القبول وأهمه السجل الأكاديمي.
+
+شو بتغطي؟
+- إعفاء 100% من الرسوم الدراسية العادية.
+- بتتجدد للسنة الثانية إذا حققت 50 ساعة معتمدة لحد 10 أيلول 2028.
+- العدد بتحدده لجنة، وأغلب المنح بتتوزع بالجولات الأولى.
+
+كيف تقدّم؟
+- قدّم على الماجستير بإحدى جولات القبول، والمنحة بتنبلغ مع نتيجة القبول.
+- مواعيد الجولات للدوليين (الساعة 3 العصر بتوقيت إيطاليا): الثانية لحد 26 كانون الثاني 2027 (النتائج 4 آذار)، الثالثة لحد 11 آذار 2027، الرابعة لحد 29 نيسان 2027.
+
+آخر موعد: 26 كانون الثاني 2027 للجولة الثانية (فرص المنح أعلى بالجولات الأبكر).',
+  'منح دراسية',
+  'جامعة بوكوني',
+  'إيطاليا',
+  'PARTIALLY_FUNDED',
+  '2027-01-26',
+  null,
+  false, false, true,
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28',
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions',
+  'Bocconi University', 'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bocconi-graduate-merit-awards-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bocconi-graduate-merit-awards-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bocconi-graduate-merit-awards-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة بوكوني للنساء في ماجستير العلوم والتكنولوجيا 2027-28 (إعفاء كامل) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bocconi-graduate-women-stem-2027',
+  'منحة بوكوني للنساء في ماجستير العلوم والتكنولوجيا 2027-28 (إعفاء كامل)',
+  true,
+  'منحة من جامعة بوكوني للطالبات المتميزات من أي جنسية بماجستير STEM: إعفاء كامل من الرسوم. الجولة الثانية للتقديم لحد 26 كانون الثاني 2027.',
+  'جائزة بوكوني للنساء بالدراسات العليا (Graduate Women Award) لماجستير STEM بسنة 2027-28.
+
+مين بقدر تقدّم؟
+- طالبة من أي جنسية، قدّمت على السنة الأولى بأحد برامج ماجستير STEM ببوكوني.
+- الاختيار حسب السجل الأكاديمي وخبرة الدراسة أو العمل بالخارج.
+
+شو بتغطي؟
+- إعفاء 100% من الرسوم الدراسية العادية.
+- بتتجدد للسنة الثانية بنفس شروط منح التميّز (50 ساعة لحد 10 أيلول 2028).
+
+كيف تقدّمي؟
+- ما في طلب منفصل: لجنة المنح بتقيّم المتقدمات، والنتيجة بتطلع مع نتيجة القبول.
+- المنحة مربوطة بالجولة والبرنامج اللي انبلغت فيهم.
+
+آخر موعد: جولات القبول للدوليين: 26 كانون الثاني 2027، ثم 11 آذار، ثم 29 نيسان 2027.',
+  'منح دراسية',
+  'جامعة بوكوني',
+  'إيطاليا',
+  'PARTIALLY_FUNDED',
+  '2027-01-26',
+  null,
+  false, false, true,
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28',
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions',
+  'Bocconi University', 'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/graduate-women-award-ay-2027-28',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bocconi-graduate-women-stem-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bocconi-graduate-women-stem-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bocconi-graduate-women-stem-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة بوكوني لماجستير الذكاء الاصطناعي 2027-28 (إعفاء كامل لنص الطلاب) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bocconi-ai-award-2027',
+  'منحة بوكوني لماجستير الذكاء الاصطناعي 2027-28 (إعفاء كامل لنص الطلاب)',
+  true,
+  'جامعة بوكوني بتعطي لحد 50% من طلاب ماجستير الذكاء الاصطناعي إعفاء كامل من الرسوم، لأي جنسية. الجولة الثانية للتقديم لحد 26 كانون الثاني 2027.',
+  'جائزة بوكوني للذكاء الاصطناعي (Bocconi Award for Artificial Intelligence) لماجستير العلوم بالذكاء الاصطناعي 2027-2028.
+
+مين بقدر يقدّم؟
+- طالب من أي جنسية مقبول بالسنة الأولى بماجستير الذكاء الاصطناعي.
+- الاختيار حسب التميّز الأكاديمي والاهتمام القوي بالرياضيات والعلوم، بغض النظر عن الوضع المادي.
+
+شو بتغطي؟
+- إعفاء 100% من الرسوم الدراسية العادية.
+- لحد 50% من الطلاب المسجلين بالبرنامج ممكن ياخدوها.
+- بتتجدد للسنة الثانية إذا حققت شروط التجديد (50 ساعة لحد 10 أيلول 2028).
+
+كيف تقدّم؟
+- قدّم على ماجستير الذكاء الاصطناعي، والمنحة بتنبلغ مع نتيجة القبول.
+
+آخر موعد: جولات القبول للدوليين: 26 كانون الثاني 2027، ثم 11 آذار، ثم 29 نيسان 2027.',
+  'منح دراسية',
+  'جامعة بوكوني',
+  'إيطاليا',
+  'PARTIALLY_FUNDED',
+  '2027-01-26',
+  null,
+  false, false, true,
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-award-artificial-intelligence-2027-2028',
+  'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions',
+  'Bocconi University', 'https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-award-artificial-intelligence-2027-2028',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bocconi-ai-award-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bocconi-ai-award-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bocconi-ai-award-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز العالمي من كلية ترينيتي دبلن للماجستير 2027/28 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'tcd-global-excellence-pg-2027',
+  'منحة التميّز العالمي من كلية ترينيتي دبلن للماجستير 2027/28',
+  true,
+  'كلية ترينيتي دبلن بإيرلندا بتعطي طلاب الماجستير من خارج أوروبا خصم من 2,000 لـ 5,000 يورو من الرسوم. آخر موعد لإفريقيا 1 أيار 2027 ولباقي المناطق 15 حزيران.',
+  'منح التميّز العالمي للدراسات العليا (Global Excellence Postgraduate Scholarships) من كلية ترينيتي دبلن (Trinity College Dublin).
+
+مين بقدر يقدّم؟
+- طالب برسوم غير أوروبية، ومعك عرض قبول لماجستير دراسي بدوام كامل بيبدأ 2027/28.
+- تخصصات الأعمال والهندسة والعلوم الطبيعية وعلوم الحاسوب والإحصاء مش مشمولة.
+
+شو بتغطي؟
+- خصم لمرة وحدة من الرسوم بين 2,000 و5,000 يورو حسب المنطقة.
+- المنح بتنعطى أول بأول (Rolling)، فقدّم بكير.
+
+كيف تقدّم؟
+- عبّي الاستمارة الإلكترونية (Apply Here) على صفحة المنحة: بيانات شخصية وفقرة عن كيف رح تساهم بمجتمع ترينيتي.
+
+آخر موعد (2027): إفريقيا (ومنها دول شمال إفريقيا العربية) 1 أيار، وباقي المناطق (ومنها الشرق الأوسط) 15 حزيران، الساعة 23:59 بتوقيت غرينتش.',
+  'منح دراسية',
+  'كلية ترينيتي دبلن',
+  'إيرلندا',
+  'PARTIALLY_FUNDED',
+  '2027-05-01',
+  '1 أيار 2027 لإفريقيا، و15 حزيران 2027 للشرق الأوسط وباقي المناطق',
+  false, false, true,
+  'https://tcd.ie/study/international/scholarships/postgraduate/gexpg.php',
+  'https://tcd.ie/study/international/scholarships/postgraduate/gexpg.php',
+  'Trinity College Dublin', 'https://tcd.ie/study/international/scholarships/postgraduate/gexpg.php',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'tcd-global-excellence-pg-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'tcd-global-excellence-pg-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'tcd-global-excellence-pg-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة شيفيلد البريطانية للبكالوريوس الدولي 2027 (2,500 جنيه بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'sheffield-international-ug-2027',
+  'منحة جامعة شيفيلد البريطانية للبكالوريوس الدولي 2027 (2,500 جنيه بالسنة)',
+  true,
+  'جامعة شيفيلد بتعطي كل طالب بكالوريوس دولي ممول ذاتيًا خصم 2,500 جنيه من الرسوم كل سنة (لحد 10,000 جنيه). آخر موعد لاختيار شيفيلد 2 حزيران 2027.',
+  'منحة البكالوريوس الدولي 2027 (International Undergraduate Scholarship) من جامعة شيفيلد البريطانية.
+
+مين بقدر يقدّم؟
+- طالب مصنّف برسوم دولية (Overseas)، وممول نفسه.
+- بتبدأ بكالوريوس بشيفيلد بـ 2027.
+
+شو بتغطي؟
+- خصم 2,500 جنيه إسترليني من رسوم كل سنة دراسية، يعني لحد 10,000 جنيه لبرامج الأربع سنين.
+- خصم من الرسوم بس، مش مبلغ نقدي.
+
+كيف تقدّم؟
+- ما في طلب منفصل: المنحة بتنعطى تلقائيًا إذا اخترت شيفيلد خيار أول (Firm) أو احتياطي (Insurance) على UCAS قبل الموعد.
+
+آخر موعد: 2 حزيران 2027 الساعة 4 العصر بتوقيت بريطانيا.',
+  'منح دراسية',
+  'جامعة شيفيلد',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-06-02',
+  null,
+  false, false, true,
+  'https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027',
+  'https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027',
+  'University of Sheffield', 'https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'sheffield-international-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'sheffield-international-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'sheffield-international-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة نائب رئيس جامعة كارديف للبكالوريوس الدولي 2027 (لحد 5,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'cardiff-vc-international-ug-2027',
+  'منحة نائب رئيس جامعة كارديف للبكالوريوس الدولي 2027 (لحد 5,000 جنيه)',
+  true,
+  'جامعة كارديف بويلز بتعطي طلاب البكالوريوس الدوليين خصم 3,500 جنيه من رسوم السنة الأولى (5,000 لطلاب الإمارات). آخر موعد للتقديم 30 حزيران 2027.',
+  'منحة نائب رئيس الجامعة للبكالوريوس الدولي (Vice-Chancellor''s International Scholarship) من جامعة كارديف البريطانية، دخول خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب برسوم دولية (Overseas) وممول نفسه (القروض التعليمية مسموحة).
+- ببرنامج بكالوريوس مؤهل. الطب وطب الأسنان والتخصصات الصحية مش مشمولة.
+- محقق شروط القبول المنشورة بالضبط، وما معك منحة أو خصم ثاني.
+
+شو بتغطي؟
+- خصم 3,500 جنيه إسترليني من رسوم السنة الأولى.
+- الطلاب المقيمين بالإمارات (ومعهم الهند وكينيا وباكستان وتركيا وأمريكا) بياخدوا 5,000 جنيه.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج، واختار كارديف خيار أول (Firm) على UCAS. الاختيار الاحتياطي بيلغي الأهلية.
+- حقق شروط العرض لحد 31 آب 2027.
+
+آخر موعد: 30 حزيران 2027 لتقديم الطلب.',
+  'منح دراسية',
+  'جامعة كارديف',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-06-30',
+  null,
+  false, false, true,
+  'https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug',
+  'https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug',
+  'Cardiff University', 'https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug',
+  '2026-12-16 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'cardiff-vc-international-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'cardiff-vc-international-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'cardiff-vc-international-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
