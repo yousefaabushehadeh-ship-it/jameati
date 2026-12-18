@@ -455,6 +455,1098 @@ select o.id, 'ALL' from opportunities o
 where o.slug = 'un-volunteers-talent-pool-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
 
+-- ##### دفعة البحث اليومي 2026-12-18 #####
+
+-- ===== منح التميّز العالمية من جامعة كلية دبلن UCD للبكالوريوس والماجستير 2027/28 (50% أو 100% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ucd-global-excellence-2027',
+  'منح التميّز العالمية من جامعة كلية دبلن UCD للبكالوريوس والماجستير 2027/28 (50% أو 100% من الرسوم)',
+  true,
+  'جامعة كلية دبلن (UCD) بإيرلندا بتعطي منح بتغطي نص الرسوم أو كلها لطلاب البكالوريوس والماجستير من خارج الاتحاد الأوروبي. لطلاب الشرق الأوسط وأفريقيا آخر موعد 28 شباط 2027.',
+  'منح التميّز العالمية (UCD Global Excellence Scholarships) لسنة 2027/28 بجامعة كلية دبلن، أكبر جامعة بإيرلندا.
+
+مين بقدر يقدّم؟
+- طالب جديد مصنّف "من خارج الاتحاد الأوروبي" بالرسوم الدراسية.
+- عندك قبول أو قبول مشروط ببرنامج بكالوريوس أو ماجستير دراسي (taught) مؤهل.
+- بعض البرامج مستثناة، فشيك على قائمة البرامج المؤهلة 2027 بصفحة المنحة.
+
+شو بتغطي؟
+- 100% أو 50% من الرسوم الدراسية، وعدد المنح محدود.
+- ما بتغطي المعيشة ولا السكن.
+
+كيف تقدّم؟
+- قدّم على البرنامج بأسرع وقت (لازم طلب البرنامج يكون واصل لحد 5 شباط 2027 إذا لسا ما معك قبول).
+- بعدها عبّي طلب المنحة من رابط Apply Now بصفحة المنحة حسب تعليمات 2027/28.
+- النتائج بتطلع تقريبًا بعد 7 أسابيع من الموعد عن طريق SISWeb.
+
+آخر موعد: 28 شباط 2027 لطلاب الشرق الأوسط وأفريقيا (بكالوريوس وماجستير)، و31 آذار 2027 لباقي الطلاب.',
+  'منح دراسية',
+  'جامعة كلية دبلن UCD',
+  'إيرلندا',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  null,
+  false, false, true,
+  'https://www.ucd.ie/global/scholarships/globalexcellencescholarships',
+  'https://www.ucd.ie/global/scholarships/globalexcellencescholarships',
+  'University College Dublin', 'https://www.ucd.ie/global/scholarships/globalexcellencescholarships',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ucd-global-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'ucd-global-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ucd-global-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز الدولية من جامعة سانت أندروز للبكالوريوس 2027 (رسوم كاملة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'st-andrews-intl-excellence-ug-2027',
+  'منحة التميّز الدولية من جامعة سانت أندروز للبكالوريوس 2027 (رسوم كاملة)',
+  true,
+  'جامعة سانت أندروز الاسكتلندية بتعطي منحة بتغطي الرسوم الدراسية كاملة طول سنين البكالوريوس لطالب دولي متميّز بيبدأ 2027. آخر موعد 27 كانون الثاني 2027.',
+  'منحة التميّز الدولية (International Excellence Scholarship) بجامعة سانت أندروز، من أعرق جامعات بريطانيا.
+
+مين بقدر يقدّم؟
+- طالب مصنّف "Overseas" بالرسوم، بيبدأ سنة أولى بكالوريوس بـ 2027 (أو دخول مباشر للسنة الثانية، بس مش تحويل من جامعة ثانية).
+- مستثنى: الطب وبرامج BA International Honours المشتركة مع William & Mary.
+- ما في شرط جنسية.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة لكل سنة من سنين البكالوريوس (منحة وحدة بس، فالمنافسة قوية).
+- ما بتغطي المعيشة ولا السكن.
+
+كيف تقدّم؟
+- قدّم على البرنامج أول، وبعد يومين عمل بتوصلك بيانات الدخول على My Application.
+- من قسم Scholarships and Funding عبّي نموذج "University of St Andrews International Undergraduate Scholarships" (ما لازم تستنى القبول).
+- النتائج بأسبوع 17 آذار 2027.
+
+آخر موعد: الأربعاء 27 كانون الثاني 2027.',
+  'منح دراسية',
+  'جامعة سانت أندروز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-27',
+  null,
+  false, false, true,
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/',
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/',
+  'University of St Andrews', 'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'st-andrews-intl-excellence-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'st-andrews-intl-excellence-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'st-andrews-intl-excellence-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة سانت أندروز الدولية للبكالوريوس حسب الحاجة المادية 2027 (10,000 جنيه سنويًا) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'st-andrews-intl-ug-need-2027',
+  'منحة سانت أندروز الدولية للبكالوريوس حسب الحاجة المادية 2027 (10,000 جنيه سنويًا)',
+  true,
+  'منحة من جامعة سانت أندروز بقيمة 10,000 جنيه بالسنة من الرسوم طول البكالوريوس، للطلاب الدوليين اللي وضعهم المادي صعب. آخر موعد 27 كانون الثاني 2027.',
+  'منحة سانت أندروز الدولية للبكالوريوس (International Undergraduate Scholarship) بتنعطى على أساس الحاجة المادية.
+
+مين بقدر يقدّم؟
+- طالب مصنّف "Overseas" بالرسوم، بيبدأ سنة أولى بكالوريوس بـ 2027 (أو دخول مباشر للسنة الثانية).
+- الاختيار حسب دخل العيلة والظروف المادية، وبتقدر تذكر إذا كان عندك دعم مادي سابق، أو بتعيش بمنطقة محرومة، أو عندك إعاقة.
+
+شو بتغطي؟
+- 4 منح على الأقل، كل وحدة 10,000 جنيه إسترليني خصم من الرسوم كل سنة من سنين الدراسة.
+
+الأوراق المطلوبة
+- دخل العيلة السنوي الإجمالي بالجنيه الإسترليني (مع سعر الصرف إذا عملتك غير).
+
+كيف تقدّم؟
+- قدّم على البرنامج أول، وبعدها عبّي نموذج "University of St Andrews International Undergraduate Scholarships" على My Application (نفس النموذج بيدخلك كمان لمنحة التميّز).
+- النتائج بنص آذار 2027.
+
+آخر موعد: الأربعاء 27 كانون الثاني 2027.',
+  'منح دراسية',
+  'جامعة سانت أندروز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-27',
+  null,
+  false, false, true,
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/',
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/',
+  'University of St Andrews', 'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'st-andrews-intl-ug-need-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'st-andrews-intl-ug-need-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'st-andrews-intl-ug-need-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة سانت ليونارد للماجستير الدولي من جامعة سانت أندروز 2027 (لحد رسوم كاملة وراتب) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'st-leonards-masters-intl-2027',
+  'منحة سانت ليونارد للماجستير الدولي من جامعة سانت أندروز 2027 (لحد رسوم كاملة وراتب)',
+  true,
+  'جامعة سانت أندروز بتعطي منح ماجستير للطلاب الدوليين بمستويات مختلفة: أعلاها بتغطي الرسوم كاملة مع راتب 18,000 جنيه. آخر موعد 3 شباط 2027.',
+  'منحة سانت ليونارد للماجستير (St Leonard''s Masters Scholarship - International) لسنة 2027.
+
+مين بقدر يقدّم؟
+- طالب مصنّف "Overseas" بالرسوم، من أي دولة.
+- دراسة دوام كامل بماجستير مدته سنة (أو أول سنة من iPhD أو MPhil أو MFA)، بتبدأ أيلول 2027 أو كانون الثاني 2028.
+- مش للدكتوراه ولا الدبلومات ولا البرامج أونلاين.
+
+شو بتغطي؟ (3 مستويات)
+- Global Widening Participation: رسوم كاملة + راتب 18,000 جنيه + حجز غرفة سكن (أجرة السكن عليك).
+- Leadership: خصم 75% من الرسوم + لحد 2,000 جنيه للتطوير المهني.
+- Excellence: خصم 25% أو 50% من الرسوم.
+
+الأوراق المطلوبة
+- توصيتين (أكاديمية وشخصية) وكشف العلامات.
+
+كيف تقدّم؟
+- قدّم على البرنامج أول، وبعدها من My Application ادخل Scholarships and Funding ودوّر على "St Leonard''s Masters Scholarship (International)".
+
+آخر موعد: الأربعاء 3 شباط 2027.',
+  'منح دراسية',
+  'جامعة سانت أندروز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-03',
+  null,
+  false, false, true,
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international',
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international',
+  'University of St Andrews', 'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'st-leonards-masters-intl-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'st-leonards-masters-intl-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'st-leonards-masters-intl-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة كلية الهندسة بجامعة ستراثكلايد للماجستير الدولي أيلول 2027 (6,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'strathclyde-engineering-intl-pgt-2027',
+  'منحة كلية الهندسة بجامعة ستراثكلايد للماجستير الدولي أيلول 2027 (6,000 جنيه)',
+  true,
+  'جامعة ستراثكلايد بغلاسكو بتخصم 6,000 جنيه من رسوم الماجستير بكلية الهندسة للطلاب الدوليين اللي بيبدؤوا أيلول 2027، وبتنعطى تلقائيًا. آخر موعد 27 آب 2027.',
+  'منحة كلية الهندسة الدولية للماجستير (Faculty of Engineering International Scholarship) بجامعة ستراثكلايد، لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (من خارج الاتحاد الأوروبي) بيدفع رسومه بنفسه.
+- معك قبول بماجستير دراسي دوام كامل بكلية الهندسة بغلاسكو (هندسة، عمارة، هندسة بحرية وغيرها).
+- مش للي ممولين بالكامل من حكومة أو سفارة.
+
+شو بتغطي؟
+- 6,000 جنيه إسترليني خصم من الرسوم الدراسية.
+- في كمان عدد محدود من جوائز العميد للتميّز (9,000 لـ 12,000 جنيه).
+
+كيف تقدّم؟
+- ما في طلب منفصل: المنحة بتنعطى تلقائيًا للمقبولين المؤهلين وبتظهر بملفك بعد ما تدفع العربون.
+
+آخر موعد: 27 آب 2027 (فتحت 2 تشرين الثاني 2026).',
+  'منح دراسية',
+  'جامعة ستراثكلايد',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-08-27',
+  null,
+  false, false, true,
+  'https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarshippgtseptember2027/',
+  'https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarshippgtseptember2027/',
+  'University of Strathclyde', 'https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarshippgtseptember2027/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'strathclyde-engineering-intl-pgt-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'strathclyde-engineering-intl-pgt-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'strathclyde-engineering-intl-pgt-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة كلية العلوم الإنسانية والاجتماعية بجامعة ستراثكلايد للماجستير الدولي 2027 (6,000 لـ 8,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'strathclyde-hass-intl-masters-2027',
+  'منحة كلية العلوم الإنسانية والاجتماعية بجامعة ستراثكلايد للماجستير الدولي 2027 (6,000 لـ 8,000 جنيه)',
+  true,
+  'خصم 6,000 أو 8,000 جنيه من رسوم الماجستير بكلية العلوم الإنسانية والاجتماعية بجامعة ستراثكلايد للطلاب الدوليين، بيبدأ أيلول 2027 وبتنعطى تلقائيًا.',
+  'منح الماجستير الدولية بكلية العلوم الإنسانية والاجتماعية (Humanities & Social Sciences International Masters Scholarships) بجامعة ستراثكلايد لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (من خارج الاتحاد الأوروبي) بيدفع رسومه بنفسه.
+- معك قبول ببرنامج ماجستير أو MSW أو PGDE دوام كامل بالحرم الجامعي.
+- البرامج أونلاين والدبلومات مش مشمولة.
+
+شو بتغطي؟
+- 8,000 جنيه لماجستيرات القانون وعلم النفس والصحة.
+- 6,000 جنيه لباقي البرامج المؤهلة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنعطى تلقائيًا بعد ما الجامعة تتأكد إنك دفعت العربون.
+
+آخر موعد: 31 آب 2027 (لازم يكون العربون مدفوع لهالتاريخ).',
+  'منح دراسية',
+  'جامعة ستراثكلايد',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-08-31',
+  null,
+  false, false, true,
+  'https://www.strath.ac.uk/studywithus/scholarships/humanitiessocialsciencesinternationalmastersscholarshipsseptember/',
+  'https://www.strath.ac.uk/studywithus/scholarships/humanitiessocialsciencesinternationalmastersscholarshipsseptember/',
+  'University of Strathclyde', 'https://www.strath.ac.uk/studywithus/scholarships/humanitiessocialsciencesinternationalmastersscholarshipsseptember/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'strathclyde-hass-intl-masters-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'strathclyde-hass-intl-masters-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'strathclyde-hass-intl-masters-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة أبردين العالمية للماجستير 2027/28 (8,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'aberdeen-global-scholarship-pg-2027',
+  'منحة أبردين العالمية للماجستير 2027/28 (8,000 جنيه)',
+  true,
+  'جامعة أبردين الاسكتلندية بتخصم 8,000 جنيه من رسوم الماجستير للطلاب الدوليين اللي بيدفعوا على حسابهم، وبتنعطى تلقائيًا بدون طلب.',
+  'منحة أبردين العالمية للدراسات العليا (Aberdeen Global Scholarship - Postgraduate) للسنتين الدراسيتين 2026/27 و2027/28.
+
+مين بقدر يقدّم؟
+- طالب ماجستير (دراسي أو بحثي) دوام كامل بالحرم الجامعي بأبردين، مصنّف دولي بالرسوم.
+- بتدفع على حسابك: مش ممول بالكامل من جهة ثانية ولا معك منحة كاملة ثانية من الجامعة.
+- مستثنى: DPLP وPGDE وطب الأسنان.
+
+شو بتغطي؟
+- 8,000 جنيه إسترليني خصم من الرسوم الدراسية.
+
+كيف تقدّم؟
+- ما في طلب: المنحة بتنحط تلقائيًا للمؤهلين وبتظهر على الـ CAS.
+
+آخر موعد: ما في موعد، متاحة لحد إشعار آخر.',
+  'منح دراسية',
+  'جامعة أبردين',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'متاحة لحد إشعار آخر (بتنعطى تلقائيًا)',
+  true, false, true,
+  'https://www.abdn.ac.uk/study/funding/561',
+  'https://www.abdn.ac.uk/study/funding/561',
+  'University of Aberdeen', 'https://www.abdn.ac.uk/study/funding/561',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'aberdeen-global-scholarship-pg-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'aberdeen-global-scholarship-pg-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'aberdeen-global-scholarship-pg-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز العالمية من جامعة دندي للبكالوريوس والماجستير أيلول 2027 (3,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dundee-global-excellence-2027',
+  'منحة التميّز العالمية من جامعة دندي للبكالوريوس والماجستير أيلول 2027 (3,000 جنيه)',
+  true,
+  'جامعة دندي الاسكتلندية بتخصم 3,000 جنيه من الرسوم للطلاب الدوليين المتفوقين بالبكالوريوس والماجستير اللي بيبدؤوا أيلول 2027، بدون طلب منفصل.',
+  'منحة التميّز العالمية (Global Excellence Scholarship) بجامعة دندي لدفعة أيلول 2027، والشرق الأوسط من المناطق المؤهلة.
+
+مين بقدر يقدّم؟
+- طالب دولي بالرسوم (حسب رسالة القبول)، دوام كامل بالحرم الجامعي.
+- ماجستير: قبول ببرنامج رسومه 19,900 جنيه أو أكثر، ومعدل يعادل الدرجة الأولى البريطانية (First Class).
+- بكالوريوس: قبول ببرنامج رسومه 19,450 جنيه أو أكثر (غير الطب وطب الأسنان)، ونتائج تعادل AAB بالـ A-level.
+
+شو بتغطي؟
+- 3,000 جنيه إسترليني خصم من الرسوم.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بس ارفع شهاداتك النهائية، وقسم القبول بيراجعها (ما بتنعطى على العلامات المتوقعة).
+
+آخر موعد: الخميس 14 تشرين الأول 2027.',
+  'منح دراسية',
+  'جامعة دندي',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-10-14',
+  null,
+  false, false, true,
+  'https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-september-2027',
+  'https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-september-2027',
+  'University of Dundee', 'https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-september-2027',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dundee-global-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'dundee-global-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dundee-global-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة رئيس جامعة ستيرلنغ للماجستير الدولي 2027-28 (7,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'stirling-vc-pg-intl-2027',
+  'منحة رئيس جامعة ستيرلنغ للماجستير الدولي 2027-28 (7,000 جنيه)',
+  true,
+  'جامعة ستيرلنغ الاسكتلندية بتعطي 100 منحة خصم 7,000 جنيه من رسوم السنة الأولى للماجستير، للطلاب الدوليين اللي بيبدؤوا أيلول 2027 أو كانون الثاني 2028.',
+  'منحة رئيس الجامعة للدراسات العليا الدولية (Vice Chancellor''s Postgraduate International Scholarship) بجامعة ستيرلنغ.
+
+مين بقدر يقدّم؟
+- طالب جديد مصنّف دولي بالرسوم، من أي دولة، وبيدفع على حسابه.
+- معك قبول (مشروط أو نهائي) بماجستير دراسي دوام كامل بحرم ستيرلنغ، بيبدأ أيلول 2027 أو كانون الثاني 2028.
+- مستثنى: البرامج أونلاين وMRes وMPhil.
+
+شو بتغطي؟
+- 7,000 جنيه إسترليني خصم من رسوم السنة الأولى (100 منحة).
+
+كيف تقدّم؟
+- عبّي نموذج "Vice Chancellor''s Scholarship Application 2027-28" من صفحة المنحة.
+- إذا انقبلت لازم تدفع عربون 1,000 جنيه بالموعد المكتوب برسالة العرض.
+- التقديم على دفعات، وكل ما قدّمت بكير أحسن.
+
+آخر موعد: آخر دفعة بتسكّر 30 تشرين الأول 2027 (لبداية كانون الثاني 2028).',
+  'منح دراسية',
+  'جامعة ستيرلنغ',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-10-30',
+  null,
+  false, false, true,
+  'https://www.stir.ac.uk/scholarships/general/postgraduate/vice-chancellors-postgraduate-international-scholarship/',
+  'https://www.stir.ac.uk/scholarships/general/postgraduate/vice-chancellors-postgraduate-international-scholarship/',
+  'University of Stirling', 'https://www.stir.ac.uk/scholarships/general/postgraduate/vice-chancellors-postgraduate-international-scholarship/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'stirling-vc-pg-intl-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'stirling-vc-pg-intl-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'stirling-vc-pg-intl-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة ستيرلنغ الدولية للبكالوريوس 2027 (10,000 جنيه على 4 سنين) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'stirling-intl-ug-scholarship-2027',
+  'منحة جامعة ستيرلنغ الدولية للبكالوريوس 2027 (10,000 جنيه على 4 سنين)',
+  true,
+  'جامعة ستيرلنغ بتخصم 2,500 جنيه كل سنة (10,000 على 4 سنين) من رسوم البكالوريوس لكل الطلاب الدوليين المقبولين، تلقائيًا وبدون طلب.',
+  'المنحة الدولية للبكالوريوس (International Undergraduate Scholarship) بجامعة ستيرلنغ الاسكتلندية.
+
+مين بقدر يقدّم؟
+- كل الطلاب الدوليين (حسب تصنيف الرسوم) من أي دولة.
+- معك قبول ببكالوريوس دوام كامل بيبدأ كانون الثاني 2027 أو أيلول 2027 أو كانون الثاني 2028.
+
+شو بتغطي؟
+- 2,500 جنيه إسترليني خصم من الرسوم كل سنة، يعني 10,000 جنيه على 4 سنين.
+- ما بتنجمع مع منح ستيرلنغ الثانية (إلا منحة الرياضة).
+
+كيف تقدّم؟
+- ما في طلب منفصل: الجامعة بتحددك تلقائيًا من طلب القبول.
+
+آخر موعد: ما في موعد منفصل، بتمشي مع مواعيد القبول.',
+  'منح دراسية',
+  'جامعة ستيرلنغ',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'بتنعطى تلقائيًا مع القبول (دفعات 2027 وكانون الثاني 2028)',
+  true, false, true,
+  'https://www.stir.ac.uk/scholarships/general/undergraduate/international-undergraduate-scholarship',
+  'https://www.stir.ac.uk/scholarships/general/undergraduate/international-undergraduate-scholarship',
+  'University of Stirling', 'https://www.stir.ac.uk/scholarships/general/undergraduate/international-undergraduate-scholarship',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'stirling-intl-ug-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'stirling-intl-ug-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'stirling-intl-ug-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الحكومة الصينية للماجستير والدكتوراه بجامعة تسينغهوا 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'tsinghua-cgs-graduate-2027',
+  'منحة الحكومة الصينية للماجستير والدكتوراه بجامعة تسينغهوا 2027',
+  true,
+  'جامعة تسينغهوا ببكين فتحت قبول 2027 للطلاب الدوليين بالماجستير والدكتوراه، ومعه منحة الحكومة الصينية الكاملة (رسوم وسكن وراتب وتأمين). كل قسم إله موعد لحد شباط 2027.',
+  'قبول جامعة تسينغهوا للطلاب الدوليين بالماجستير والدكتوراه لسنة 2027، ومعه منح.
+
+مين بقدر يقدّم؟
+- أجنبي ما معه جنسية صينية، ومعه جواز ساري.
+- للماجستير: بكالوريوس. للدكتوراه: ماجستير (و39 قسم بيقبلوا حملة البكالوريوس مباشرة بالدكتوراه).
+- 54 قسم، منهم 40 برنامج بالإنجليزي. شروط اللغة والخبرة بتختلف حسب البرنامج.
+
+شو بتغطي؟
+- منحة الحكومة الصينية (CGS) الكاملة: الرسوم، سكن مجاني أو بدل سكن، راتب شهري، وتأمين صحي. في كمان نسخة جزئية.
+- منحة حكومة بكين (BGS): الرسوم والتأمين الصحي لسنة.
+
+ملاحظات
+- رسوم الطلب 800 يوان.
+- إذا بدك منحة الحكومة الصينية، جهّز شهادة HSK إذا البرنامج بطلبها.
+
+آخر موعد: كل قسم إله موعد مكتوب بدليل البرامج، والتقديم عمومًا بين أيلول وشباط. الجامعة بتنصح تقدّم قبل الموعد بأسبوعين لـ 3 (عطلة الشتاء من 21 كانون الثاني لـ 17 شباط 2027).',
+  'منح دراسية',
+  'جامعة تسينغهوا',
+  'الصين',
+  'FULLY_FUNDED',
+  null,
+  'كل قسم إله موعد (التقديم بين أيلول 2026 وشباط 2027)',
+  false, true, true,
+  'https://yz.tsinghua.edu.cn/en/info/1035/1581.htm',
+  'https://yz.tsinghua.edu.cn/en/info/1035/1581.htm',
+  'Tsinghua University Graduate Admissions', 'https://yz.tsinghua.edu.cn/en/info/1035/1581.htm',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'tsinghua-cgs-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'tsinghua-cgs-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'tsinghua-cgs-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح جامعة مدينة دبلن DCU للطلاب من خارج أوروبا 2027-28 (لحد 6,100 يورو) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dcu-international-scholarships-2027',
+  'منح جامعة مدينة دبلن DCU للطلاب من خارج أوروبا 2027-28 (لحد 6,100 يورو)',
+  true,
+  'جامعة مدينة دبلن (DCU) بإيرلندا بتخصم من 1,850 لـ 6,100 يورو من رسوم البكالوريوس والماجستير للطلاب من خارج الاتحاد الأوروبي، تلقائيًا مع القبول.',
+  'منح DCU الدولية للطلاب من خارج الاتحاد الأوروبي لسنة 2027-28.
+
+مين بقدر يقدّم؟
+- طالب من خارج الاتحاد الأوروبي معه قبول بواحد من البرامج المذكورة بصفحة المنحة (بكالوريوس أو ماجستير دوام كامل).
+
+شو بتغطي؟ (خصم من الرسوم حسب الكلية)
+- العلوم والصحة: 6,100 يورو للبكالوريوس (معظم البرامج)، و4,500 لـ 5,000 يورو للماجستير.
+- الهندسة والحاسوب: 5,000 يورو للبكالوريوس و4,400 يورو للماجستير.
+- كلية الأعمال: 2,800 يورو للبكالوريوس و2,000 يورو للماجستير.
+- العلوم الإنسانية والاجتماعية: 1,850 يورو للبكالوريوس و2,000 يورو للماجستير.
+- في كمان منحة الجدارة (DCU Merit Scholarship) للمتفوقين.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتندرس تلقائيًا لما تقدّم على DCU، وبيوصلك إيميل إذا أخذتها.
+
+آخر موعد: ما في موعد منفصل، بتمشي مع مواعيد القبول.',
+  'منح دراسية',
+  'جامعة مدينة دبلن DCU',
+  'إيرلندا',
+  'PARTIALLY_FUNDED',
+  null,
+  'بتنعطى تلقائيًا مع القبول لسنة 2027-28',
+  true, false, true,
+  'https://www.dcu.ie/global/dcu-international-scholarships-non-eu-students-2027-28',
+  'https://www.dcu.ie/global/dcu-international-scholarships-non-eu-students-2027-28',
+  'Dublin City University', 'https://www.dcu.ie/global/dcu-international-scholarships-non-eu-students-2027-28',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dcu-international-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'dcu-international-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dcu-international-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة رئيس جامعة نيوكاسل الدولية للبكالوريوس 2027 (7,000 جنيه سنويًا) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'newcastle-vcis-ug-2027',
+  'منحة رئيس جامعة نيوكاسل الدولية للبكالوريوس 2027 (7,000 جنيه سنويًا)',
+  true,
+  'جامعة نيوكاسل البريطانية بتخصم 7,000 جنيه كل سنة من رسوم البكالوريوس لطلاب دول محددة منها مصر والأردن والإمارات والمغرب والجزائر والبحرين. قدّم على UCAS لحد 13 كانون الثاني 2027.',
+  'منح رئيس الجامعة الدولية للبكالوريوس (Vice-Chancellor''s International Scholarships) بجامعة نيوكاسل لدفعة أيلول 2027. المنحة لدول محددة.
+
+مين بقدر يقدّم؟
+- مقيم بواحدة من الدول المؤهلة، ومن الدول العربية: الجزائر، البحرين، مصر، الأردن، المغرب، الإمارات.
+- مصنّف دولي بالرسوم ومعك قبول ببرنامج بكالوريوس مؤهل بحرم نيوكاسل لسنة 2027/28.
+
+شو بتغطي؟
+- 7,000 جنيه إسترليني بالسنة خصم من الرسوم، طول مدة البرنامج.
+
+كيف تقدّم؟
+- ما في نموذج منفصل: بتندرس تلقائيًا من طلبك على UCAS.
+- إذا وصلك عرض لحد 31 آذار 2027، لازم تقبله (Firm أو Insurance) لحد 3 أيار 2027.
+
+آخر موعد: 13 كانون الثاني 2027 (موعد UCAS للنظر المتساوي)، والمنح بتتوزع طول السنة.',
+  'منح دراسية',
+  'جامعة نيوكاسل',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-13',
+  null,
+  false, false, true,
+  'https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international',
+  'https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international',
+  'Newcastle University', 'https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'newcastle-vcis-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'newcastle-vcis-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'البحرين' union all select 'مصر' union all select 'الأردن' union all select 'المغرب' union all select 'الإمارات') n
+where o.slug = 'newcastle-vcis-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة قادة المستقبل من جامعة لوبورو للماجستير أيلول 2027 (10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'loughborough-future-leaders-2027',
+  'منحة قادة المستقبل من جامعة لوبورو للماجستير أيلول 2027 (10,000 جنيه)',
+  true,
+  'جامعة لوبورو البريطانية بتخصم 10,000 جنيه من رسوم الماجستير للطلاب الدوليين اللي بيبدؤوا أيلول 2027. آخر موعد 3 أيار 2027.',
+  'منحة قادة المستقبل (Future Leaders Scholarship) بجامعة لوبورو لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي بالرسوم معه قبول بماجستير دراسي بلوبورو لأيلول 2027 قبل ما يقدّم على المنحة.
+- بتدفع على حسابك وبتقدر تثبت إنك قادر تغطي باقي الرسوم والمعيشة.
+
+شو بتغطي؟
+- 10,000 جنيه إسترليني خصم من الرسوم لسنة دراسية وحدة.
+- المنح ما بتنجمع، وإذا أخذت أكثر من وحدة بتاخذ الأعلى.
+
+كيف تقدّم؟
+- عبّي نموذج الطلب من صفحة المنحة بعد ما يوصلك القبول.
+- القرارات بتطلع لحد 1 تموز 2027.
+
+آخر موعد: 3 أيار 2027.',
+  'منح دراسية',
+  'جامعة لوبورو',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-05-03',
+  null,
+  false, false, true,
+  'https://lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/future-leaders-scholarship/',
+  'https://lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/future-leaders-scholarship/',
+  'Loughborough University', 'https://lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/future-leaders-scholarship/',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'loughborough-future-leaders-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'loughborough-future-leaders-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'loughborough-future-leaders-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة كنت الدولية للماجستير أيلول 2027 (5,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'kent-international-pgt-2027',
+  'منحة جامعة كنت الدولية للماجستير أيلول 2027 (5,000 جنيه)',
+  true,
+  'جامعة كنت البريطانية بتخصم 5,000 جنيه من رسوم الماجستير للطلاب الدوليين اللي بيدفعوا على حسابهم وبيبدؤوا أيلول 2027، بدون طلب منفصل.',
+  'منحة كنت الدولية للماجستير الدراسي (Kent International Scholarship Postgraduate Taught) لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (Overseas) بيدفع الرسوم بنفسه مباشرة للجامعة.
+- قدّمت على ماجستير دراسي دوام كامل بحرم جامعة كنت.
+- مستثنى: برامج ما قبل الماجستير، الدراسة عن بعد، الدبلومات، وبعض البرامج المزدوجة.
+
+شو بتغطي؟
+- 5,000 جنيه إسترليني خصم من الرسوم.
+- بتنجمع مع منحة التميّز الدولية بكنت ومنح الرياضة والموسيقى.
+
+كيف تقدّم؟
+- ما في طلب: لما يصير قبولك "unconditional firm" قبل الموعد، الجامعة بتتواصل معك بعرض المنحة ولازم تقبله.
+
+آخر موعد: 8 أيلول 2027، الساعة 5 مساءً بتوقيت بريطانيا.',
+  'منح دراسية',
+  'جامعة كنت',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-09-08',
+  null,
+  false, false, true,
+  'https://www.kent.ac.uk/scholarships/search/FNADKINTSS01',
+  'https://www.kent.ac.uk/scholarships/search/FNADKINTSS01',
+  'University of Kent', 'https://www.kent.ac.uk/scholarships/search/FNADKINTSS01',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'kent-international-pgt-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'kent-international-pgt-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'kent-international-pgt-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة كنت الدولية للبكالوريوس أيلول 2027 (لحد 5,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'kent-international-ug-2027',
+  'منحة جامعة كنت الدولية للبكالوريوس أيلول 2027 (لحد 5,000 جنيه)',
+  true,
+  'جامعة كنت بتخصم لحد 5,000 جنيه (3,000 أول سنة و2,000 ثاني سنة) من رسوم البكالوريوس للطلاب الدوليين اللي بيبدؤوا أيلول 2027.',
+  'منحة كنت الدولية للبكالوريوس (Kent International Scholarship for Undergraduates) لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (Overseas) بيدفع الرسوم بنفسه مباشرة للجامعة.
+- بكالوريوس دوام كامل.
+- مستثنى: الدراسة عن بعد، البرامج القصيرة، كلية Kent and Medway للطب، كلية الصيدلة، وبعض مسارات الشركاء.
+
+شو بتغطي؟
+- لحد 5,000 جنيه: 3,000 بالسنة الأولى و2,000 بالسنة الثانية (3,000 بس إذا البرنامج سنة وحدة).
+
+كيف تقدّم؟
+- ما في طلب: لما يصير قبولك "unconditional firm" قبل الموعد، الجامعة بتبعتلك عرض المنحة ولازم تقبله.
+
+آخر موعد: 8 أيلول 2027، الساعة 5 مساءً بتوقيت بريطانيا.',
+  'منح دراسية',
+  'جامعة كنت',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-09-08',
+  null,
+  false, false, true,
+  'https://www.kent.ac.uk/scholarships/search/FNADKISFUG01',
+  'https://www.kent.ac.uk/scholarships/search/FNADKISFUG01',
+  'University of Kent', 'https://www.kent.ac.uk/scholarships/search/FNADKISFUG01',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'kent-international-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'kent-international-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'kent-international-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الجدارة الدولية من جامعة ليستر للبكالوريوس 2027 (5,000 جنيه سنويًا) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'leicester-intl-ug-merit-2027',
+  'منحة الجدارة الدولية من جامعة ليستر للبكالوريوس 2027 (5,000 جنيه سنويًا)',
+  true,
+  'جامعة ليستر البريطانية بتخصم 5,000 جنيه كل سنة من رسوم البكالوريوس للطلاب الدوليين اللي علاماتهم أعلى من شرط القبول بدرجتين، تلقائيًا.',
+  'منحة الجدارة الدولية للبكالوريوس (International Undergraduate Merit Scholarship) بجامعة ليستر، للدفعات اللي بتبدأ بين كانون الثاني 2027 ونيسان 2028.
+
+مين بقدر يقدّم؟
+- طالب مصنّف دولي بالرسوم (طلاب تايلند إلهم منحة ثانية).
+- علاماتك أعلى من شرط القبول بدرجتين (مثلًا إذا الشرط ABB لازم يكون عندك AAA أو ما يعادلها بشهادتك).
+- بكالوريوس دوام كامل بالحرم الجامعي. مستثنى: الطب وLLB Maitrise وسنوات التأسيس.
+
+شو بتغطي؟
+- 5,000 جنيه إسترليني خصم من الرسوم كل سنة.
+
+كيف تقدّم؟
+- ما في طلب: بتندرس تلقائيًا وبيوصلك إشعار لما تسلّم نتائجك النهائية.
+
+آخر موعد: ما في موعد منفصل، بتمشي مع مواعيد القبول.',
+  'منح دراسية',
+  'جامعة ليستر',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'بتنعطى تلقائيًا عند تسليم النتائج النهائية',
+  true, false, true,
+  'https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/international-undergraduate-merit-scholarship',
+  'https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/international-undergraduate-merit-scholarship',
+  'University of Leicester', 'https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/international-undergraduate-merit-scholarship',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'leicester-intl-ug-merit-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'leicester-intl-ug-merit-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'leicester-intl-ug-merit-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز العالمية من جامعة كوين ماري لندن للماجستير أيلول 2027 (8,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'qmul-global-excellence-pgt-2027',
+  'منحة التميّز العالمية من جامعة كوين ماري لندن للماجستير أيلول 2027 (8,000 جنيه)',
+  true,
+  'جامعة كوين ماري بلندن بتخصم 8,000 جنيه من رسوم الماجستير للطلاب الدوليين الحاصلين على تقدير ممتاز، لدفعة أيلول 2027. المنح بتتوزع أول بأول لحد نيسان 2027.',
+  'منحة التميّز العالمية للماجستير (Global Excellence Scholarship - Postgraduate Taught) بجامعة كوين ماري لندن لدفعة أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب مصنّف "Overseas" بالرسوم، من أي دولة.
+- عندك (أو متوقع تاخذ) بكالوريوس بتقدير يعادل الدرجة الأولى البريطانية (First Class).
+- معك قبول بماجستير دوام كامل مؤهل. مستثنى: MRes والدبلومات والدراسة عن بعد وبعض البرامج.
+- ما معك منحة ثانية من الجامعة ولا منحة رسوم كاملة.
+
+شو بتغطي؟
+- 8,000 جنيه إسترليني خصم من الرسوم عند التسجيل.
+
+كيف تقدّم؟
+- قدّم على الماجستير وخذ قبول، وبعدها بيوصلك نموذج طلب المنحة بالإيميل (نفس النموذج بيدخلك كمان لمنحتي Global Talent وGlobal Merit).
+
+آخر موعد: المنح بتتوزع أول بأول وعددها مفتوح لحد نيسان 2027، فقدّم بكير.',
+  'منح دراسية',
+  'جامعة كوين ماري لندن',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'بتتوزع أول بأول، وعددها مفتوح لحد نيسان 2027',
+  false, false, true,
+  'https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html',
+  'https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html',
+  'Queen Mary University of London', 'https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'qmul-global-excellence-pgt-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'qmul-global-excellence-pgt-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'qmul-global-excellence-pgt-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح التميّز الدولية من جامعة ليدز للماجستير 2027 (3,000 لـ 16,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'leeds-masters-intl-excellence-2027',
+  'منح التميّز الدولية من جامعة ليدز للماجستير 2027 (3,000 لـ 16,000 جنيه)',
+  true,
+  'جامعة ليدز البريطانية بتعطي خصم 3,000 أو 6,000 أو 16,000 جنيه من رسوم الماجستير للطلاب الدوليين اللي بيبدؤوا أيلول 2027. الجولة الأولى بتسكّر 28 شباط 2027.',
+  'منح التميّز الدولية للماجستير (Masters International Excellence Scholarships 2027) بجامعة ليدز.
+
+مين بقدر يقدّم؟
+- طالب مصنّف دولي بالرسوم، بيدفع على حسابه أو ممول جزئيًا.
+- معك قبول (مشروط أو نهائي) بماجستير دراسي دوام كامل بيبدأ أيلول 2027.
+- معدلك (أو المتوقع) 2:1 أو ما يعادله (جيد جدًا تقريبًا)، وعندك خبرة عملية أو نشاطات.
+- مستثنى: MBA والبرامج أونلاين.
+
+شو بتغطي؟
+- خصم من الرسوم بقيمة 3,000 أو 6,000 أو 16,000 جنيه إسترليني.
+
+الأوراق المطلوبة
+- رقم الطالب ورقم الطلب من ليدز، ونبذة 100 كلمة ليش بتقدّم وكيف المنحة بتخدم أهدافك.
+
+كيف تقدّم؟
+- عبّي النموذج أونلاين (ما بتقدر تحفظ وترجع، فجهّز كل شي قبل). طلب منفصل لكل برنامج.
+
+آخر موعد: الجولة الأولى 28 شباط 2027 (النتائج 2 نيسان)، والجولة الثانية 16 أيار 2027.',
+  'منح دراسية',
+  'جامعة ليدز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  null,
+  false, false, true,
+  'https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027',
+  'https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027',
+  'University of Leeds', 'https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'leeds-masters-intl-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'leeds-masters-intl-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'leeds-masters-intl-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ليدز الإقليمية للماجستير لطلاب مصر 2027 (6,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'leeds-masters-intl-regional-egypt-2027',
+  'منحة ليدز الإقليمية للماجستير لطلاب مصر 2027 (6,000 جنيه)',
+  true,
+  'جامعة ليدز بتخصم 6,000 جنيه من رسوم الماجستير لحاملي الجواز المصري (ودول ثانية غير عربية) اللي بيبدؤوا أيلول 2027، تلقائيًا مع القبول.',
+  'منح ليدز الإقليمية للماجستير (Masters International Regional Scholarships 2027). المنحة لدول محددة، ومصر هي الدولة العربية الوحيدة فيها.
+
+مين بقدر يقدّم؟
+- حامل جواز مصري (أو من الدول الثانية بالقائمة مثل الهند وتركيا وفيتنام).
+- معك قبول بماجستير (بما فيه MRes) بيبدأ أيلول 2027.
+- مستثنى: MBA والبرامج أونلاين وبرنامج LLB القانون لسنتين.
+
+شو بتغطي؟
+- 6,000 جنيه إسترليني خصم من الرسوم.
+
+كيف تقدّم؟
+- ما في طلب: إذا بتحقق الشروط بتاخذها تلقائيًا وبيوصلك إشعار بعد عرض القبول بفترة قصيرة.
+
+آخر موعد: مستمرة، وما في موعد نهائي محدد.',
+  'منح دراسية',
+  'جامعة ليدز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'مستمرة (بتنعطى تلقائيًا مع القبول)',
+  true, false, true,
+  'https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027',
+  'https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027',
+  'University of Leeds', 'https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027',
+  '2026-12-18 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'leeds-masters-intl-regional-egypt-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'leeds-masters-intl-regional-egypt-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat) n
+where o.slug = 'leeds-masters-intl-regional-egypt-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+
 -- ##### دفعة البحث اليومي 2026-12-17 #####
 
 -- ===== منحة جامعة لينيوس للماجستير في السويد 2027 (خصم 50% من الرسوم) =====
