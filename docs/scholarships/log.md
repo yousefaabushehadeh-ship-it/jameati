@@ -42,6 +42,26 @@
 2026-12-17 | skovde-masters-scholarship-2027 | السويد | ALL | https://www.his.se/en/education/admission/bachelor-master-programme-students/scholarships/masters-scholarships/application-masters-scholarships/
 2026-12-17 | kristianstad-university-scholarship-2027 | السويد | ALL | https://www.hkr.se/en/study-at-hkr/non-exchange-student/scholarship/
 2026-12-17 | westminster-iea-ug-2027 | بريطانيا | ALL | https://www.westminster.ac.uk/study/fees-and-funding/scholarships
+2026-12-19 | southampton-feps-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global
+2026-12-19 | southampton-fels-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global
+2026-12-19 | southampton-fss-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/social-science-deans-global
+2026-12-19 | york-international-masters-2027 | بريطانيا | الأردن، مصر، السعودية، الإمارات، الكويت، قطر، البحرين | https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/
+2026-12-19 | bath-global-excellence-pg-2027 | بريطانيا | ALL | https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/
+2026-12-19 | bath-international-excellence-ug-2027 | بريطانيا | ALL | https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/
+2026-12-19 | ucl-global-masters-2027 | بريطانيا | ALL | https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship
+2026-12-19 | reading-masters-excellence-2027 | بريطانيا | ALL | https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/masters-excellence-scholarships
+2026-12-19 | melbourne-intl-undergraduate-2027 | أستراليا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship
+2026-12-19 | melbourne-intl-excellence-ug-2027 | أستراليا | ALL | https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate
+2026-12-19 | melbourne-intl-excellence-graduate-2027 | أستراليا | ALL | https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate
+2026-12-19 | ghent-master-mind-2027 | بلجيكا | ALL | https://www.ugent.be/en/research/funding/globalsouth/master-mind
+2026-12-19 | twente-itc-excellence-2027 | هولندا | الجزائر، جزر القمر، جيبوتي، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن | https://www.utwente.nl/en/education/scholarship-finder/itc-excellence-scholarship-programme/
+2026-12-19 | hit-international-ug-scholarship-2027 | الصين | ALL | https://studyathit.hit.edu.cn/18337/list.htm
+2026-12-19 | york-u-presidents-intl-excellence-2027 | كندا | ALL | https://futurestudents.yorku.ca/presidents-international-scholarship-excellence
+2026-12-19 | adelaide-academic-excellence-50-2027 | أستراليا | ALL | https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/
+2026-12-19 | monash-international-merit-2027 | أستراليا | ALL | https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770
+2026-12-19 | swansea-thrive-bursary-2027 | بريطانيا | البحرين، مصر، الأردن، الكويت، لبنان، المغرب، عُمان، قطر، السعودية، الإمارات | https://swansea.ac.uk/international-students/my-finances/international-scholarships/pg-scholarships/
+2026-12-19 | brunel-vc-pg-intl-excellence-2027 | بريطانيا | ALL | https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728
+2026-12-19 | uq-international-high-achievers-2027 | أستراليا | ALL | https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award
 2026-12-14 | stipendium-hungaricum-2027 | هنغاريا | مصر، البحرين، المغرب، لبنان، فلسطين، الجزائر، العراق، اليمن، سوريا، ليبيا، عُمان، الأردن، الإمارات، السودان | https://stipendiumhungaricum.hu/
 2026-12-14 | gates-cambridge-2027 | بريطانيا | ALL | https://www.gatescambridge.org/programme/the-scholarship/
 2026-12-14 | weidenfeld-hoffmann-oxford-2027 | بريطانيا | الجزائر، البحرين، جزر القمر، جيبوتي، مصر، العراق، الأردن، الكويت، لبنان، ليبيا، موريتانيا، المغرب، عُمان، فلسطين، الصومال، السودان، سوريا، تونس، اليمن | https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme
