@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-18 | ucd-global-excellence-2027 | إيرلندا | ALL | https://www.ucd.ie/global/scholarships/globalexcellencescholarships
+2026-12-18 | st-andrews-intl-excellence-ug-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/
+2026-12-18 | st-andrews-intl-ug-need-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/
+2026-12-18 | st-leonards-masters-intl-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international
+2026-12-18 | strathclyde-engineering-intl-pgt-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarshippgtseptember2027/
+2026-12-18 | strathclyde-hass-intl-masters-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/humanitiessocialsciencesinternationalmastersscholarshipsseptember/
+2026-12-18 | aberdeen-global-scholarship-pg-2027 | بريطانيا | ALL | https://www.abdn.ac.uk/study/funding/561
+2026-12-18 | dundee-global-excellence-2027 | بريطانيا | ALL | https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-september-2027
+2026-12-18 | stirling-vc-pg-intl-2027 | بريطانيا | ALL | https://www.stir.ac.uk/scholarships/general/postgraduate/vice-chancellors-postgraduate-international-scholarship/
+2026-12-18 | stirling-intl-ug-scholarship-2027 | بريطانيا | ALL | https://www.stir.ac.uk/scholarships/general/undergraduate/international-undergraduate-scholarship
+2026-12-18 | tsinghua-cgs-graduate-2027 | الصين | ALL | https://yz.tsinghua.edu.cn/en/info/1035/1581.htm
+2026-12-18 | dcu-international-scholarships-2027 | إيرلندا | ALL | https://www.dcu.ie/global/dcu-international-scholarships-non-eu-students-2027-28
+2026-12-18 | newcastle-vcis-ug-2027 | بريطانيا | الجزائر، البحرين، مصر، الأردن، المغرب، الإمارات | https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international
+2026-12-18 | loughborough-future-leaders-2027 | بريطانيا | ALL | https://lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/future-leaders-scholarship/
+2026-12-18 | kent-international-pgt-2027 | بريطانيا | ALL | https://www.kent.ac.uk/scholarships/search/FNADKINTSS01
+2026-12-18 | kent-international-ug-2027 | بريطانيا | ALL | https://www.kent.ac.uk/scholarships/search/FNADKISFUG01
+2026-12-18 | leicester-intl-ug-merit-2027 | بريطانيا | ALL | https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/international-undergraduate-merit-scholarship
+2026-12-18 | qmul-global-excellence-pgt-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html
+2026-12-18 | leeds-masters-intl-excellence-2027 | بريطانيا | ALL | https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027
+2026-12-18 | leeds-masters-intl-regional-egypt-2027 | بريطانيا | مصر | https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027
 2026-12-17 | linnaeus-university-scholarship-2027 | السويد | ALL | https://lnu.se/en/education/study-at-linnaeus-university/scholarships/
 2026-12-17 | uva-amsterdam-merit-science-2027 | هولندا | ALL | https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science
 2026-12-17 | edinburgh-global-ug-maths-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics
