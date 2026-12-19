@@ -395,6 +395,1102 @@ select o.id, 'ALL' from opportunities o
 where o.slug = 'nl-scholarship-netherlands-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
 
+-- ##### دفعة البحث اليومي 2026-12-19 #####
+
+-- ===== منحة عميد كلية الهندسة والعلوم الفيزيائية بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'southampton-feps-global-talent-2027',
+  'منحة عميد كلية الهندسة والعلوم الفيزيائية بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه)',
+  true,
+  'جامعة ساوثهامبتون البريطانية بتعطي لحد 5 منح بقيمة 10,000 جنيه خصم من الرسوم لطلاب الماجستير الدوليين بكلية الهندسة والعلوم الفيزيائية. كل الدول العربية مؤهلة، وآخر موعد 30 نيسان 2027.',
+  'منحة Dean of Faculty of Engineering and Physical Sciences Global Talent Award من جامعة ساوثهامبتون (University of Southampton) لطلاب الماجستير الدوليين بكلية الهندسة والعلوم الفيزيائية. عددها لحد 5 منح موزعة على أربع مدارس بالكلية.
+
+مين بقدر يقدّم؟
+- مقيم إقامة دائمة بدولة من القائمة المؤهلة (كل الدول العربية موجودة فيها) وبتدفع رسوم الطلاب الدوليين على حسابك (مش مبتعث).
+- معك قبول مشروط أو نهائي ببرنامج ماجستير دوام كامل بالحرم الجامعي بساوثهامبتون.
+- علاماتك أعلى من شروط القبول للبرنامج.
+- ما بتشمل PGCert/PGDip ولا الدكتوراه ولا التعليم عن بعد ولا فروع ماليزيا ودلهي.
+
+شو بتغطي؟
+- خصم 10,000 جنيه إسترليني من الرسوم الدراسية.
+- ما في مصروف معيشة ولا سكن.
+
+الأوراق المطلوبة
+- طلب القبول على البرنامج أولًا.
+- نموذج طلب المنحة مع بيان قصير (لحد 250 كلمة): ليش اخترت البرنامج، وكيف مرتبط بخبرتك وأهدافك، وكيف أهدافك بتساهم بعالم أكثر استدامة وشمولًا.
+
+آخر موعد: 30 نيسان 2027 الساعة 5 مساءً بتوقيت بريطانيا، وما بيقبلوا طلبات متأخرة.',
+  'منح دراسية',
+  'جامعة ساوثهامبتون',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  null,
+  false, false, true,
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global',
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global',
+  'University of Southampton', 'https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'southampton-feps-global-talent-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'southampton-feps-global-talent-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'southampton-feps-global-talent-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة عميد كلية العلوم البيئية وعلوم الحياة بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'southampton-fels-global-talent-2027',
+  'منحة عميد كلية العلوم البيئية وعلوم الحياة بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه)',
+  true,
+  'لحد 5 منح بقيمة 10,000 جنيه خصم من رسوم الماجستير بكلية العلوم البيئية وعلوم الحياة بجامعة ساوثهامبتون، لأصحاب المعدلات العالية من كل الدول العربية. آخر موعد 30 نيسان 2027.',
+  'منحة Dean of Faculty of Environmental and Life Sciences Global Talent Award من جامعة ساوثهامبتون لطلاب الماجستير الدوليين بكلية العلوم البيئية وعلوم الحياة. عددها لحد 5 منح، ولازم يكون معدلك بمستوى مرتبة الشرف الأولى البريطانية (First Class) أو ما يعادله.
+
+مين بقدر يقدّم؟
+- مقيم إقامة دائمة بدولة من القائمة المؤهلة (كل الدول العربية موجودة فيها) وبتدفع رسوم الطلاب الدوليين على حسابك (مش مبتعث).
+- معك قبول مشروط أو نهائي ببرنامج ماجستير دوام كامل بالحرم الجامعي بساوثهامبتون.
+- علاماتك أعلى من شروط القبول للبرنامج.
+- ما بتشمل PGCert/PGDip ولا الدكتوراه ولا التعليم عن بعد ولا فروع ماليزيا ودلهي.
+
+شو بتغطي؟
+- خصم 10,000 جنيه إسترليني من الرسوم الدراسية.
+- ما في مصروف معيشة ولا سكن.
+
+الأوراق المطلوبة
+- طلب القبول على البرنامج أولًا.
+- نموذج طلب المنحة مع بيان قصير (لحد 250 كلمة): ليش اخترت البرنامج، وكيف مرتبط بخبرتك وأهدافك، وكيف أهدافك بتساهم بعالم أكثر استدامة وشمولًا.
+
+آخر موعد: 30 نيسان 2027 الساعة 5 مساءً بتوقيت بريطانيا، وما بيقبلوا طلبات متأخرة.',
+  'منح دراسية',
+  'جامعة ساوثهامبتون',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  null,
+  false, false, true,
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global',
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global',
+  'University of Southampton', 'https://www.southampton.ac.uk/study/fees-funding/scholarships/environmental-life-science-deans-global',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'southampton-fels-global-talent-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'southampton-fels-global-talent-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'southampton-fels-global-talent-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة عميد كلية العلوم الاجتماعية بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'southampton-fss-global-talent-2027',
+  'منحة عميد كلية العلوم الاجتماعية بجامعة ساوثهامبتون للماجستير 2027 (خصم 10,000 جنيه)',
+  true,
+  'لحد 4 منح بقيمة 10,000 جنيه خصم من رسوم ماجستير السنة الواحدة بكلية العلوم الاجتماعية بجامعة ساوثهامبتون (تربية، رياضيات، اقتصاد وسياسة). كل الدول العربية مؤهلة، وآخر موعد 30 نيسان 2027.',
+  'منحة Dean of Faculty of Social Sciences Global Talent Award من جامعة ساوثهامبتون لطلاب ماجستير السنة الواحدة بكلية العلوم الاجتماعية. عددها لحد 4 منح: وحدة لمدرسة التربية، ووحدة لمدرسة العلوم الرياضية، واثنتين لمدرسة الاقتصاد والعلوم الاجتماعية والسياسية.
+
+مين بقدر يقدّم؟
+- مقيم إقامة دائمة بدولة من القائمة المؤهلة (كل الدول العربية موجودة فيها) وبتدفع رسوم الطلاب الدوليين على حسابك (مش مبتعث).
+- معك قبول مشروط أو نهائي ببرنامج ماجستير دوام كامل بالحرم الجامعي بساوثهامبتون.
+- علاماتك أعلى من شروط القبول للبرنامج.
+- ما بتشمل PGCert/PGDip ولا الدكتوراه ولا التعليم عن بعد ولا فروع ماليزيا ودلهي.
+
+شو بتغطي؟
+- خصم 10,000 جنيه إسترليني من الرسوم الدراسية.
+- ما في مصروف معيشة ولا سكن.
+
+الأوراق المطلوبة
+- طلب القبول على البرنامج أولًا.
+- نموذج طلب المنحة مع بيان قصير (لحد 250 كلمة): ليش اخترت البرنامج، وكيف مرتبط بخبرتك وأهدافك، وكيف أهدافك بتساهم بعالم أكثر استدامة وشمولًا.
+
+آخر موعد: 30 نيسان 2027 الساعة 5 مساءً بتوقيت بريطانيا، وما بيقبلوا طلبات متأخرة.',
+  'منح دراسية',
+  'جامعة ساوثهامبتون',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  null,
+  false, false, true,
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/social-science-deans-global',
+  'https://www.southampton.ac.uk/study/fees-funding/scholarships/social-science-deans-global',
+  'University of Southampton', 'https://www.southampton.ac.uk/study/fees-funding/scholarships/social-science-deans-global',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'southampton-fss-global-talent-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'southampton-fss-global-talent-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'southampton-fss-global-talent-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة يورك الدولية للماجستير 2027 (لحد 8,000 جنيه بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'york-international-masters-2027',
+  'منحة جامعة يورك الدولية للماجستير 2027 (لحد 8,000 جنيه بالسنة)',
+  true,
+  'جامعة يورك البريطانية بتعطي تلقائيًا 8,000 جنيه بالسنة لطلاب الماجستير من الأردن ومصر، و5,000 جنيه لطلاب السعودية والإمارات والكويت وقطر والبحرين، بدون طلب منفصل. لازم يكون معك قبول لحد 31 آب 2027.',
+  'منحة York International Masters Scholarship من جامعة يورك (University of York) لطلاب الماجستير الدوليين اللي بيبدؤوا أيلول 2027، وبتنعطى لدول محددة.
+
+مين بقدر يقدّم؟
+- من الدول العربية المؤهلة: الأردن ومصر (8,000 جنيه)، والسعودية والإمارات والكويت وقطر والبحرين (5,000 جنيه).
+- معك قبول مشروط أو نهائي (أو مقدّم) لحد 31 آب 2027 ببرنامج ماجستير دوام كامل بحرم يورك، وبتدفع رسوم الطلاب الدوليين.
+- مش مبتعث ابتعاث كامل وما معك منحة بتغطي 100% من الرسوم.
+
+شو بتغطي؟
+- خصم 5,000 أو 8,000 جنيه إسترليني عن كل سنة دراسة حسب بلدك.
+- ما في مصروف معيشة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: الجامعة بتمنحها تلقائيًا للمؤهلين مع عرض القبول.
+- لازم تقبل المنحة من الرابط اللي بيوصلك بإيميل العرض، وتقبل عرض الدراسة بالموعد المذكور فيه.
+
+آخر موعد: لازم يكون معك قبول (أو مقدّم) لحد 31 آب 2027، والجامعة ممكن توقف المنحة بأي وقت فالأحسن تقدّم بكير.',
+  'منح دراسية',
+  'جامعة يورك',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-08-31',
+  null,
+  false, false, true,
+  'https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/',
+  'https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/',
+  'University of York', 'https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'york-international-masters-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'york-international-masters-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'مصر' union all select 'السعودية' union all select 'الإمارات' union all select 'الكويت' union all select 'قطر' union all select 'البحرين') n
+where o.slug = 'york-international-masters-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة باث للتميّز العالمي للماجستير 2027 (10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bath-global-excellence-pg-2027',
+  'منحة باث للتميّز العالمي للماجستير 2027 (10,000 جنيه)',
+  true,
+  'جامعة باث البريطانية بتعطي لحد 250 منحة بقيمة 10,000 جنيه خصم من رسوم الماجستير للطلاب الدوليين بأيلول 2027. التقديم على ثلاث جولات، أولها 4 شباط 2027 وآخرها 11 حزيران 2027.',
+  'منحة Bath Global Excellence Scholarship من جامعة باث (University of Bath) لطلاب الماجستير الدوليين اللي بيبدؤوا أيلول 2027 بكليات الهندسة والتصميم، والعلوم الإنسانية والاجتماعية، والعلوم.
+
+مين بقدر يقدّم؟
+- طالب دولي (من أي دولة) معه عرض قبول لماجستير دوام كامل بيبدأ أيلول 2027.
+- البرنامج تابع لكلية الهندسة والتصميم أو العلوم الإنسانية والاجتماعية أو العلوم (كلية الإدارة إلها منح منفصلة).
+
+شو بتغطي؟
+- 10,000 جنيه إسترليني خصم من الرسوم الدراسية (ما بتنصرف كاش).
+- عددها لحد 250 منحة.
+
+كيف تقدّم؟
+- قدّم على الماجستير وخذ عرض قبول أولًا.
+- بعدها عبّي نموذج المنحة من Application Tracker، وبتجاوب فيه على ثلاث أسئلة.
+
+آخر موعد (ثلاث جولات):
+- 4 شباط 2027 (النتيجة 27 شباط).
+- 8 نيسان 2027 (النتيجة 8 أيار).
+- 11 حزيران 2027 (النتيجة 9 تموز).',
+  'منح دراسية',
+  'جامعة باث',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-06-11',
+  null,
+  false, false, true,
+  'https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/',
+  'https://www.bath.ac.uk/guides/applying-for-the-bath-global-excellence-scholarship/',
+  'University of Bath', 'https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bath-global-excellence-pg-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bath-global-excellence-pg-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bath-global-excellence-pg-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة باث للتميّز الدولي للبكالوريوس 2027 (8,000 جنيه بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bath-international-excellence-ug-2027',
+  'منحة باث للتميّز الدولي للبكالوريوس 2027 (8,000 جنيه بالسنة)',
+  true,
+  'لحد 300 منحة من جامعة باث البريطانية بقيمة 8,000 جنيه خصم كل سنة (لحد 24,000) لطلاب البكالوريوس الدوليين بأيلول 2027. الجولة الأولى بتسكّر 14 شباط 2027 والثانية 31 آذار 2027.',
+  'منحة Bath International Excellence Scholarship من جامعة باث لطلاب البكالوريوس الجدد اللي بيدفعوا رسوم دولية وبيبدؤوا أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب سنة أولى جديد مصنّف كطالب دولي (overseas fee) من أي دولة.
+- معك عرض قبول لبكالوريوس بباث بيبدأ أيلول 2027، ولازم تكون باث اختيارك الأول (firm) على UCAS إذا أخذت المنحة.
+- مستثنى برنامج MArch للعمارة (سنتين).
+
+شو بتغطي؟
+- خصم 8,000 جنيه إسترليني من الرسوم كل سنة دراسية، يعني لحد 24,000 جنيه على ثلاث سنين.
+- عددها لحد 300 منحة.
+
+كيف تقدّم؟
+- قدّم على البكالوريوس عن طريق UCAS وخذ عرض قبول.
+- بعد ما تتأكد صفتك كطالب دولي، عبّي نموذج المنحة من Bath Application Tracker.
+
+آخر موعد: الجولة الأولى 14 شباط 2027، والجولة الثانية 31 آذار 2027.',
+  'منح دراسية',
+  'جامعة باث',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-03-31',
+  null,
+  false, false, true,
+  'https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/',
+  'https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/',
+  'University of Bath', 'https://www.bath.ac.uk/guides/bath-international-excellence-scholarship/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bath-international-excellence-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'bath-international-excellence-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bath-international-excellence-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة UCL العالمية للماجستير 2027-2028 (15,000 جنيه للطلاب محدودي الدخل) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ucl-global-masters-2027',
+  'منحة UCL العالمية للماجستير 2027-2028 (15,000 جنيه للطلاب محدودي الدخل)',
+  true,
+  'جامعة UCL بلندن بتعطي لحد 85 منحة بقيمة 15,000 جنيه لطلاب الماجستير الدوليين من خلفيات محدودة الدخل، بتغطي الرسوم والباقي مصروف. آخر موعد 6 أيار 2027.',
+  'منحة UCL Global Masters Scholarship من جامعة كلية لندن (UCL) لطلاب الماجستير الدوليين من أي دولة خارج بريطانيا، والاختيار على أساس الحاجة المادية.
+
+مين بقدر يقدّم؟
+- طالب من أي دولة خارج بريطانيا بيدفع الرسوم الدولية، ومن خلفية محدودة الدخل حسب تعريف UCL.
+- مقدّم طلب كامل (مع التوصيات) لماجستير دوام كامل حضوري، ومعك عرض قبول لحد 22 أيار 2027.
+- ملاحظة من الجامعة: مواطنو السودان (وغيرهم) ما قدروا ياخذوا فيزا دراسة بريطانية من 26 آذار 2026، فتأكد من وضع الفيزا قبل ما تقدّم.
+
+شو بتغطي؟
+- 15,000 جنيه إسترليني لسنة واحدة (للبرامج السنتين بتنقسم على السنتين).
+- بتروح للرسوم أولًا، واللي بيضل بينصرفلك مصروف معيشة على ثلاث دفعات.
+- عددها لحد 85 منحة.
+
+كيف تقدّم؟
+- قدّم على الماجستير أولًا.
+- الجامعة بتنزّل طريقة طلب المنحة بكانون الثاني 2027، والمرشحين بيطلب منهم إثبات الوضع المادي بنص أيار.
+
+آخر موعد: 6 أيار 2027 الساعة 5 مساءً بتوقيت بريطانيا، والنتائج عادة بآخر حزيران.',
+  'منح دراسية',
+  'جامعة كلية لندن UCL',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-05-06',
+  null,
+  false, false, true,
+  'https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship',
+  'https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship',
+  'UCL', 'https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ucl-global-masters-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'ucl-global-masters-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ucl-global-masters-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة ريدينغ للتميّز للماجستير 2027-2028 (لحد 10,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'reading-masters-excellence-2027',
+  'منحة جامعة ريدينغ للتميّز للماجستير 2027-2028 (لحد 10,000 جنيه)',
+  true,
+  'جامعة ريدينغ البريطانية بتعطي طلاب الماجستير الدوليين خصم لحد 10,000 جنيه حسب معدل البكالوريوس، تلقائيًا مع طلب القبول وبدون طلب منفصل.',
+  'منحة Masters Excellence Scholarship من جامعة ريدينغ (University of Reading) لطلاب الماجستير الدوليين بالسنة الدراسية 2027-2028.
+
+مين بقدر يقدّم؟
+- طالب دولي بيدفع الرسوم الدولية، على ماجستير دوام كامل أو جزئي (مش البرامج المرنة/المعيارية).
+- معك بكالوريوس (أو متوقع تتخرج) بدرجة 2:2 أو أعلى أو ما يعادلها.
+
+شو بتغطي؟
+- خصم من الرسوم حسب درجتك: مرتبة أولى (First) = 10,000 جنيه، 2:1 = 9,000 جنيه، 2:2 = 4,000 جنيه.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنحسب تلقائيًا من طلب الماجستير، فتأكد إنك كاتب معلومات البكالوريوس كاملة.
+- المنحة بتظهر برسالة عرض القبول، ولازم تقبل العرض.
+
+آخر موعد: ما في موعد منفصل للمنحة، بتنعطى مع عروض القبول لدخول 2027-2028.',
+  'منح دراسية',
+  'جامعة ريدينغ',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول لسنة 2027-2028',
+  true, false, true,
+  'https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/masters-excellence-scholarships',
+  'https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/masters-excellence-scholarships',
+  'University of Reading', 'https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/masters-excellence-scholarships',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'reading-masters-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'reading-masters-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'reading-masters-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ملبورن الدولية للبكالوريوس 2027 (خصم 20% لطلاب الدول محدودة الدخل) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'melbourne-intl-undergraduate-2027',
+  'منحة ملبورن الدولية للبكالوريوس 2027 (خصم 20% لطلاب الدول محدودة الدخل)',
+  true,
+  'جامعة ملبورن الأسترالية بتعطي خصم 20% من الرسوم طول البكالوريوس لطلاب الدول اللي دخل الفرد فيها 10,000 دولار أو أقل (تقريبًا كل الدول العربية غير الخليجية)، تلقائيًا مع القبول.',
+  'منحة Melbourne International Undergraduate Scholarship من جامعة ملبورن (The University of Melbourne) لطلاب البكالوريوس الدوليين من دول دخل الفرد فيها منخفض حسب بيانات البنك الدولي. من 2027 صار عددها 225 منحة.
+
+مين بقدر يقدّم؟
+- مواطن دولة دخل الفرد فيها 10,000 دولار أو أقل حسب البنك الدولي (لدول محددة، منها: الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر).
+- معك عرض قبول ببكالوريوس برسوم دولية، وما درست بالجامعة قبل.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية طول مدة البكالوريوس (للمنح اللي بتنعطى من 2027).
+- ما بتغطي المعيشة ولا السكن.
+
+كيف تقدّم؟
+- ما في طلب منفصل: أي حدا بيقدّم على بكالوريوس بينحسب تلقائيًا.
+- المقبولين للمنحة بيوصلهم خبر خلال 5 أيام عمل من عرض القبول.
+
+آخر موعد: مفتوحة للنظر التلقائي مع طلبات القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة ملبورن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship',
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship',
+  'The University of Melbourne', 'https://scholarships.unimelb.edu.au/awards/melbourne-international-undergraduate-scholarship',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'melbourne-intl-undergraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'melbourne-intl-undergraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'فلسطين' union all select 'سوريا' union all select 'لبنان' union all select 'العراق' union all select 'مصر' union all select 'اليمن' union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'melbourne-intl-undergraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ملبورن الدولية للتميّز للبكالوريوس 2027 (خصم 20%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'melbourne-intl-excellence-ug-2027',
+  'منحة ملبورن الدولية للتميّز للبكالوريوس 2027 (خصم 20%)',
+  true,
+  'جامعة ملبورن بتعطي على الأقل 140 منحة خصم 20% من الرسوم طول البكالوريوس للطلاب الدوليين من كل الدول اللي بيبدؤوا 2027، تلقائيًا مع القبول.',
+  'منحة Melbourne International Excellence Scholarship (Undergraduate) من جامعة ملبورن الأسترالية للطلاب الدوليين المتفوقين اللي بيبدؤوا البكالوريوس من 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة، معه عرض قبول ببكالوريوس برسوم دولية بيبدأ 2027.
+- ما عنده دراسة جامعية سابقة.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية طول مدة الدراسة.
+- على الأقل 140 منحة، وما بتنجمع مع منحة أو خصم ثاني على الرسوم.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنحسب تلقائيًا لما تقدّم على البرنامج.
+- المقبولين بيوصلهم خبر خلال 5 أيام عمل من عرض القبول.
+
+آخر موعد: مفتوحة للنظر التلقائي مع طلبات القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة ملبورن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate',
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate',
+  'The University of Melbourne', 'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'melbourne-intl-excellence-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'melbourne-intl-excellence-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'melbourne-intl-excellence-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ملبورن الدولية للتميّز للماجستير 2027 (خصم 20%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'melbourne-intl-excellence-graduate-2027',
+  'منحة ملبورن الدولية للتميّز للماجستير 2027 (خصم 20%)',
+  true,
+  'على الأقل 180 منحة من جامعة ملبورن بخصم 20% من رسوم الماجستير طول مدة الدراسة للطلاب الدوليين اللي بيبدؤوا من 2027، تلقائيًا مع عرض القبول.',
+  'منحة Melbourne International Excellence Scholarship (Graduate) من جامعة ملبورن الأسترالية لطلاب الماجستير الدوليين اللي بيبدؤوا من 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة، معه عرض قبول بماجستير برسوم دولية.
+- مستثنى بعض برامج الدكتوراه المهنية وJuris Doctor وماجستير صيانة المواد الثقافية.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية طول مدة البرنامج.
+- على الأقل 180 منحة، وما بتنجمع مع خصم أو ابتعاث ثاني على الرسوم.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنحسب تلقائيًا لما تقدّم على الماجستير.
+- المقبولين بيوصلهم خبر خلال 5 أيام عمل من عرض القبول.
+
+آخر موعد: مفتوحة للنظر التلقائي مع طلبات القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة ملبورن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate',
+  'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate',
+  'The University of Melbourne', 'https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'melbourne-intl-excellence-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'melbourne-intl-excellence-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'melbourne-intl-excellence-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة Master Mind بجامعة غنت في بلجيكا للماجستير 2027-2028 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ghent-master-mind-2027',
+  'منحة Master Mind بجامعة غنت في بلجيكا للماجستير 2027-2028',
+  true,
+  'جامعة غنت البلجيكية بتعطي 5 منح Master Mind: 5,375 يورو مرة وحدة ورسوم مخفّضة (1,230 يورو بدل 12,558) للماجستير بالإنجليزي. لازم يوصلك قبول قبل 1 آذار 2027.',
+  'منحة Master Mind من حكومة فلاندرز عن طريق جامعة غنت (Ghent University) لطلاب الماجستير الدوليين بالسنة 2027-2028. الجامعة بتمنح 5 منح بس.
+
+مين بقدر يقدّم؟
+- طلاب من كل الجنسيات (ما عدا روسيا)، وأول ماجستير إلك ببلجيكا.
+- مقبول بماجستير بيتدرّس بالإنجليزي بجامعة غنت (مش برامج الكونسورتيوم المشتركة).
+- منسّق البرنامج الأكاديمي هو اللي بيرشّحك (مرشح واحد لكل برنامج).
+
+شو بتغطي؟
+- منحة مرة وحدة بقيمة 5,375 يورو.
+- رسوم مخفّضة 1,229.70 يورو للبرنامج كله بدل 12,557.70 يورو لغير الأوروبيين.
+- منحة جزئية وما بتغطي كل المعيشة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على الماجستير بالطريقة العادية، والبرنامج بيرشّح أفضل مقبول.
+
+آخر موعد: لازم يكون معك رسالة قبول من جامعة غنت قبل 1 آذار 2027.',
+  'منح دراسية',
+  'جامعة غنت',
+  'بلجيكا',
+  'PARTIALLY_FUNDED',
+  '2027-03-01',
+  null,
+  false, false, true,
+  'https://www.ugent.be/en/research/funding/globalsouth/master-mind',
+  'https://www.ugent.be/en/research/funding/globalsouth/master-mind',
+  'Ghent University', 'https://www.ugent.be/en/research/funding/globalsouth/master-mind',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ghent-master-mind-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'ghent-master-mind-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ghent-master-mind-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة ITC للتميّز بجامعة توينتي في هولندا لماجستير علوم المعلومات الجغرافية 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'twente-itc-excellence-2027',
+  'منحة ITC للتميّز بجامعة توينتي في هولندا لماجستير علوم المعلومات الجغرافية 2027',
+  true,
+  'جامعة توينتي الهولندية بتعطي منحة 25,000 يورو مع إعفاء من الرسوم (33,180 يورو) لماجستير الجيومعلوماتية ورصد الأرض أو الأنظمة المكانية، لطلاب 15 دولة عربية. آخر موعد 1 آذار 2027.',
+  'منحة ITC Excellence Scholarship من كلية ITC بجامعة توينتي (University of Twente) لبرنامجين ماجستير: Geo-information Science and Earth Observation، وSpatial Systems & Society.
+
+مين بقدر يقدّم؟
+- مواطن ومقيم بدولة من القائمة، ومن الدول العربية: الجزائر، جزر القمر، جيبوتي، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن (دول الخليج وفلسطين مش بالقائمة).
+- مقبول أكاديميًا بأحد البرنامجين، ومعدلك عالي، وIELTS 6.5 أو ما يعادله.
+
+شو بتغطي؟
+- منحة جزئية 25,000 يورو.
+- إعفاء من الرسوم الدراسية بقيمة 33,180 يورو.
+- لازم تغطي حوالي 17,500 يورو من جيبك (جزء من الرسوم والمصاريف والتأمين والإقامة)، وتدفعها لحد 1 أيار 2027.
+
+كيف تقدّم؟
+- قدّم على القبول من نظام جامعة توينتي وخذ رسالة قبول.
+- بعدها عبّي نموذج منحة ITC Excellence مع الأوراق المطلوبة.
+
+آخر موعد: 1 آذار 2027، والنتيجة 1 نيسان 2027.',
+  'منح دراسية',
+  'جامعة توينتي (ITC)',
+  'هولندا',
+  'PARTIALLY_FUNDED',
+  '2027-03-01',
+  null,
+  false, false, true,
+  'https://www.utwente.nl/en/education/scholarship-finder/itc-excellence-scholarship-programme/',
+  'https://www.utwente.nl/en/education/scholarship-finder/itc-excellence-scholarship-programme/',
+  'University of Twente', 'https://www.utwente.nl/en/education/scholarship-finder/itc-excellence-scholarship-programme/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'twente-itc-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'twente-itc-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'جزر القمر' union all select 'جيبوتي' union all select 'مصر' union all select 'العراق' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن') n
+where o.slug = 'twente-itc-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة معهد هاربين للتكنولوجيا للطلاب الدوليين (بكالوريوس) 2027 في الصين =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hit-international-ug-scholarship-2027',
+  'منحة معهد هاربين للتكنولوجيا للطلاب الدوليين (بكالوريوس) 2027 في الصين',
+  true,
+  'معهد هاربين للتكنولوجيا (HIT) بالصين بيعطي طلاب البكالوريوس الدوليين إعفاء من الرسوم بنسبة 20% لحد 100% حسب التفوق. آخر موعد لمنحة الجامعة 20 نيسان 2027.',
+  'منحة HIT International Students Scholarship من معهد هاربين للتكنولوجيا (Harbin Institute of Technology) لطلاب البكالوريوس الدوليين اللي بيبدؤوا أيلول 2027، ببرامج بالإنجليزي أو بالصيني.
+
+مين بقدر يقدّم؟
+- طالب مش صيني الجنسية، معه شهادة ثانوية، وعمره أقل من 25 سنة (لمنحة الجامعة).
+- للبرامج الإنجليزية: IELTS 6.0 أو ما يعادله. للبرامج الصينية: HSK 4 بعلامة 210 على الأقل.
+- لازم تقدّم امتحان CSCA (اختبار الكفاءة الدراسية للدراسة بالصين).
+
+شو بتغطي؟
+- إعفاء من الرسوم حسب الفئة: النخبة 100%، الأولى 50%، الثانية 30%، الثالثة 20%.
+- في كمان منحة الحكومة الصينية (CSC) الكاملة، بس مواعيدها بتمشي عن طريق السفارة الصينية ببلدك.
+
+الأوراق المطلوبة
+- طلب أونلاين على بوابة apply.hit.edu.cn مع رفع الأوراق ودفع رسوم الطلب (600 يوان لطلبات المنح).
+- ممكن تنطلب مقابلة للمرشحين.
+
+آخر موعد: 20 نيسان 2027 لمنحة الجامعة.',
+  'منح دراسية',
+  'معهد هاربين للتكنولوجيا',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-04-20',
+  null,
+  false, false, true,
+  'https://studyathit.hit.edu.cn/18337/list.htm',
+  'https://apply.hit.edu.cn/',
+  'Harbin Institute of Technology', 'https://studyathit.hit.edu.cn/18337/list.htm',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hit-international-ug-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'hit-international-ug-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hit-international-ug-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الرئيس للتميّز الدولي بجامعة يورك في كندا (بكالوريوس 2027) بقيمة 180,000 دولار كندي =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'york-u-presidents-intl-excellence-2027',
+  'منحة الرئيس للتميّز الدولي بجامعة يورك في كندا (بكالوريوس 2027) بقيمة 180,000 دولار كندي',
+  true,
+  'جامعة يورك الكندية (تورونتو) بتعطي طلاب البكالوريوس الدوليين المتفوقين منحة 45,000 دولار كندي بالسنة لمدة 4 سنين. لازم ترشيح من المدرسة، وآخر موعد 27 كانون الثاني 2027.',
+  'منحة President''s International Scholarship of Excellence من جامعة يورك (York University) في تورونتو لطلاب الثانوية الدوليين المتفوقين اللي بيبدؤوا البكالوريوس خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (من أي دولة) بيدفع رسوم دولية، عمره أقل من 21 سنة لحد 31 كانون الأول 2027.
+- متخرج من الثانوية من أقل من سنتين وما درس بجامعة قبل.
+- معدل قبول نهائي 80% (A) أو ما يعادله على الأقل، مع نشاط قيادي وتطوعي.
+- لازم يرشّحك المرشد أو مدير المدرسة (كل مدرسة بترشّح طالبين بالكثير).
+
+شو بتغطي؟
+- 180,000 دولار كندي على 4 سنين (45,000 بالسنة).
+
+الأوراق المطلوبة
+- قدّم على بكالوريوس بيورك لخريف 2027 وخذ رقم York Reference Number.
+- طلب المنحة أونلاين: بيان شخصي (500 كلمة بالكثير)، لحد 3 أنشطة و3 جوائز سابقة، معلومات المرشّح، وملف مالي.
+- المرشّح بيوصله رابط ليأكد الترشيح ويرفع رسالة توصية.
+
+آخر موعد: 27 كانون الثاني 2027 لطلب الطالب، و4 شباط 2027 للترشيح والتوصية.',
+  'منح دراسية',
+  'جامعة يورك (كندا)',
+  'كندا',
+  'PARTIALLY_FUNDED',
+  '2027-01-27',
+  null,
+  false, false, true,
+  'https://futurestudents.yorku.ca/presidents-international-scholarship-excellence',
+  'https://futurestudents.yorku.ca/presidents-international-scholarship-excellence-application-guides',
+  'York University', 'https://futurestudents.yorku.ca/presidents-international-scholarship-excellence',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'york-u-presidents-intl-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'york-u-presidents-intl-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'york-u-presidents-intl-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة أديلايد للتميّز الأكاديمي (خصم 50% من الرسوم) 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'adelaide-academic-excellence-50-2027',
+  'منحة جامعة أديلايد للتميّز الأكاديمي (خصم 50% من الرسوم) 2027',
+  true,
+  'جامعة أديلايد الأسترالية بتعطي الطلاب الدوليين المتفوقين جدًا خصم 50% من الرسوم طول البكالوريوس أو الماجستير. التقديم مفتوح وبيتقيّم أول بأول لحد ما تخلص المنح.',
+  'منحة Adelaide Academic Excellence Scholarship (50%) من جامعة أديلايد (Adelaide University) للطلاب الدوليين بالبكالوريوس والماجستير بالمساقات الدراسية. التقديم فتح 24 آب 2026.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة.
+- للبكالوريوس: ATAR 99 أو ما يعادله دوليًا (يعني من الأوائل جدًا).
+- للماجستير: معدل 6.7 من 7 أو ما يعادله.
+- مستثنى أغلب برامج الطب وطب الأسنان والعلوم الصحية وبعض برامج MBA وعلم النفس، وحاملي منح Australia Awards.
+
+شو بتغطي؟
+- خصم 50% من الرسوم الدراسية طول مدة البرنامج، بشرط تحافظ على معدل 5.5 من 7.
+
+كيف تقدّم؟
+- عبّي نموذج طلب المنحة (Adelaide Academic Excellence Scholarship Application Form) وتابع التعليمات.
+- لجنة بتقيّم الطلبات على أساس التفوق، والمنحة بتنضاف لعرض القبول.
+
+آخر موعد: ما في موعد ثابت، الطلبات بتتقيّم أول بأول لحد ما تخلص المنح، فقدّم بكير.',
+  'منح دراسية',
+  'جامعة أديلايد',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'مفتوحة لحد ما تخلص المنح (تقييم أول بأول)',
+  true, false, true,
+  'https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/',
+  'https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/',
+  'Adelaide University', 'https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'adelaide-academic-excellence-50-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'adelaide-academic-excellence-50-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'adelaide-academic-excellence-50-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة موناش الدولية للتفوق للبكالوريوس (15,000 دولار أسترالي بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'monash-international-merit-2027',
+  'منحة موناش الدولية للتفوق للبكالوريوس (15,000 دولار أسترالي بالسنة)',
+  true,
+  'جامعة موناش الأسترالية بتعطي 20 منحة بالسنة بقيمة 15,000 دولار أسترالي سنويًا (لحد 75,000) لطلاب البكالوريوس الدوليين، تلقائيًا مع عرض القبول.',
+  'منحة Monash International Merit Scholarship من جامعة موناش (Monash University) لطلاب البكالوريوس الدوليين المتفوقين بحرم موناش في أستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة، معه عرض قبول نهائي (غير مشروط) لبكالوريوس دوام كامل بحرم موناش بأستراليا.
+- مش طالب حالي بموناش ولا ببرامج Monash Pathway، ومستثنى بكالوريوس العلوم الطبية والطب MD والطلاب المحوّلين.
+
+شو بتغطي؟
+- 15,000 دولار أسترالي بالسنة (لكل 48 ساعة معتمدة) لحد ما تخلص البكالوريوس، يعني لحد 75,000 دولار.
+- 20 منحة بالسنة بس.
+
+كيف تقدّم؟
+- ما في طلب منفصل: أي حدا معه عرض قبول بكالوريوس مؤهل بينحسب تلقائيًا.
+
+آخر موعد: ما في موعد منفصل، بتنعطى مع عروض القبول على مدار السنة.',
+  'منح دراسية',
+  'جامعة موناش',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول',
+  true, false, true,
+  'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770',
+  'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770',
+  'Monash University', 'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'monash-international-merit-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'monash-international-merit-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'monash-international-merit-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة Thrive من جامعة سوانزي للماجستير (خصم 4,000 جنيه) 2027 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'swansea-thrive-bursary-2027',
+  'منحة Thrive من جامعة سوانزي للماجستير (خصم 4,000 جنيه) 2027',
+  true,
+  'جامعة سوانزي البريطانية بتعطي خصم 4,000 جنيه تلقائيًا لطلاب الماجستير (التعليمي) الممولين ذاتيًا من الأردن ومصر ولبنان والمغرب ودول الخليج، بدون طلب منفصل.',
+  'منحة Thrive Bursary من جامعة سوانزي (Swansea University) بويلز لطلاب الدراسات العليا التعليمية الجدد الممولين ذاتيًا من دول محددة.
+
+مين بقدر يقدّم؟
+- طالب جديد ممول ذاتيًا على برنامج دراسات عليا تعليمي (ماجستير).
+- مقيم بدولة من القائمة، ومن الدول العربية: البحرين، مصر، الأردن، الكويت، لبنان، المغرب، عُمان، قطر، السعودية، الإمارات.
+
+شو بتغطي؟
+- خصم 4,000 جنيه إسترليني من الرسوم الدراسية.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنعطى تلقائيًا للمؤهلين مع عرض القبول.
+
+آخر موعد: ما في موعد منفصل، بتنعطى مع القبول لدخول أيلول 2027.',
+  'منح دراسية',
+  'جامعة سوانزي',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول',
+  true, false, true,
+  'https://swansea.ac.uk/international-students/my-finances/international-scholarships/pg-scholarships/',
+  'https://swansea.ac.uk/international-students/my-finances/international-scholarships/pg-scholarships/',
+  'Swansea University', 'https://swansea.ac.uk/international-students/my-finances/international-scholarships/pg-scholarships/',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'swansea-thrive-bursary-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'swansea-thrive-bursary-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'البحرين' as nat union all select 'مصر' union all select 'الأردن' union all select 'الكويت' union all select 'لبنان' union all select 'المغرب' union all select 'عُمان' union all select 'قطر' union all select 'السعودية' union all select 'الإمارات') n
+where o.slug = 'swansea-thrive-bursary-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة نائب الرئيس للتميّز الدولي بجامعة برونيل للماجستير 2027-2028 (خصم 6,000 جنيه) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'brunel-vc-pg-intl-excellence-2027',
+  'منحة نائب الرئيس للتميّز الدولي بجامعة برونيل للماجستير 2027-2028 (خصم 6,000 جنيه)',
+  true,
+  'جامعة برونيل بلندن بتعطي خصم 6,000 جنيه تلقائيًا لطلاب الماجستير الدوليين الممولين ذاتيًا اللي معهم بكالوريوس 2:1 أو ما يعادله، لدخول أيلول 2027 أو كانون الثاني 2028.',
+  'منحة Vice Chancellor''s Postgraduate International Excellence Award من جامعة برونيل (Brunel University London) لطلاب الماجستير والـMRes الدوليين بالسنة 2027-2028.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة بيدفع الرسوم الدولية على حسابه (مش مبتعث).
+- معك بكالوريوس بدرجة 2:1 بريطانية أو ما يعادلها.
+- معك عرض قبول لماجستير تعليمي أو MRes دوام كامل (مش الدكتوراه ولا التعليم عن بعد).
+
+شو بتغطي؟
+- خصم 6,000 جنيه إسترليني من الرسوم لسنة واحدة (أو لكل سنة إذا البرنامج سنتين دوام كامل).
+
+كيف تقدّم؟
+- ما في نموذج طلب: بتنحسب تلقائيًا لما تحقق الشروط وتدفع العربون (5,000 جنيه) ويوصل للجامعة.
+
+آخر موعد: 1 أيلول 2027 لدخول أيلول 2027 (و30 تشرين الثاني 2027 لدخول كانون الثاني 2028)، والمواعيد إرشادية.',
+  'منح دراسية',
+  'جامعة برونيل لندن',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-09-01',
+  null,
+  false, false, true,
+  'https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728',
+  'https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728',
+  'Brunel University London', 'https://www.brunel.ac.uk/scholarships/vice-chancellors-postgraduate-international-excellence-award-terms-and-conditions-202728',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'brunel-vc-pg-intl-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'brunel-vc-pg-intl-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'brunel-vc-pg-intl-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة كوينزلاند للطلاب الدوليين المتفوقين 2027 (خصم 20%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'uq-international-high-achievers-2027',
+  'منحة جامعة كوينزلاند للطلاب الدوليين المتفوقين 2027 (خصم 20%)',
+  true,
+  'جامعة كوينزلاند الأسترالية بتعطي خصم 20% من الرسوم طول مدة البكالوريوس أو الماجستير للطلاب الدوليين المتفوقين اللي بيبدؤوا 2027، تلقائيًا مع طلب القبول.',
+  'منحة UQ International High Achievers Award من جامعة كوينزلاند (The University of Queensland) للطلاب الدوليين المتفوقين اللي بيبدؤوا برامج دوام كامل بـ2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي دولة، مقدّم على برنامج بكالوريوس أو ماجستير بالمساقات (دوام كامل) بيبدأ 2027.
+- حققت شروط عرض القبول واللغة الإنجليزية، وعلاماتك منافسة بين المقبولين.
+- ما معك منحة أو خصم ثاني من الجامعة (غير منحة اللغة الإنجليزية) ولا ابتعاث كامل من جهة ثانية.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية كل فصل طول مدة البرنامج.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنحسب تلقائيًا لما تقدّم على برنامج بالجامعة، والعرض بيجي مع عرض القبول.
+
+آخر موعد: ما في موعد منفصل، والجامعة بتبلّغك بموعد قبول المنحة لما تنعرض عليك.',
+  'منح دراسية',
+  'جامعة كوينزلاند',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award',
+  'https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award',
+  'The University of Queensland', 'https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award',
+  '2026-12-19 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'uq-international-high-achievers-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'uq-international-high-achievers-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'uq-international-high-achievers-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+
 -- ===== برنامج متطوعي الأمم المتحدة UNV (تطوع دولي مدفوع المصاريف) =====
 insert into opportunities (
   slug, title, arabic_title, short_description, description, category, organization, country,
