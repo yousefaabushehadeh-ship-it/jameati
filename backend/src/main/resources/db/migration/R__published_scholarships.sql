@@ -6308,6 +6308,1087 @@ cross join (select 'ALL' as nat) n
 where o.slug = 'tcd-global-excellence-pg-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
 
+-- ===== منحة نائب رئيس جامعة سيدني للطلاب الدوليين 2027 (لحد 60,000 دولار أسترالي) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'sydney-vcis-2027',
+  'منحة نائب رئيس جامعة سيدني للطلاب الدوليين 2027 (لحد 60,000 دولار أسترالي)',
+  true,
+  'جامعة سيدني بتعطي طلاب البكالوريوس والماجستير الدوليين منح لحد 60,000 دولار أسترالي، تلقائيًا مع عرض القبول غير المشروط. جولات فصل 2 لسنة 2027 لحد 3 أيار 2027.',
+  'منح نائب رئيس الجامعة للطلاب الدوليين (Vice-Chancellor''s International Scholarships Scheme) من جامعة سيدني بأستراليا، من أقوى منح الجامعة للطلاب الدوليين.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية، بادئ بكالوريوس أو ماجستير بالمقررات (Coursework) بسيدني.
+- معك عرض قبول غير مشروط (Unconditional Offer) قبل تاريخ إغلاق الجولة.
+- اللي معهم منحة من الحكومة الأسترالية مش مؤهلين.
+
+شو بتغطي؟
+- خمس فئات: 60,000 أو 40,000 دولار أسترالي على سنة وحدة (قسطين)، أو 20,000 أو 10,000 أو 5,000 لفصل واحد.
+- اللي معه كمان Sydney International Student Award سقفه 40,000.
+
+كيف تقدّم؟
+- ما في طلب منفصل: كل طالب مؤهل معه عرض غير مشروط بالموعد بيندرس تلقائيًا، والمنح محدودة.
+
+آخر موعد (دخول الفصل الثاني 2027): الجولة الأولى 15 شباط 2027، الثانية 22 آذار، الثالثة 3 أيار 2027. (جولات الفصل الأول 2027 سكّرت.)',
+  'منح دراسية',
+  'جامعة سيدني',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-05-03',
+  null,
+  false, false, true,
+  'https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html',
+  'https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html',
+  'University of Sydney', 'https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'sydney-vcis-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'sydney-vcis-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'sydney-vcis-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة كيرتن للتميّز العالمي 2027 (خصم 20% من الرسوم لكل الدراسة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'curtin-global-merit-2027',
+  'منحة كيرتن للتميّز العالمي 2027 (خصم 20% من الرسوم لكل الدراسة)',
+  true,
+  'جامعة كيرتن بأستراليا بتخصم 20% من رسوم البكالوريوس أو الماجستير للطلاب الدوليين المتميزين، تلقائيًا مع القبول. التقديم مفتوح لحد 1 تشرين الأول 2027.',
+  'منحة Curtin Global Merit Scholarship من جامعة كيرتن (Curtin University) ببيرث، غرب أستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية (مش أسترالي)، بيدفع الرسوم بنفسه ومش مبتعث.
+- بادئ بكالوريوس أو ماجستير بالمقررات بحرم كيرتن بغرب أستراليا بـ 2027 أو 2028.
+- معدلك بمستوى "امتياز" (Distinction) حسب المعدل اللي بتحدده الجامعة لكل برنامج.
+- في برامج مستثناة، منها الطب وبعض برامج التمريض وعلم النفس.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية لمدة البرنامج (لحد 4 سنين بكالوريوس أو سنتين ماجستير).
+- ما بتغطي مصاريف المعيشة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج مباشرة أو عن طريق وكيل معتمد، وبتوصلك رسالة المنحة مع عرض القبول. لازم تدفع العربون لتقبلها.
+
+آخر موعد: 1 تشرين الأول 2027.',
+  'منح دراسية',
+  'جامعة كيرتن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-10-01',
+  null,
+  false, false, true,
+  'https://scholarships.curtin.edu.au/scholarship/?id=7986',
+  'https://scholarships.curtin.edu.au/scholarship/?id=7986',
+  'Curtin University', 'https://scholarships.curtin.edu.au/scholarship/?id=7986',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'curtin-global-merit-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'curtin-global-merit-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'curtin-global-merit-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة كيرتن لقادة المستقبل العالميين 2027 (10,000 دولار أسترالي) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'curtin-global-future-leaders-2027',
+  'منحة كيرتن لقادة المستقبل العالميين 2027 (10,000 دولار أسترالي)',
+  true,
+  'جامعة كيرتن بتعطي الطلاب الدوليين الجدد 10,000 دولار أسترالي من الرسوم على دفعتين، تلقائيًا مع القبول لبرامج 2027. مفتوحة لحد 1 تشرين الأول 2027.',
+  'منحة Curtin Global Future Leaders Scholarship من جامعة كيرتن (Curtin University) بأستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية (مش أسترالي)، بيدفع الرسوم بنفسه ومش مبتعث.
+- بادئ بكالوريوس أو ماجستير بالمقررات بحرم كيرتن بغرب أستراليا بـ 2027، ومدة الدراسة سنة ونص على الأقل.
+- في برامج مستثناة (الطب والجراحة وبعض برامج التمريض والقبالة وعلم النفس).
+
+شو بتغطي؟
+- 10,000 دولار أسترالي مرة وحدة من الرسوم: 5,000 بعد أول فصل و5,000 بعد الفصل الثاني.
+- خصم من الرسوم بس، ما بتنصرف كاش.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج، والجامعة بتقيّمك تلقائيًا وبتبعتلك رسالة المنحة مع العرض.
+
+آخر موعد: 1 تشرين الأول 2027.',
+  'منح دراسية',
+  'جامعة كيرتن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-10-01',
+  null,
+  false, false, true,
+  'https://scholarships.curtin.edu.au/scholarship/?id=7987',
+  'https://scholarships.curtin.edu.au/scholarship/?id=7987',
+  'Curtin University', 'https://scholarships.curtin.edu.au/scholarship/?id=7987',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'curtin-global-future-leaders-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'curtin-global-future-leaders-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'curtin-global-future-leaders-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة أورورا للتميّز من جامعة تسمانيا 2027 (خصم 50% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'utas-aurora-excellence-2027',
+  'منحة أورورا للتميّز من جامعة تسمانيا 2027 (خصم 50% من الرسوم)',
+  true,
+  'جامعة تسمانيا بأستراليا بتخصم 50% من الرسوم لكل مدة الدراسة للطلاب الدوليين المتميزين. دخول الفصل الثاني 2027: آخر موعد 30 نيسان 2027.',
+  'منحة Tasmanian Aurora Excellence Scholarship من جامعة تسمانيا (University of Tasmania) بأستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية، بادئ سنة أولى ببرنامج بكالوريوس أو ماجستير بالمقررات بدوام كامل بـ 2027.
+- للمرحلة الثانوية: معدل يعادل ATAR 90 أو أكثر.
+- في برامج مستثناة حسب الشروط والأحكام.
+
+شو بتغطي؟
+- خصم 50% من الرسوم الدراسية لكل مدة البرنامج.
+
+كيف تقدّم؟
+- قدّم على البرنامج، والطلاب المؤهلين بتوصلهم دعوة ورابط لطلب المنحة.
+- الطلب فيه رسالة شخصية من 300 لـ 500 كلمة، والمرشحين النهائيين بيعملوا مقابلة.
+
+آخر موعد: 30 نيسان 2027 (دخول الفصل الثاني 2027). جولة الفصل الأول سكّرت.',
+  'منح دراسية',
+  'جامعة تسمانيا',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  null,
+  false, false, true,
+  'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship',
+  'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship',
+  'University of Tasmania', 'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'utas-aurora-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'utas-aurora-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'utas-aurora-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الجدارة الدولية من جامعة تسمانيا 2027 (خصم 30% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'utas-international-merit-2027',
+  'منحة الجدارة الدولية من جامعة تسمانيا 2027 (خصم 30% من الرسوم)',
+  true,
+  'جامعة تسمانيا بتخصم 30% من الرسوم لكل مدة الدراسة للطلاب الدوليين اللي بحققوا الحد الأدنى الأكاديمي، تلقائيًا مع طلب القبول.',
+  'منحة Tasmanian International Merit Scholarship من جامعة تسمانيا (University of Tasmania) بأستراليا، حسب شروط وأحكام 2027.
+
+مين بقدر يقدّم؟
+- طالب مصنّف دولي حسب قواعد الجامعة، من أي جنسية.
+- محقق الحد الأدنى الأكاديمي، ومسجّل بدوام كامل ببرنامج بكالوريوس أو ماجستير بالمقررات مؤهل.
+- ما معك منحة ثانية من الجامعة ولا ابتعاث خارجي.
+
+شو بتغطي؟
+- خصم 30% من الرسوم الدراسية لكل مدة البرنامج.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنقيّم تلقائيًا لما تقدّم طلب القبول كطالب دولي، والنتيجة بتوصلك برسالة العرض.
+
+آخر موعد: ما في موعد منفصل، بتنعطى مع عروض القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة تسمانيا',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship',
+  'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship',
+  'University of Tasmania', 'https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'utas-international-merit-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'utas-international-merit-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'utas-international-merit-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الجدارة الأكاديمية من جامعة RMIT لطلاب أفريقيا (خصم 20%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'rmit-academic-merit-africa-2027',
+  'منحة الجدارة الأكاديمية من جامعة RMIT لطلاب أفريقيا (خصم 20%)',
+  true,
+  'جامعة RMIT بملبورن بتخصم 20% من الرسوم لكل مدة الدراسة لمواطني الدول الأفريقية، ومنها الدول العربية بشمال أفريقيا. تلقائية مع العرض، والأولوية للأسبق.',
+  'منحة Academic Merit Scholarship for Africa من جامعة RMIT بملبورن، أستراليا، للعروض اللي بتبدأ من 2026 وبعدها.
+
+مين بقدر يقدّم؟
+- مواطن دولة أفريقية، ومنها: مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر.
+- مقدّم على برنامج مؤهل: بكالوريوس، دبلوم عالي، أو ماجستير بالمقررات (وكمان برامج مهنية ودرجات مشاركة).
+- برامج الطيران للطيارين مستثناة.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية لكل مدة البرنامج.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج، والمنحة بتنكتب بعرض القبول.
+- المنح محدودة وبالأسبقية: لازم تقبل العرض وتدفع العربون خلال 14 يوم من تاريخ رسالة العرض.
+
+آخر موعد: ما في موعد ثابت، بس المنح بتخلص بالأسبقية، فقدّم بكير.',
+  'منح دراسية',
+  'جامعة RMIT',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول وبالأسبقية',
+  true, false, true,
+  'https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-africa',
+  'https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-africa',
+  'RMIT University', 'https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-africa',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'rmit-academic-merit-africa-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'rmit-academic-merit-africa-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'جزر القمر' union all select 'جيبوتي' union all select 'مصر' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'الصومال' union all select 'السودان' union all select 'تونس') n
+where o.slug = 'rmit-academic-merit-africa-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة Transform Together من جامعة شيفيلد هالام 2027 (إعفاء 50% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'shu-transform-together-2027',
+  'منحة Transform Together من جامعة شيفيلد هالام 2027 (إعفاء 50% من الرسوم)',
+  true,
+  'جامعة شيفيلد هالام البريطانية بتعفي الطلاب الدوليين الممولين ذاتيًا من 50% من الرسوم لدخول أيلول 2027. آخر موعد لطلب المنحة 31 أيار 2027.',
+  'منحة Transform Together من جامعة شيفيلد هالام (Sheffield Hallam University) ببريطانيا، لدخول أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي برسوم دولية، وممول نفسه (العيلة أو الأصحاب بقدروا يدفعوا).
+- معك عرض لمقعد بدوام كامل يبدأ أيلول 2027، وقادر تغطي باقي الرسوم.
+- للماجستير: درجة 2:1 أو ما يعادلها، وأول مرة بتدرس دراسات عليا.
+- مش مسموح لبرامج التأسيس ولا لطلاب الجامعات الشريكة برا بريطانيا.
+
+شو بتغطي؟
+- إعفاء 50% من الرسوم الدراسية: للماجستير على البرنامج، وللبكالوريوس على السنة الأولى بس.
+- خصم من الرسوم، مش مبلغ نقدي.
+
+الأوراق المطلوبة:
+- نموذج المنحة أونلاين مع رقم الطالب (SI) المكوّن من 8 خانات.
+- كشف العلامات بتبعته على globalscholarshiptranscripts@shu.ac.uk.
+
+آخر موعد: 31 أيار 2027 (وينصح تقبل عرض البرنامج قبله).',
+  'منح دراسية',
+  'جامعة شيفيلد هالام',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-05-31',
+  null,
+  false, false, true,
+  'https://www.shu.ac.uk/international/fees-scholarships-and-discounts/scholarships-discounts-and-bursaries/transform-together-scholarships',
+  'https://www.shu.ac.uk/international/fees-scholarships-and-discounts/scholarships-discounts-and-bursaries/transform-together-scholarships',
+  'Sheffield Hallam University', 'https://www.shu.ac.uk/international/fees-scholarships-and-discounts/scholarships-discounts-and-bursaries/transform-together-scholarships',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'shu-transform-together-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'shu-transform-together-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'shu-transform-together-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة KAIST للبكالوريوس للطلاب الدوليين في كوريا 2027 (رسوم كاملة وراتب شهري) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'kaist-international-ug-2027',
+  'منحة KAIST للبكالوريوس للطلاب الدوليين في كوريا 2027 (رسوم كاملة وراتب شهري)',
+  true,
+  'معهد KAIST الكوري بيعفي الطلاب الدوليين المقبولين من رسوم 8 فصول ويعطيهم 350,000 وون بالشهر وتأمين صحي. القبول العادي لخريف 2027 لحد 14 كانون الثاني 2027.',
+  'منحة KAIST Scholarship للطلاب الدوليين ببرامج البكالوريوس بمعهد كوريا المتقدم للعلوم والتكنولوجيا (KAIST)، من أقوى الجامعات التقنية بآسيا.
+
+مين بقدر يقدّم؟
+- حامل جنسية أجنبية (مش كوري ولا مزدوج الجنسية).
+- خريج ثانوية أو بسنته الأخيرة، ومقدّم على القبول العادي لدخول خريف 2027.
+
+شو بتغطي؟
+- إعفاء كامل من الرسوم لـ 8 فصول دراسية.
+- 350,000 وون كوري بالشهر للمعيشة.
+- تأمين صحي.
+- لازم تحافظ على معدل فوق 2.7 من 4.3 بعد السنة الأولى.
+
+كيف تقدّم؟
+- ما في طلب منفصل: علّم على خيار "KAIST scholarship" بقسم الموارد المالية بطلب القبول على admission.kaist.ac.kr، والطلب بينراجع مع القبول.
+
+آخر موعد: 14 كانون الثاني 2027 الساعة 6 المسا بتوقيت كوريا (القبول العادي، والنتائج 25 آذار 2027).',
+  'منح دراسية',
+  'معهد KAIST',
+  'كوريا الجنوبية',
+  'FULLY_FUNDED',
+  '2027-01-14',
+  null,
+  false, true, true,
+  'https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships',
+  'https://admission.kaist.ac.kr/intl-undergraduate/application',
+  'KAIST', 'https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'kaist-international-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'kaist-international-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'kaist-international-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جورج سوينبرن للتميّز الدولي 2027 (خصم 30% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'swinburne-george-swinburne-excellence-2027',
+  'منحة جورج سوينبرن للتميّز الدولي 2027 (خصم 30% من الرسوم)',
+  true,
+  'جامعة سوينبرن بملبورن بتخصم 30% من الرسوم لكل مدة الدراسة للطلاب الدوليين الجدد بحرم هوثورن، تلقائيًا مع القبول. مفتوحة لحد 31 كانون الأول 2027.',
+  'منحة George Swinburne International Excellence Scholarship من جامعة سوينبرن للتكنولوجيا (Swinburne University of Technology) بملبورن، أستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية (مش أسترالي ولا نيوزيلندي ولا مقيم دائم).
+- بادئ أول مرة بحرم هوثورن (Hawthorn) بـ 2027، ببرنامج بكالوريوس أو ماجستير بالمقررات.
+- الاختيار حسب علاماتك السابقة، بدون أوراق إضافية.
+- مستثنى: الطيران، ماجستير العلاج الطبيعي والوظيفي، الماجستير البحثي والدكتوراه.
+
+شو بتغطي؟
+- خصم 30% من الرسوم الدراسية لمدة البرنامج المعيارية.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتندرس تلقائيًا لما تقدّم على برنامج مؤهل، والنتيجة برسالة العرض. العدد محدود فقدّم بكير.
+
+آخر موعد: 31 كانون الأول 2027.',
+  'منح دراسية',
+  'جامعة سوينبرن للتكنولوجيا',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-12-31',
+  null,
+  false, false, true,
+  'https://www.swinburne.edu.au/courses/scholarships/george-swinburne-international-excellence-scholarship',
+  'https://www.swinburne.edu.au/courses/scholarships/george-swinburne-international-excellence-scholarship',
+  'Swinburne University of Technology', 'https://www.swinburne.edu.au/courses/scholarships/george-swinburne-international-excellence-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'swinburne-george-swinburne-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'swinburne-george-swinburne-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'swinburne-george-swinburne-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة ويسترن سيدني للماجستير الدولي 2027 (لحد 10,000 دولار بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'wsu-international-pg-2027',
+  'منحة جامعة ويسترن سيدني للماجستير الدولي 2027 (لحد 10,000 دولار بالسنة)',
+  true,
+  'جامعة ويسترن سيدني بتعطي طلاب الماجستير الدوليين الجدد 5,000 أو 10,000 دولار أسترالي بالسنة من الرسوم لكل مدة البرنامج، تلقائيًا وبالأسبقية.',
+  'منحة Western Sydney International Scholarship للدراسات العليا بالمقررات من جامعة ويسترن سيدني (Western Sydney University) بأستراليا، دخول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (مش أسترالي ولا نيوزيلندي ولا مقيم دائم)، بادئ برنامج ماجستير بالمقررات أول مرة بـ 2027.
+- محقق الشروط الأكاديمية وقابل العرض.
+- مستثنى: حرم Sydney City، الدكتوراه والبرامج البحثية، البرامج الأقل من سنة، واللي معه منحة ثانية للرسوم.
+
+شو بتغطي؟
+- 10,000 أو 5,000 دولار أسترالي بالسنة من الرسوم لكل مدة البرنامج. برامج معينة (مثل ماجستير التدريس وتحليلات الأعمال وتكنولوجيا المعلومات) بتاخد 10,000 تلقائيًا.
+- ما بتغطي المعيشة ولا السكن ولا التأمين الصحي.
+
+كيف تقدّم؟
+- ما في طلب منفصل: كل طلبات القبول الجديدة بتندرس، والمنحة بتظهر بعرض القبول. اقبل العرض بسرعة لأنها بالأسبقية.
+
+آخر موعد: ما في موعد ثابت، مفتوحة لحد ما تخلص منح كل فصل.',
+  'منح دراسية',
+  'جامعة ويسترن سيدني',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول وبالأسبقية (دخول 2027)',
+  true, false, true,
+  'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-postgraduate',
+  'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-postgraduate',
+  'Western Sydney University', 'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-postgraduate',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'wsu-international-pg-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'wsu-international-pg-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'wsu-international-pg-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جامعة ويسترن سيدني للبكالوريوس الدولي 2027 (لحد 10,000 دولار بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'wsu-international-ug-2027',
+  'منحة جامعة ويسترن سيدني للبكالوريوس الدولي 2027 (لحد 10,000 دولار بالسنة)',
+  true,
+  'جامعة ويسترن سيدني بتعطي طلاب البكالوريوس الدوليين الجدد 5,000 أو 10,000 دولار أسترالي بالسنة من الرسوم لكل مدة البرنامج، تلقائيًا وبالأسبقية.',
+  'منحة Western Sydney International Scholarship للبكالوريوس من جامعة ويسترن سيدني (Western Sydney University) بأستراليا، دخول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي (مش أسترالي ولا نيوزيلندي ولا مقيم دائم)، بادئ بكالوريوس أول مرة بـ 2027.
+- محقق الشروط الأكاديمية للمنحة (5,000 أو 10,000) وقابل العرض.
+- مستثنى: حرم Sydney City، التأجيل، واللي معه أكثر من 160 ساعة معادلة أو منحة ثانية للرسوم.
+- الطب مستثنى، والتمريض ممكن ياخد 5,000 حسب الجدارة.
+
+شو بتغطي؟
+- 10,000 أو 5,000 دولار أسترالي بالسنة من الرسوم لكل مدة البرنامج.
+- ما بتغطي المعيشة ولا السكن ولا التأمين الصحي.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتندرس تلقائيًا مع طلب القبول، والمنحة بتظهر بالعرض. اقبل بسرعة لأنها بالأسبقية.
+
+آخر موعد: ما في موعد ثابت، مفتوحة لحد ما تخلص المنح.',
+  'منح دراسية',
+  'جامعة ويسترن سيدني',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول وبالأسبقية (دخول 2027)',
+  true, false, true,
+  'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-undergraduate',
+  'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-undergraduate',
+  'Western Sydney University', 'https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-undergraduate',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'wsu-international-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'wsu-international-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'wsu-international-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح جامعة ماسي النيوزيلندية للطلاب الدوليين 2027 (لحد 15,000 دولار نيوزيلندي) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'massey-international-study-grants-2027',
+  'منح جامعة ماسي النيوزيلندية للطلاب الدوليين 2027 (لحد 15,000 دولار نيوزيلندي)',
+  true,
+  'جامعة ماسي بنيوزيلندا بتخصم 15,000 دولار نيوزيلندي لطلاب البكالوريوس و10,000 لطلاب الماجستير الدوليين الجدد ببرامج مختارة، تلقائيًا مع العرض لدخول 2027.',
+  'منح الدراسة الدولية (International Study Grants) من جامعة ماسي (Massey University) بنيوزيلندا، لدخول الفصل الأول أو الثاني 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي جديد بماسي، من أي جنسية (مش أسترالي ولا نيوزيلندي ولا مقيم دائم).
+- معك عرض قبول ببرنامج بكالوريوس أو ماجستير مؤهل (قائمة البرامج بوثيقة الجامعة)، ودراسة بدوام كامل بالحرم بنيوزيلندا.
+- مش مؤهل إذا معك منحة حكومية كاملة (مثل Manaaki) أو جاي من برامج الشراكة أو معادلة.
+
+شو بتغطي؟
+- 15,000 دولار نيوزيلندي من رسوم البكالوريوس، أو 10,000 من رسوم الماجستير (أو الـ Executive MBA)، لسنة وحدة.
+- خصم من الرسوم بس، ما بتنحوّل ولا بتتأجل.
+
+كيف تقدّم؟
+- ما في طلب منفصل: الأهلية بتنأكد مع عرض القبول، والمبلغ بينخصم من الرسوم بالعرض.
+
+آخر موعد: ما في موعد منفصل، بتنعطى مع عروض القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة ماسي',
+  'نيوزيلندا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://www.massey.ac.nz/documents/2465/2027_International_Study_Grants.pdf',
+  'https://www.massey.ac.nz/study/scholarships-and-awards/postgraduate-international-study-grants/',
+  'Massey University', 'https://www.massey.ac.nz/documents/2465/2027_International_Study_Grants.pdf',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'massey-international-study-grants-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'massey-international-study-grants-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'massey-international-study-grants-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة النجاح من جامعة إديث كوان 2027 (خصم من 15% لحد 25%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ecu-success-scholarship-2027',
+  'منحة النجاح من جامعة إديث كوان 2027 (خصم من 15% لحد 25%)',
+  true,
+  'جامعة إديث كوان ببيرث بتخصم 15% من الرسوم للطلاب الدوليين الجدد، والخصم بيرتفع لـ 20% ثم 25% مع تقدمك بالدراسة. تلقائية، ومفتوحة لحد 31 كانون الأول 2027.',
+  'منحة ECU Success Scholarship من جامعة إديث كوان (Edith Cowan University) ببيرث، أستراليا، لدخول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية (مش أسترالي ولا مقيم دائم ولا نيوزيلندي)، بيدفع الرسوم كاملة ومش مبتعث.
+- بادئ بـ 2027 بحرم جوندالب أو المدينة أو الجنوب الغربي.
+- ببرنامج بكالوريوس مؤهل أو ماجستير بالمقررات من القائمة. مستثنى: برامج الخمس سنين والـ Honours وبرامج WAAPA وغيرها.
+
+شو بتغطي؟
+- خصم 15% من الرسوم بالبداية، بيرتفع لـ 20% ثم 25% كل ما تخلّص ساعات بالجامعة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: بتنقيّم تلقائيًا مع طلب البرنامج، والتفاصيل برسالة العرض. لازم تقبل العرض وتدفع العربون بالموعد.
+
+آخر موعد: 31 كانون الأول 2027.',
+  'منح دراسية',
+  'جامعة إديث كوان',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-12-31',
+  null,
+  false, false, true,
+  'https://www.ecu.edu.au/scholarships/details/2027-ecu-success-scholarship',
+  'https://www.ecu.edu.au/scholarships/details/2027-ecu-success-scholarship',
+  'Edith Cowan University', 'https://www.ecu.edu.au/scholarships/details/2027-ecu-success-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ecu-success-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'ecu-success-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ecu-success-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة المستقبل الدولية من جامعة مردوخ 2027 (خصم 20% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'murdoch-international-futures-2027',
+  'منحة المستقبل الدولية من جامعة مردوخ 2027 (خصم 20% من الرسوم)',
+  true,
+  'جامعة مردوخ ببيرث بتخصم 20% من الرسوم لكل مدة الدراسة للطلاب الدوليين ببرامج مختارة، تلقائيًا مع القبول. مفتوحة لحد 1 أيلول 2027.',
+  'منحة International Futures Scholarship من جامعة مردوخ (Murdoch University) بغرب أستراليا، لدخول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية، بيدفع الرسوم كاملة، وما معه ابتعاث حكومي للرسوم.
+- بادئ بـ 2027 بحرم غرب أستراليا ببرنامج من البرامج المؤهلة:
+  بكالوريوس: إدارة الأعمال، علم النفس، العلوم الطبية الحيوية، تحليل البيانات، العلوم الصحية/ماجستير العلاج اليدوي.
+  ماجستير: إدارة الصحة والسياسات، علم الجريمة، الاتصال، علوم الأدلة الجنائية، ممارسة الهندسة.
+
+شو بتغطي؟
+- خصم 20% من الرسوم الدراسية كل فصل لكل مدة البرنامج.
+
+كيف تقدّم؟
+- ما في طلب: المنحة بتنعطى تلقائيًا مع القبول إذا محقق الشروط. للاستفسار: internationalscholarships@murdoch.edu.au.
+
+آخر موعد: 1 أيلول 2027.',
+  'منح دراسية',
+  'جامعة مردوخ',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-09-01',
+  null,
+  false, false, true,
+  'https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new',
+  'https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new',
+  'Murdoch University', 'https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'murdoch-international-futures-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'murdoch-international-futures-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'murdoch-international-futures-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة نائب رئيس جامعة تشارلز ستيرت للتميّز الدولي 2027 (خصم 50%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'csu-vc-international-excellence-2027',
+  'منحة نائب رئيس جامعة تشارلز ستيرت للتميّز الدولي 2027 (خصم 50%)',
+  true,
+  'جامعة تشارلز ستيرت بأستراليا بتخصم 50% من الرسوم لكل مدة الدراسة للطلاب الدوليين المتميزين (معدل 80% أو أكثر) لدخول 2027. آخر موعد 30 حزيران 2027.',
+  'منحة Vice-Chancellor International Excellence Scholarship من جامعة تشارلز ستيرت (Charles Sturt University) بأستراليا، للطلاب الدوليين الجدد بـ 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي جديد بيدرس بالحرم بمواقع الجامعة المحددة، ومعدله الأكاديمي 80% أو أكثر.
+- معك عرض قبول غير مشروط لبرنامج مؤهل (بكالوريوس أو ماجستير بالمقررات أو بعض الدبلومات العليا) قبل تموز 2027.
+- مستثنى: الدراسة أونلاين، طلاب التبادل، والحاصلين على Australia Awards أو RTP.
+- بعض الدول لازم تقدّم فيها عن طريق وكيل معتمد من الجامعة.
+
+شو بتغطي؟
+- خصم 50% من الرسوم الدراسية لكل مدة البرنامج.
+
+كيف تقدّم؟
+- بعد ما يوصلك العرض غير المشروط (أو تقبله)، قدّم على المنحة أونلاين من بوابة المنح بصفحتها. للاستفسار: internationalclient@csu.edu.au.
+- لدخول الفصل الأول 2027 لازم تقدّم قبل 1 آذار 2027.
+
+آخر موعد: 30 حزيران 2027 الساعة 11:59 بالليل.',
+  'منح دراسية',
+  'جامعة تشارلز ستيرت',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-06-30',
+  null,
+  false, false, true,
+  'https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/vice-chancellor-international-scholarship',
+  'https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/vice-chancellor-international-scholarship',
+  'Charles Sturt University', 'https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/vice-chancellor-international-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'csu-vc-international-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'csu-vc-international-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'csu-vc-international-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز للبكالوريوس الدولي من جامعة بوند الأسترالية (خصم 50%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bond-intl-ug-excellence-2027',
+  'منحة التميّز للبكالوريوس الدولي من جامعة بوند الأسترالية (خصم 50%)',
+  true,
+  'جامعة بوند بكوينزلاند بتخصم 50% من رسوم البكالوريوس للطلاب الدوليين المتفوقين (ATAR 95 أو IB 38). التقديم مفتوح طول السنة، ودخول كانون الثاني وأيار وأيلول.',
+  'منحة International Undergraduate Excellence Scholarship من جامعة بوند (Bond University) الخاصة بالساحل الذهبي، أستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي (مش أسترالي ولا نيوزيلندي ولا مقيم دائم) وساكن برا أستراليا.
+- ما خلّصت (ولا بتخلّص) التوجيهي الأسترالي (Year 12) جوا أستراليا.
+- معدل يعادل ATAR 95 أو أكثر، أو IB Diploma بـ 38 أو أكثر (أو متوقع تحققه).
+
+شو بتغطي؟
+- خصم 50% من الرسوم لأي برنامج بكالوريوس منفرد أو مزدوج معتمد (برنامج الطب مستثنى).
+
+كيف تقدّم؟
+- قدّم على البرنامج من بوابة Bond StudyLink، والأهلية للمنحة بتنقيّم مع الطلب. إذا انعرضت عليك المنحة بيوصلك موعد لقبولها.
+
+آخر موعد: التقديم مفتوح طول السنة، والدخول بفصول كانون الثاني وأيار وأيلول.',
+  'منح دراسية',
+  'جامعة بوند',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'التقديم مفتوح طول السنة',
+  true, false, true,
+  'https://bond.edu.au/scholarship/international-undergraduate-excellence-scholarship',
+  'https://student-bond.studylink.com',
+  'Bond University', 'https://bond.edu.au/scholarship/international-undergraduate-excellence-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bond-intl-ug-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'bond-intl-ug-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bond-intl-ug-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التميّز الدولي من جامعة جنوب كوينزلاند 2027 (خصم 15%) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'unisq-international-excellence-2027',
+  'منحة التميّز الدولي من جامعة جنوب كوينزلاند 2027 (خصم 15%)',
+  true,
+  'جامعة جنوب كوينزلاند (UniSQ) بتخصم 15% من الرسوم لكل مدة الدرجة للطلاب الدوليين بمعدل 90% أو أكثر، تلقائيًا لكل فصول 2027.',
+  'منحة UniSQ International Excellence Scholarship من جامعة جنوب كوينزلاند (University of Southern Queensland) بأستراليا، لدخول 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية، معه عرض لبرنامج درجة مؤهل بيبدأ بـ 2027 (بكالوريوس أو ماجستير أو بحثي، بكل التخصصات).
+- معدل أكاديمي 90% أو ما يعادله، وIELTS 7.0 وما في مهارة أقل من 6.5.
+- مستثنى: البرامج غير المانحة للدرجة وبرامج الشركاء برا أستراليا أو أونلاين. التأجيل بيلغي الأهلية.
+
+شو بتغطي؟
+- خصم 15% من الرسوم الدراسية لكل مدة الدرجة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج، والقبول بيقيّم أهليتك تلقائيًا وبيعرض المنحة إذا محقق الشروط.
+
+آخر موعد: مفتوحة لكل فصول 2027، وبتسكّر بعد آخر فصل متاح للطلاب الدوليين. قدّم بوقت كافي للفيزا.',
+  'منح دراسية',
+  'جامعة جنوب كوينزلاند',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship',
+  'https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship',
+  'University of Southern Queensland', 'https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'unisq-international-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'unisq-international-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'unisq-international-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة الجدارة العالمية من جامعة تشارلز داروين 2027 (خصم 30% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'cdu-global-merit-2027',
+  'منحة الجدارة العالمية من جامعة تشارلز داروين 2027 (خصم 30% من الرسوم)',
+  true,
+  'جامعة تشارلز داروين بشمال أستراليا بتخصم 30% من الرسوم الدولية لكل مدة البرنامج للطلاب اللي بيبدأوا بـ 2027، تلقائيًا بدون طلب.',
+  'منحة CDU Global Merit Scholarship من جامعة تشارلز داروين (Charles Darwin University) بداروين، أستراليا، للطلاب اللي بيبدأوا أول برنامج إلهم بالجامعة بـ 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية، بدوام كامل، ومعه فيزا طالب أو فيزا مؤهلة.
+- ببرنامج بكالوريوس أو ماجستير بالمقررات أو دكتوراه/بحثي مؤهل. مستثنى: بكالوريوس التمريض والدكتوراه (PhD) وماجستير البحث وبعض الدبلومات.
+
+شو بتغطي؟
+- خصم 30% من الرسوم الدولية لكل مدة البرنامج.
+- لتستمر فيها لازم تحافظ على معدل تراكمي 4.0 (من 7).
+
+كيف تقدّم؟
+- ما في طلب: بتنعطى تلقائيًا إذا محقق الشروط. للاستفسار: international@cdu.edu.au.
+
+آخر موعد: ما في موعد منفصل، بتنعطى مع عروض القبول لدخول 2027.',
+  'منح دراسية',
+  'جامعة تشارلز داروين',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf',
+  'https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf',
+  'Charles Darwin University', 'https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'cdu-global-merit-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'cdu-global-merit-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'cdu-global-merit-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة جون كيرتن للتميّز العالمي 2027 (خصم 40% من الرسوم لكل الدراسة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'curtin-john-curtin-global-excellence-2027',
+  'منحة جون كيرتن للتميّز العالمي 2027 (خصم 40% من الرسوم لكل الدراسة)',
+  true,
+  'جامعة كيرتن بأستراليا بتخصم 40% من رسوم البكالوريوس أو الماجستير للطلاب الدوليين المتفوقين، تلقائيًا مع القبول. مفتوحة لحد 1 تشرين الأول 2027.',
+  'منحة John Curtin Global Excellence Scholarship، أعلى منح الجدارة التلقائية بجامعة كيرتن (Curtin University) ببيرث، غرب أستراليا.
+
+مين بقدر يقدّم؟
+- طالب دولي من أي جنسية (مش أسترالي)، بيدفع الرسوم بنفسه ومش مبتعث.
+- بادئ بكالوريوس أو ماجستير بالمقررات بحرم كيرتن بغرب أستراليا بـ 2027 أو 2028.
+- علامات عالية جدًا حسب المعدل اللي بتحدده الجامعة، وفي برامج مستثناة.
+
+شو بتغطي؟
+- خصم 40% من الرسوم الدراسية لمدة البرنامج (لحد 4 سنين بكالوريوس أو سنتين ماجستير).
+- ما بتغطي المعيشة.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج مباشرة أو عن طريق وكيل معتمد من كيرتن، والنتيجة برسالة إضافية مع عرض القبول.
+
+آخر موعد: 1 تشرين الأول 2027.',
+  'منح دراسية',
+  'جامعة كيرتن',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-10-01',
+  null,
+  false, false, true,
+  'https://scholarships.curtin.edu.au/Scholarship/?id=7985',
+  'https://scholarships.curtin.edu.au/Scholarship/?id=7985',
+  'Curtin University', 'https://scholarships.curtin.edu.au/Scholarship/?id=7985',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'curtin-john-curtin-global-excellence-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'curtin-john-curtin-global-excellence-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'curtin-john-curtin-global-excellence-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة النموذج المكثّف من جامعة فكتوريا بملبورن 2027 (لحد 30% من الرسوم) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'vu-block-model-international-2027',
+  'منحة النموذج المكثّف من جامعة فكتوريا بملبورن 2027 (لحد 30% من الرسوم)',
+  true,
+  'جامعة فكتوريا (VU) بملبورن بتخصم 10% أو 20% أو 30% من رسوم السنة الأولى للطلاب الدوليين الجدد حسب علاماتهم، وممكن تستمر بالسنين الجاية. تلقائية لدخول 2027.',
+  'منحة VU Block Model International Scholarship من جامعة فكتوريا (Victoria University) بملبورن، أستراليا، اللي بتدرّس بنظام "البلوك" (مادة وحدة كل 4 أسابيع).
+
+مين بقدر يقدّم؟
+- طالب دولي جديد من أي جنسية، بادئ بـ 2027، ومحقق شروط القبول بالبرنامج.
+- البرامج المؤهلة: بكالوريوس، ماجستير بالمقررات، دبلوم جامعي، تأسيس، ودراسة بالخارج.
+- مستثنى: برامج اللغة والمهنية (VET) والبحثية، والطلاب المبتعثين أو اللي معهم منحة ثانية.
+
+شو بتغطي؟
+- خصم 10% أو 20% أو 30% من رسوم السنة الأولى (أول فصلين) حسب الجدارة.
+- بتقدر تحافظ عليها أو ترفعها بالسنين الجاية حسب معدلك (WAM).
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج كطالب دولي وبتنقيّم تلقائيًا. منح الـ 30% محدودة، فقدّم واقبل العرض بكير.
+
+آخر موعد: ما في موعد ثابت، بتنعطى مع عروض القبول لدخول 2027 لحد ما تخلص.',
+  'منح دراسية',
+  'جامعة فكتوريا (ملبورن)',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  null,
+  'تلقائية مع عرض القبول (دخول 2027)',
+  true, false, true,
+  'https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships/vu-block-model-international-scholarship',
+  'https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships/vu-block-model-international-scholarship',
+  'Victoria University', 'https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships/vu-block-model-international-scholarship',
+  '2026-12-21 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'vu-block-model-international-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'vu-block-model-international-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'vu-block-model-international-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
 -- ===== منحة جامعة شيفيلد البريطانية للبكالوريوس الدولي 2027 (2,500 جنيه بالسنة) =====
 insert into opportunities (
   slug, title, arabic_title, short_description, description, category, organization, country,
