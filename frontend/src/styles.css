@@ -510,3 +510,8 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .rw-cur button { border: 1px solid rgba(255, 255, 255, .3); background: transparent; color: #fff; border-radius: 999px; padding: .4rem 1rem; font: inherit; cursor: pointer; transition: .15s; }
 .rw-cur button.on { background: #fff; color: var(--navy); border-color: #fff; }
 .rw-cur + .rw-plans { margin-top: 1.2rem; }
+.rw-jobs-link { display: inline-block; margin-top: 1rem; color: var(--gold); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.rw-job-cta { margin-top: 1rem; padding: 1rem; border-radius: 16px; background: rgba(240, 185, 59, .12); border: 1px solid rgba(240, 185, 59, .45); display: grid; gap: .5rem; }
+.rw-job-cta p { margin: 0; }
+.rw-list-banner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.1rem 1.3rem; margin-bottom: 1.2rem; border-radius: 18px; background: rgba(240, 185, 59, .12); border: 1px solid rgba(240, 185, 59, .45); }
+.rw-list-banner p { margin: .2rem 0 0; }

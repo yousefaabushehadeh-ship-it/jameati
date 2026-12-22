@@ -39,7 +39,7 @@ export const CATALOG = {
   },
   JOB: {
     path: '/jobs', title: 'الوظائف', nav: 'الوظائف', single: 'وظيفة', unit: 'وظيفة', icon: 'briefcase',
-    subtitle: 'فرص عمل وتدريب من جهات موثوقة', search: 'ابحث عن وظيفة...', categories: ['تقنية', 'إدارة'],
+    subtitle: 'فرص عمل وتدريب من جهات موثوقة', search: 'ابحث عن وظيفة...', categories: ['وظائف عن بُعد للسعودية', 'تقنية', 'إدارة'],
   },
   UNIVERSITY: {
     path: '/universities', title: 'دليل الجامعات', nav: 'الجامعات', single: 'جامعة', unit: 'جامعة', icon: 'building',

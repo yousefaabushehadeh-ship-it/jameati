@@ -55,6 +55,7 @@ public class StartupDataConfiguration {
       @Value("${app.official-catalog.expanded-resource:data/official-expanded-catalog.json}") String expandedCatalogResource,
       @Value("${app.official-catalog.supplemental-resource:data/official-hourly-work-links.json}") String supplementalCatalogResource,
       @Value("${app.official-catalog.jordan-universities-resource:data/official-jordan-universities.json}") String jordanUniversitiesResource,
+      @Value("${app.official-catalog.remote-jobs-resource:data/official-remote-jobs-saudi.json}") String remoteJobsResource,
       @Value("${app.bootstrap-admin.enabled:false}") boolean bootstrapAdminEnabled,
       @Value("${app.bootstrap-admin.email:}") String bootstrapEmail,
       @Value("${app.bootstrap-admin.password:}") String bootstrapPassword,
@@ -67,7 +68,7 @@ public class StartupDataConfiguration {
         importOfficialCatalog(
             catalog,
             objectMapper,
-            List.of(catalogResource, expandedCatalogResource, supplementalCatalogResource, jordanUniversitiesResource).stream()
+            List.of(catalogResource, expandedCatalogResource, supplementalCatalogResource, jordanUniversitiesResource, remoteJobsResource).stream()
                 .map(value -> value == null ? "" : value.trim())
                 .filter(value -> !value.isBlank())
                 .distinct()

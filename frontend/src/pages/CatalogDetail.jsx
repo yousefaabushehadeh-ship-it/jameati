@@ -6,6 +6,11 @@ import { Badge, ErrorBox, Loading, LockedNotice } from '../components/ui';
 import { CATALOG } from '../lib/format';
 import AiChat from '../components/AiChat';
 import { useSeo } from '../lib/seo';
+import Icon from '../components/Icon';
+import { jobMessage, waLink } from '../lib/remoteWork';
+
+// مفاتيح داخلية ما بنعرضها للزائر
+const HIDDEN_ATTRS = new Set(['recordKind', 'remote', 'remoteSaudi', 'publicSourceLink', 'listingsCopied', 'attributionRequired', 'language']);
 
 function renderValue(v) {
   if (v == null) return '';
@@ -27,7 +32,8 @@ export default function CatalogDetail({ type }) {
   if (loading) return <Loading />;
   if (error) return <div className="container section"><ErrorBox error={error} onRetry={reload} /></div>;
 
-  const attrs = Object.entries(it.attributes || {}).filter(([, v]) => v !== null && v !== '' && (typeof v !== 'object' || Array.isArray(v)));
+  const remoteSaudi = type === 'JOB' && it.attributes?.remoteSaudi === true;
+  const attrs = Object.entries(it.attributes || {}).filter(([k]) => !HIDDEN_ATTRS.has(k)).filter(([, v]) => v !== null && v !== '' && (typeof v !== 'object' || Array.isArray(v)));
 
   return (
     <div className="container section detail">
@@ -53,7 +59,17 @@ export default function CatalogDetail({ type }) {
             {it.rating != null && (<><dt>التقييم</dt><dd>⭐ {it.rating}</dd></>)}
             {attrs.slice(0, 12).map(([k, v]) => (<Fragment key={k}><dt>{k}</dt><dd>{renderValue(v)}</dd></Fragment>))}
           </dl>
-          {it.website && <a className="btn btn-primary btn-block" href={it.website} target="_blank" rel="noreferrer">الموقع الرسمي ↗</a>}
+          {it.website && <a className="btn btn-primary btn-block" href={it.website} target="_blank" rel="noreferrer">{remoteSaudi ? 'قدّم من الإعلان الرسمي ↗' : 'الموقع الرسمي ↗'}</a>}
+          {remoteSaudi && (
+            <div className="rw-job-cta">
+              <strong>تريد ملف تقديم قوي لهذه الوظيفة؟</strong>
+              <p className="muted-xs">أرسل رابطها ومؤهلاتك، نحلّل توافقك ونجهّز سيرتك ورسالة التقديم أو نقدّم عنك.</p>
+              <a className="btn btn-gold btn-block" href={waLink(jobMessage(it, window.location.href))} target="_blank" rel="noopener noreferrer">
+                <Icon name="whatsapp" size={18} /> تواصل معنا عبر واتساب
+              </a>
+              <Link to="/remote-work" className="muted-xs">شوف باقات العمل عن بُعد والأسعار</Link>
+            </div>
+          )}
         </aside>
       </div>
     </div>

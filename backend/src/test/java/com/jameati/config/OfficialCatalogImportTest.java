@@ -33,10 +33,11 @@ class OfficialCatalogImportTest {
             "data/official-catalog.json",
             "data/official-expanded-catalog.json",
             "data/official-hourly-work-links.json",
-            "data/official-jordan-universities.json"),
+            "data/official-jordan-universities.json",
+            "data/official-remote-jobs-saudi.json"),
         Map.of());
 
-    assertThat(result.imported()).isEqualTo(25_473);
+    assertThat(result.imported()).isEqualTo(25_573);
     assertThat(result.updated()).isZero();
     assertThat(result.manualConflicts()).isZero();
     verify(repository, atLeast(50)).saveAll(any());

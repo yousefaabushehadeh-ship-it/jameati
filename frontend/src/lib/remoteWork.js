@@ -58,3 +58,9 @@ export const packageMessage = (p, cur = 'SAR') =>
   p
     ? `مرحبًا جامعتي، أريد ${p.title} (${p.price[cur]} ${CURRENCIES[cur].label}).\nرابط إعلان الوظيفة: \nمؤهلاتي وخبراتي: `
     : 'مرحبًا جامعتي، لقيت وظيفة عن بُعد وأريد تحليل مدى توافقي معها.\nرابط إعلان الوظيفة: \nمؤهلاتي وخبراتي: ';
+
+// وظائف عن بُعد متحقق منها ومتاحة للتقديم من السعودية (data/official-remote-jobs-saudi.json)
+export const REMOTE_JOBS_CATEGORY = 'وظائف عن بُعد للسعودية';
+export const REMOTE_JOBS_PATH = `/jobs?category=${encodeURIComponent(REMOTE_JOBS_CATEGORY)}`;
+export const jobMessage = (job, url) =>
+  `مرحبًا جامعتي، أريد مساعدتكم في التقديم على وظيفة عن بُعد: ${job.title} لدى ${job.organization || ''}.\nرابط الوظيفة: ${url}\nمؤهلاتي وخبراتي: `;
