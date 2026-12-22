@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { get, qs } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
 import { usePaged } from '../lib/usePaged';
-import { Chips, Empty, ErrorBox, Loading, MembershipBanner, OpportunityCard, PageHero } from '../components/ui';
+import { Chips, Empty, ErrorBox, Loading, MembershipBanner, OpportunityGrid, PageHero } from '../components/ui';
 import { ARAB_COUNTRIES, FUNDING, STATUS, num } from '../lib/format';
 
 export default function Opportunities() {
@@ -55,7 +55,7 @@ export default function Opportunities() {
         <div className="list-toolbar"><span className="muted">عرض {num(res.items.length)} من {num(res.total)} نتيجة</span></div>
         {res.error && <ErrorBox error={res.error} onRetry={res.reload} />}
         {!res.loading && !res.error && res.items.length === 0 && <Empty />}
-        <div className="grid">{res.items.map((o) => <OpportunityCard key={o.id} o={o} />)}</div>
+        <OpportunityGrid items={res.items} />
         {res.loading && <Loading />}
         {!res.loading && res.hasMore && <div className="pagination"><button className="btn btn-outline" onClick={res.more}>تحميل المزيد</button></div>}
       </div>

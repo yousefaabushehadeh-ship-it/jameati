@@ -5,7 +5,7 @@ import { get, pageOf } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
 import { useAuth } from '../lib/auth';
 import Icon from '../components/Icon';
-import { CatalogCard, Loading, LockedStrip, OpportunityCard, SectionHead } from '../components/ui';
+import { CatalogCard, Loading, LockedStrip, OpportunityGrid, SectionHead } from '../components/ui';
 import { CATALOG } from '../lib/format';
 import ParentCompany from '../components/ParentCompany';
 import { CURRENCIES, REMOTE_PACKAGES, detectCurrency, packageMessage, waLink } from '../lib/remoteWork';
@@ -73,7 +73,7 @@ export default function Home() {
       <section className="container section">
         <SectionHead icon="sparkle" eyebrow="الفرص المختارة" title="فرص مميزة لا تفوّتها" sub="اختيارات محدّثة من المصادر الرسمية." more="استكشف كل الفرص" moreTo="/opportunities" />
         {featured.loading ? <Loading /> : (
-          <div className="grid">{(featured.data || []).map((o) => <OpportunityCard key={o.id} o={o} />)}</div>
+          <OpportunityGrid items={featured.data || []} />
         )}
         {lockedCount > 0 && <LockedStrip count={lockedCount} />}
       </section>
