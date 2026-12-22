@@ -88,7 +88,7 @@ class SeoControllerTest {
   void remoteWorkPageLeadsToWhatsapp() throws Exception {
     mvc.perform(get("/api/v1/public/seo/render/remote-work"))
         .andExpect(status().isOk())
-        .andExpect(content().string(containsString("<title>وظائف عن بُعد في السعودية والأردن")))
+        .andExpect(content().string(containsString("<title>وظائف عن بعد بالسعودية أو الأردن | جامعتي</title>")))
         .andExpect(content().string(containsString("href=\"https://wa.me/962792858151\"")))
         .andExpect(content().string(containsString("\"@type\":\"Service\"")))
         .andExpect(content().string(containsString("\"priceCurrency\":\"SAR\"")))

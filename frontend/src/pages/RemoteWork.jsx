@@ -11,7 +11,7 @@ const STEPS = [
 
 export default function RemoteWork() {
   useSeo({
-    title: 'وظائف عن بُعد في السعودية والأردن: نجهّز ملفك ونقدّم عنك',
+    title: 'وظائف عن بعد بالسعودية أو الأردن',
     description: 'تبحث عن وظيفة عن بُعد في السعودية أو الأردن؟ أرسل رابط الوظيفة ومؤهلاتك لجامعتي على واتساب +962 79 285 8151، نحلّل توافقك ونجهّز سيرة ذاتية ورسالة تقديم أو نقدّم عنك. الباقات من 150 ريال أو 30 دينار.',
     path: '/remote-work',
   });
@@ -23,8 +23,8 @@ export default function RemoteWork() {
       <section className="plans-hero">
         <div className="container">
           <span className="pill-ghost pill-gold"><Icon name="globe" size={15} /> باقات جامعتي للعمل عن بُعد</span>
-          <h1>لقيت وظيفة تناسب طموحك؟</h1>
-          <p>أرسل لنا رابط إعلان الوظيفة ومؤهلاتك وخبراتك. نحلّل مدى توافقك مع شروطها، ونحدد لك الباقة المناسبة.</p>
+          <h1>وظائف عن بعد بالسعودية أو الأردن</h1>
+          <p>لقيت وظيفة تناسب طموحك؟ أرسل لنا رابط إعلان الوظيفة ومؤهلاتك وخبراتك. نحلّل مدى توافقك مع شروطها، ونحدد لك الباقة المناسبة.</p>
           <a className="btn btn-gold btn-lg rw-hero-cta" href={waLink(packageMessage())} target="_blank" rel="noopener noreferrer">
             <Icon name="whatsapp" size={20} /> أرسل رابط الوظيفة عبر واتساب
           </a>

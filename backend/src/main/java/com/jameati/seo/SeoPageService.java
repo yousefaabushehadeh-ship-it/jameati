@@ -65,7 +65,7 @@ public class SeoPageService {
   static final String WHATSAPP_NUMBER = "962792858151";
   static final String WHATSAPP_URL = "https://wa.me/" + WHATSAPP_NUMBER;
   static final String WHATSAPP_DISPLAY = "+962 79 285 8151";
-  static final String REMOTE_TITLE = "وظائف عن بُعد في السعودية والأردن: نجهّز ملفك ونقدّم عنك";
+  static final String REMOTE_TITLE = "وظائف عن بعد بالسعودية أو الأردن";
   static final String REMOTE_DESC = "تبحث عن وظيفة عن بُعد في السعودية أو الأردن؟ أرسل رابط الوظيفة ومؤهلاتك لجامعتي على واتساب "
       + WHATSAPP_DISPLAY + "، نحلّل توافقك ونجهّز سيرة ذاتية ورسالة تقديم أو نقدّم عنك. الباقات من 150 ريال أو 30 دينار.";
 
