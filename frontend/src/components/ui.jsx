@@ -2,7 +2,7 @@ import { Link, Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num, restrictedTo } from '../lib/format';
 import Icon from './Icon';
-import { coverFor } from '../lib/covers';
+import { coverFor, coversForList } from '../lib/covers';
 
 export const Loading = () => <div className="loading"><span className="spinner" /> جاري التحميل…</div>;
 
@@ -50,13 +50,13 @@ function LockedFoot() {
   );
 }
 
-export function OpportunityCard({ o }) {
+export function OpportunityCard({ o, cover }) {
   const st = STATUS[o.status] || STATUS.UNKNOWN;
   const to = `/opportunities/${o.slug}`;
   return (
     <article className={`card item-card ${isClosed(o) ? 'item-closed' : ''}`}>
       <Link to={to} className="stretched" aria-label={o.title} />
-      <Media image={coverFor(o)} icon="cap" locked={o.accessLocked} chip={o.category} brand
+      <Media image={cover || coverFor(o)} icon="cap" locked={o.accessLocked} chip={o.category} brand
         extra={!o.accessLocked && <span className={`media-status st-${st.tone}`}>{st.label}</span>} />
       <div className="card-body">
         <h3 className="card-title">{o.title}</h3>
@@ -221,4 +221,10 @@ export function Field({ label, children, hint }) {
       {hint && <span className="field-hint">{hint}</span>}
     </label>
   );
+}
+
+// شبكة كروت فرص بصور ما بتتكرر جنب بعض
+export function OpportunityGrid({ items = [] }) {
+  const covers = coversForList(items);
+  return <div className="grid">{items.map((o, i) => <OpportunityCard key={o.id} o={o} cover={covers[i]} />)}</div>;
 }
