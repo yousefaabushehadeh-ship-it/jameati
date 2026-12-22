@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-do
 import { useAuth } from '../lib/auth';
 import { post } from '../lib/api';
 import Icon from './Icon';
+import { waLink } from '../lib/remoteWork';
 import { isStaff } from '../pages/AdminDrafts';
 
 const OPP_MENU = [
@@ -60,6 +61,7 @@ function Header() {
           <NavLink className="nav-link" to="/courses">الدورات</NavLink>
           <NavLink className="nav-link" to="/articles">المقالات</NavLink>
           <NavLink className="nav-link" to="/jobs">الوظائف</NavLink>
+          <NavLink className="nav-link" to="/remote-work">العمل عن بُعد</NavLink>
           <NavLink className="nav-link" to="/universities">الجامعات</NavLink>
           <NavLink className="nav-link" to="/organizations">المؤسسات</NavLink>
           <Dropdown label="أدوات المسار" items={TOOLS_MENU} />
@@ -126,7 +128,7 @@ function Footer() {
   const cols = [
     ['اكتشف', [['/opportunities', 'كل الفرص'], ['/opportunities?category=منح دراسية', 'المنح الدراسية'], ['/opportunities?category=تدريب', 'تدريب'], ['/courses', 'الدورات'], ['/jobs', 'الوظائف'], ['/articles', 'المقالات']]],
     ['الأدلة', [['/universities', 'الجامعات'], ['/organizations', 'المؤسسات'], ['/specialities', 'التخصصات']]],
-    ['أدواتك', [['/membership', 'الاشتراك السنوي وتقديم المنح'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
+    ['أدواتك', [['/membership', 'الاشتراك السنوي وتقديم المنح'], ['/remote-work', 'باقات العمل عن بُعد'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
     ['جامعتي', [['/about', 'من نحن'], ['/contact', 'تواصل معنا'], ['/contact', 'الأسئلة الشائعة']]],
   ];
   return (
@@ -141,7 +143,7 @@ function Footer() {
             <div className="socials">
               <a href="#" aria-label="Instagram"><Icon name="instagram" size={18} /></a>
               <a href="#" aria-label="TikTok"><Icon name="tiktok" size={18} /></a>
-              <a href="#" aria-label="WhatsApp"><Icon name="whatsapp" size={18} /></a>
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Icon name="whatsapp" size={18} /></a>
             </div>
           </div>
           {cols.map(([title, links]) => (
