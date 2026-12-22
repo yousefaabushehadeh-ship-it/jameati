@@ -4,6 +4,9 @@ import { usePaged } from '../lib/usePaged';
 import { CatalogCard, Chips, Empty, ErrorBox, Loading, LockedStrip, MembershipBanner, PageHero } from '../components/ui';
 import { CATALOG, num } from '../lib/format';
 import { useSeo } from '../lib/seo';
+import { Link } from 'react-router-dom';
+import Icon from '../components/Icon';
+import { REMOTE_JOBS_CATEGORY, packageMessage, waLink } from '../lib/remoteWork';
 
 const SORTS = [['createdAt,desc', 'الأحدث'], ['views,desc', 'الأكثر مشاهدة'], ['rating,desc', 'الأعلى تقييمًا']];
 
@@ -43,6 +46,18 @@ export default function CatalogList({ type }) {
       />
       <div className="container section">
         {cfg.categories.length > 0 && <Chips options={cfg.categories} value={category} onChange={(v) => set('category', v)} />}
+        {type === 'JOB' && category === REMOTE_JOBS_CATEGORY && (
+          <div className="rw-list-banner">
+            <div>
+              <strong>وظائف عن بُعد متاحة للتقديم من السعودية</strong>
+              <p className="muted-xs">تحققنا من كل وظيفة من صفحة التوظيف الرسمية للشركة. لقيت وظيفة تناسبك؟ نجهّزلك ملف التقديم أو نقدّم عنك.</p>
+            </div>
+            <div className="row-wrap">
+              <a className="btn btn-gold" href={waLink(packageMessage())} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> واتساب</a>
+              <Link className="btn btn-outline" to="/remote-work">الباقات</Link>
+            </div>
+          </div>
+        )}
         {locked && <MembershipBanner free={free} />}
         <div className="list-toolbar">
           <span className="muted">عرض {num(res.items.length)} من {num(res.total)} نتيجة</span>

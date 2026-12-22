@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { useSeo } from '../lib/seo';
 import Icon from '../components/Icon';
-import { CURRENCIES, REMOTE_PACKAGES, detectCurrency, packageMessage, saveCurrency, waLink } from '../lib/remoteWork';
+import { Link } from 'react-router-dom';
+import { CURRENCIES, REMOTE_JOBS_PATH, REMOTE_PACKAGES, detectCurrency, packageMessage, saveCurrency, waLink } from '../lib/remoteWork';
 
 const STEPS = [
   ['file', 'أرسل لنا', 'رابط إعلان الوظيفة ومؤهلاتك وخبراتك عبر واتساب.'],
@@ -28,6 +29,7 @@ export default function RemoteWork() {
           <a className="btn btn-gold btn-lg rw-hero-cta" href={waLink(packageMessage())} target="_blank" rel="noopener noreferrer">
             <Icon name="whatsapp" size={20} /> أرسل رابط الوظيفة عبر واتساب
           </a>
+          <p><Link to={REMOTE_JOBS_PATH} className="rw-jobs-link">ما لقيت وظيفة بعد؟ تصفّح وظائف عن بُعد متاحة للتقديم من السعودية ←</Link></p>
 
           <div className="rw-cur" role="group" aria-label="العملة">
             <span>الأسعار حسب بلدك:</span>
