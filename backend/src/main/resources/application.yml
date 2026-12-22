@@ -46,6 +46,10 @@ server:
   error:
     include-message: never
 app:
+  seo:
+    # الدومين الأساسي (للـ canonical وخريطة الموقع) وقالب index.html من حاوية الواجهة
+    site-url: ${SITE_URL:https://jamieati.org}
+    template-url: ${SEO_TEMPLATE_URL:http://web:8088/index.html}
   official-catalog:
     enabled: ${OFFICIAL_CATALOG_ENABLED:true}
     resource: ${OFFICIAL_CATALOG_RESOURCE:data/official-catalog.json}

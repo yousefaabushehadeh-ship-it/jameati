@@ -3,6 +3,7 @@ import { get, qs } from '../lib/api';
 import { usePaged } from '../lib/usePaged';
 import { CatalogCard, Chips, Empty, ErrorBox, Loading, LockedStrip, MembershipBanner, PageHero } from '../components/ui';
 import { CATALOG, num } from '../lib/format';
+import { useSeo } from '../lib/seo';
 
 const SORTS = [['createdAt,desc', 'الأحدث'], ['views,desc', 'الأكثر مشاهدة'], ['rating,desc', 'الأعلى تقييمًا']];
 
@@ -12,6 +13,7 @@ export default function CatalogList({ type }) {
   const q = params.get('q') || '';
   const category = params.get('category') || '';
   const sort = params.get('sort') || 'createdAt,desc';
+  useSeo({ title: cfg.title, description: `${cfg.subtitle}. ${cfg.title} على جامعتي.`, path: cfg.path });
 
   const res = usePaged(
     (page) => get(`/public/catalog/${type}${qs({

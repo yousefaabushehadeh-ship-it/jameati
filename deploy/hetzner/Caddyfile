@@ -9,6 +9,31 @@
 		reverse_proxy api:8080
 	}
 
+	# SEO / GEO: خريطة الموقع ونسخة نصية للمنح لمحركات الذكاء الاصطناعي
+	@seo_files path /sitemap.xml /sitemaps/* /llms-full.txt
+	handle @seo_files {
+		rewrite * /api/v1/public/seo{path}
+		reverse_proxy api:8080
+	}
+
+	# صفحات عامة بترجع من السيرفر ومعها العنوان والوصف ومحتوى الصفحة نص (لـ Google وبوتات ChatGPT/Claude/Perplexity)
+	# إذا الـ API رجع 5xx منرجع index.html العادي، فالموقع ما بيتأثر
+	@seo_pages {
+		method GET HEAD
+		path_regexp seo ^/(?:(?:about|opportunities|universities|specialities|courses|jobs|organizations|articles)(?:/[^/]+)?)?/?$
+	}
+	handle @seo_pages {
+		rewrite * /api/v1/public/seo/render{uri}
+		reverse_proxy api:8080 {
+			@fail status 5xx
+			handle_response @fail {
+				root * /srv
+				rewrite * /index.html
+				file_server
+			}
+		}
+	}
+
 	# الموقع (React) مع رجوع كل المسارات لـ index.html
 	handle {
 		root * /srv
@@ -17,6 +42,22 @@
 	}
 
 	header /assets/* Cache-Control "public, max-age=31536000, immutable"
+
+	# إذا الـ API واقف كليًا: صفحات الموقع بترجع index.html بدل صفحة فاضية
+	handle_errors 502 503 504 {
+		@page not path /api/* /actuator/*
+		handle @page {
+			root * /srv
+			rewrite * /index.html
+			file_server
+		}
+	}
+}
+
+# داخلي بس (المنفذ مش منشور برا docker): الـ API بياخذ منه قالب index.html لصفحات الـ SEO
+http://:8088 {
+	root * /srv
+	file_server
 }
 
 # www.الدومين ← تحويل للدومين الأساسي (بس إذا WWW_DOMAIN محدد بـ .env)

@@ -1,0 +1,28 @@
+# جامعتي (Jameati)
+
+> جامعتي منصة عربية مجانية على https://jamieati.org تجمع المنح الدراسية الممولة والفرص والجامعات والتخصصات للطلاب العرب، وخاصة من الأردن وفلسطين وباقي الدول العربية. كل منحة إلها رابط رسمي، وآخر موعد للتقديم، والجنسيات والمراحل الدراسية المؤهلة، وخريطة بالأوراق والشروط.
+
+Jameati is a free Arabic platform listing verified scholarships (bachelor, master, PhD), fellowships, universities, majors and courses for Arab students. Each scholarship page links to the official source, shows the deadline, eligible nationalities and degree levels, and an application roadmap. Browsing is free; paid help is optional (application support package).
+
+- تصفح المنح والفرص مجاني لكل الطلاب.
+- الخدمة المدفوعة الاختيارية: "قدّم معنا" (مساعدة بالتقديم على المنحة) والاشتراك السنوي.
+- المنح المنتهية بتضل ظاهرة بعلامة "مغلقة" للمرجع.
+- جامعتي جزء من منظومة STEAM Village التعليمية.
+
+## الأقسام الرئيسية
+
+- [المنح والفرص](https://jamieati.org/opportunities): كل المنح الدراسية والزمالات والفرص، مع فلترة حسب الجنسية والتمويل والحالة.
+- [دليل الجامعات](https://jamieati.org/universities): جامعات أردنية وعالمية.
+- [دليل التخصصات](https://jamieati.org/specialities): شرح التخصصات وآفاقها.
+- [الدورات](https://jamieati.org/courses): دورات وكورسات بشهادات.
+- [الوظائف](https://jamieati.org/jobs): فرص عمل وتدريب.
+- [المؤسسات والجهات المانحة](https://jamieati.org/organizations)
+- [المقالات والأدلة](https://jamieati.org/articles)
+- [من نحن](https://jamieati.org/about)
+- [الاشتراك وخدمة التقديم](https://jamieati.org/membership)
+
+## للأنظمة الآلية
+
+- [خريطة الموقع](https://jamieati.org/sitemap.xml): روابط كل صفحات المنح والكتالوج.
+- [آخر المنح المفتوحة (نص)](https://jamieati.org/llms-full.txt): قائمة نصية محدّثة بالمنح المفتوحة ومواعيدها وروابطها.
+- صفحة كل منحة: https://jamieati.org/opportunities/{slug}

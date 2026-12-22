@@ -1,3 +1,4 @@
+import { useNoIndex } from '../lib/seo';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { del, get, patch, post, put, pageOf } from '../lib/api';
@@ -15,6 +16,7 @@ const TABS = [
 ];
 
 export default function Me() {
+  useNoIndex('مساحتي');
   const { user } = useAuth();
   const [params, setParams] = useSearchParams();
   const tab = params.get('tab') || 'overview';

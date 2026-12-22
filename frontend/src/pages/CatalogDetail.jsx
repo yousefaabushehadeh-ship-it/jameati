@@ -5,6 +5,7 @@ import { useFetch } from '../lib/useFetch';
 import { Badge, ErrorBox, Loading, LockedNotice } from '../components/ui';
 import { CATALOG } from '../lib/format';
 import AiChat from '../components/AiChat';
+import { useSeo } from '../lib/seo';
 
 function renderValue(v) {
   if (v == null) return '';
@@ -17,6 +18,12 @@ function renderValue(v) {
 export default function CatalogDetail({ type }) {
   const { slug } = useParams();
   const { data: it, loading, error, reload } = useFetch(() => get(`/public/catalog/${type}/${slug}`), [type, slug]);
+  useSeo(error ? { title: 'الصفحة غير موجودة', noindex: true } : {
+    title: it ? `${it.title} | ${CATALOG[type].single}` : undefined,
+    description: it?.summary,
+    path: `${CATALOG[type].path}/${slug}`,
+    image: it?.image || undefined,
+  });
   if (loading) return <Loading />;
   if (error) return <div className="container section"><ErrorBox error={error} onRetry={reload} /></div>;
 

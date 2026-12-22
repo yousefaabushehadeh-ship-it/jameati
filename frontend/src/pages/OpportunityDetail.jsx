@@ -8,6 +8,7 @@ import { FUNDING, STATUS, date, deadlineText, isClosed, nationalitiesText } from
 import AiChat from '../components/AiChat';
 import Roadmap from '../components/Roadmap';
 import ApplyWithUs from '../components/ApplyWithUs';
+import { useSeo } from '../lib/seo';
 
 export default function OpportunityDetail() {
   const { slug } = useParams();
@@ -15,6 +16,12 @@ export default function OpportunityDetail() {
   const { data: o, loading, error, reload } = useFetch(() => get(`/public/opportunities/${slug}`), [slug]);
   const favs = useFetch(() => (user ? get('/me/favorites') : Promise.resolve([])), [user?.id]);
   const [msg, setMsg] = useState('');
+  useSeo(error ? { title: 'الفرصة غير موجودة', noindex: true } : {
+    title: o?.title,
+    description: o ? `${o.shortDescription || ''} ${o.organization ? `الجهة: ${o.organization}.` : ''} آخر موعد: ${deadlineText(o)}.` : undefined,
+    path: `/opportunities/${slug}`,
+    image: o?.coverImage || undefined,
+  });
 
   useEffect(() => {
     if (user && o?.id) post('/me/recently-viewed', { opportunityId: o.id }).catch(() => {});

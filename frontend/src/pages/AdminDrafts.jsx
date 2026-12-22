@@ -1,3 +1,4 @@
+import { useNoIndex } from '../lib/seo';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { del, get, post } from '../lib/api';
@@ -22,6 +23,7 @@ const KINDS = {
 export const isStaff = (user) => !!user?.roles?.some((r) => STAFF.includes(r.replace(/^ROLE_/, '')));
 
 export default function AdminDrafts() {
+  useNoIndex('المسودات');
   const { user } = useAuth();
   const [params, setParams] = useSearchParams();
   const tab = params.get('tab') === 'log' ? 'log' : 'drafts';

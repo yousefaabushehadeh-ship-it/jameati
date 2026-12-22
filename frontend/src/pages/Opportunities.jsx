@@ -1,3 +1,4 @@
+import { useSeo } from '../lib/seo';
 import { useSearchParams } from 'react-router-dom';
 import { get, qs } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
@@ -6,6 +7,7 @@ import { Chips, Empty, ErrorBox, Loading, MembershipBanner, OpportunityCard, Pag
 import { ARAB_COUNTRIES, FUNDING, STATUS, num } from '../lib/format';
 
 export default function Opportunities() {
+  useSeo({ title: 'المنح الدراسية والفرص', description: 'تصفح المنح الدراسية الممولة والزمالات والفرص للطلاب العرب: بكالوريوس وماجستير ودكتوراه، مع فلترة حسب الجنسية والتمويل وآخر موعد للتقديم.', path: '/opportunities' });
   const [params, setParams] = useSearchParams();
   const f = Object.fromEntries(params.entries());
 
