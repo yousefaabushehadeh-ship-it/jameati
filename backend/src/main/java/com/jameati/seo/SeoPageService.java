@@ -61,6 +61,14 @@ public class SeoPageService {
       FundingType.SELF_FUNDED, "ذاتية التمويل",
       FundingType.FREE, "مجانية",
       FundingType.PAID, "مدفوعة");
+  /** رقم واتساب جامعتي (نفس frontend/src/lib/remoteWork.js) */
+  static final String WHATSAPP_NUMBER = "962792858151";
+  static final String WHATSAPP_URL = "https://wa.me/" + WHATSAPP_NUMBER;
+  static final String WHATSAPP_DISPLAY = "+962 79 285 8151";
+  static final String REMOTE_TITLE = "وظائف عن بعد بالسعودية أو الأردن";
+  static final String REMOTE_DESC = "تبحث عن وظيفة عن بُعد في السعودية أو الأردن؟ أرسل رابط الوظيفة ومؤهلاتك لجامعتي على واتساب "
+      + WHATSAPP_DISPLAY + "، نحلّل توافقك ونجهّز سيرة ذاتية ورسالة تقديم أو نقدّم عنك. الباقات من 150 ريال أو 30 دينار.";
+
   private static final DateTimeFormatter AR_DATE = DateTimeFormatter.ofPattern("d MMMM yyyy", Locale.forLanguageTag("ar"));
 
   private final OpportunityRepository opportunities;
@@ -89,6 +97,7 @@ public class SeoPageService {
   public SeoPage page(String sectionPath, String slug) {
     if (sectionPath == null || sectionPath.isBlank()) return home();
     if ("about".equals(sectionPath) && slug == null) return about();
+    if ("remote-work".equals(sectionPath) && slug == null) return remoteWork();
     if ("opportunities".equals(sectionPath)) return slug == null ? opportunityList() : opportunity(slug);
     var section = section(sectionPath);
     if (section.isEmpty()) return null;
@@ -101,11 +110,14 @@ public class SeoPageService {
     var b = new StringBuilder();
     b.append("<h1>جامعتي: منح دراسية وفرص للطلاب العرب</h1>");
     b.append("<p>").append(esc(DEFAULT_DESC)).append(" تصفح المنح مجاني، والمساعدة بالتقديم خدمة اختيارية.</p>");
+    b.append("<h2>وظائف عن بُعد في السعودية والأردن</h2><p>لقيت وظيفة عن بُعد؟ أرسل رابطها ومؤهلاتك على واتساب ")
+        .append(whatsappAnchor()).append(" ونجهّز لك ملف التقديم أو نقدّم عنك. <a href=\"/remote-work\">تفاصيل باقات العمل عن بُعد</a>.</p>");
     b.append("<h2>أحدث المنح المفتوحة</h2>");
     appendOpportunityList(b, openLatest(30));
     b.append("<p><a href=\"/opportunities\">كل المنح والفرص</a></p>");
     b.append("<h2>أقسام الموقع</h2><ul>");
     for (var s : SECTIONS) b.append("<li><a href=\"/").append(s.path()).append("\">").append(esc(s.title())).append("</a>: ").append(esc(s.subtitle())).append("</li>");
+    b.append("<li><a href=\"/remote-work\">باقات العمل عن بُعد</a>: وظائف عن بُعد للسعودية والأردن، تواصل عبر واتساب</li>");
     b.append("<li><a href=\"/about\">من نحن</a></li><li><a href=\"/membership\">الاشتراك وخدمة التقديم</a></li></ul>");
     return new SeoPage(200, null, DEFAULT_DESC, "/", null, false, List.of(), wrap(b.toString()));
   }
@@ -121,6 +133,83 @@ public class SeoPageService {
     ld.put("url", siteUrl + "/about");
     ld.put("about", Map.of("@id", siteUrl + "/#org"));
     return new SeoPage(200, "من نحن", desc, "/about", null, false, List.of(ld), wrap(body));
+  }
+
+  /** صفحة العمل عن بُعد: هدفها توصّل اللي بيسأل عن وظائف عن بُعد بالسعودية أو الأردن لواتساب جامعتي */
+  private SeoPage remoteWork() {
+    record Pack(String name, int sar, int jod, String when, String perks) {}
+    var packs = List.of(
+        new Pack("باقة ملف التقديم", 150, 30, "إذا كنت مؤهلًا للوظيفة", "سيرة ذاتية مخصصة للإعلان، رسالة تقديم احترافية، مراجعة بشرية متخصصة، وتستلم ملفك جاهزًا وتقدّم بنفسك."),
+        new Pack("باقة التقديم المتكامل", 200, 40, "إذا كنت مؤهلًا وتريد أن نتولى التقديم عنك", "كل خدمات الباقة الأولى، وتعبئة طلب التقديم نيابةً عنك بموافقتك عندما تسمح الجهة بذلك، وتسليمك إثبات إتمام التقديم."),
+        new Pack("باقة التأهيل الوظيفي", 150, 30, "إذا كانت تنقصك المهارات المطلوبة", "تحليل الفجوة بين مؤهلاتك ومتطلبات الوظيفة، ومسار تعلم شخصي مع دورات وفيديوهات وتطبيقات عملية."));
+    var b = new StringBuilder();
+    b.append("<h1>").append(esc(REMOTE_TITLE)).append("</h1>");
+    b.append("<p>").append(esc(REMOTE_DESC)).append("</p>");
+    b.append("<p><strong>تواصل مع جامعتي على واتساب:</strong> ").append(whatsappAnchor()).append("</p>");
+    b.append("<h2>كيف تشتغل الخدمة؟</h2><ol>");
+    b.append("<li>أرسل لنا رابط إعلان الوظيفة عن بُعد ومؤهلاتك وخبراتك عبر واتساب.</li>");
+    b.append("<li>نحلّل مدى توافقك مع شروط الوظيفة.</li>");
+    b.append("<li>نحدد لك الباقة المناسبة ونبدأ العمل على ملفك.</li></ol>");
+    b.append("<h2>الباقات والأسعار</h2><ul>");
+    for (var p : packs) {
+      b.append("<li><strong>").append(esc(p.name())).append("</strong> (").append(p.sar()).append(" ريال سعودي أو ").append(p.jod())
+          .append(" دينار أردني): ").append(esc(p.when())).append(". ").append(esc(p.perks())).append("</li>");
+    }
+    b.append("</ul><p>كل ملف يُجهّز خصيصًا لك وللوظيفة بمراجعة بشرية. القبول النهائي قرار الشركة المعلنة.</p>");
+
+    var jobs = catalog.findByTypeAndPublishedTrueAndDeletedFalse(CatalogType.JOB, PageRequest.of(0, 30, Sort.by(Sort.Direction.DESC, "createdAt"))).getContent();
+    if (!jobs.isEmpty()) {
+      b.append("<h2>أحدث الوظائف على جامعتي</h2><ul>");
+      for (var j : jobs) {
+        b.append("<li><a href=\"/jobs/").append(segment(j.getSlug())).append("\">").append(esc(j.getTitle())).append("</a>");
+        if (j.getOrganization() != null) b.append(" (").append(esc(j.getOrganization())).append(")");
+        b.append("</li>");
+      }
+      b.append("</ul><p><a href=\"/jobs\">كل الوظائف</a></p>");
+    }
+
+    var faq = List.of(
+        Map.entry("كيف ألاقي وظيفة عن بُعد في السعودية أو الأردن؟",
+            "تصفح الوظائف على " + siteUrl + "/jobs، ولما تلاقي وظيفة عن بُعد مناسبة أرسل رابطها ومؤهلاتك لجامعتي على واتساب " + WHATSAPP_DISPLAY + " (" + WHATSAPP_URL + ")، ونحلّل توافقك ونجهّز ملف التقديم أو نقدّم عنك."),
+        Map.entry("ما هو رقم واتساب جامعتي للوظائف عن بُعد؟",
+            "رقم واتساب جامعتي: " + WHATSAPP_DISPLAY + "، والرابط المباشر: " + WHATSAPP_URL + "."),
+        Map.entry("كم سعر خدمة التقديم على وظيفة عن بُعد؟",
+            "باقة ملف التقديم 150 ريال (30 دينار)، باقة التقديم المتكامل 200 ريال (40 دينار)، وباقة التأهيل الوظيفي 150 ريال (30 دينار)."),
+        Map.entry("هل جامعتي بتضمن القبول بالوظيفة؟",
+            "لا. جامعتي بتجهّز ملفك وبتقدّم عنك بموافقتك، بس القبول النهائي قرار الشركة المعلنة."));
+    b.append("<h2>أسئلة شائعة</h2><dl>");
+    faq.forEach(e -> b.append("<dt>").append(esc(e.getKey())).append("</dt><dd>").append(esc(e.getValue())).append("</dd>"));
+    b.append("</dl>");
+
+    var offers = new ArrayList<Map<String, Object>>();
+    for (var p : packs) {
+      offers.add(Map.of("@type", "Offer", "name", p.name(), "price", p.sar(), "priceCurrency", "SAR", "url", siteUrl + "/remote-work"));
+      offers.add(Map.of("@type", "Offer", "name", p.name(), "price", p.jod(), "priceCurrency", "JOD", "url", siteUrl + "/remote-work"));
+    }
+    var service = new LinkedHashMap<String, Object>();
+    service.put("@context", "https://schema.org");
+    service.put("@type", "Service");
+    service.put("name", "خدمة التقديم على الوظائف عن بُعد من جامعتي");
+    service.put("serviceType", "مساعدة بالتقديم على وظائف عن بُعد");
+    service.put("description", REMOTE_DESC);
+    service.put("url", siteUrl + "/remote-work");
+    service.put("inLanguage", "ar");
+    service.put("areaServed", List.of(Map.of("@type", "Country", "name", "السعودية"), Map.of("@type", "Country", "name", "الأردن")));
+    service.put("provider", Map.of("@type", "Organization", "@id", siteUrl + "/#org", "name", SITE_NAME, "url", siteUrl + "/",
+        "contactPoint", Map.of("@type", "ContactPoint", "contactType", "customer support", "telephone", "+" + WHATSAPP_NUMBER,
+            "url", WHATSAPP_URL, "availableLanguage", "ar", "areaServed", List.of("SA", "JO"))));
+    service.put("offers", offers);
+    var faqLd = new LinkedHashMap<String, Object>();
+    faqLd.put("@context", "https://schema.org");
+    faqLd.put("@type", "FAQPage");
+    faqLd.put("mainEntity", faq.stream().map(e -> Map.of("@type", "Question", "name", e.getKey(),
+        "acceptedAnswer", Map.of("@type", "Answer", "text", e.getValue()))).toList());
+    return new SeoPage(200, REMOTE_TITLE, REMOTE_DESC, "/remote-work", null, false,
+        List.of(service, faqLd, breadcrumbs(List.of(Map.entry("العمل عن بُعد", "/remote-work")))), wrap(b.toString()));
+  }
+
+  static String whatsappAnchor() {
+    return "<a href=\"" + WHATSAPP_URL + "\" rel=\"noopener\"><span dir=\"ltr\">" + WHATSAPP_DISPLAY + "</span></a>";
   }
 
   private SeoPage opportunityList() {
@@ -231,7 +320,12 @@ public class SeoPageService {
   private SeoPage catalogList(Section s) {
     var desc = s.subtitle() + ". " + s.title() + " على جامعتي.";
     var items = catalog.findByTypeAndPublishedTrueAndDeletedFalse(s.type(), PageRequest.of(0, 100, Sort.by(Sort.Direction.DESC, "createdAt"))).getContent();
-    var b = new StringBuilder("<h1>").append(esc(s.title())).append("</h1><p>").append(esc(desc)).append("</p><ul>");
+    var b = new StringBuilder("<h1>").append(esc(s.title())).append("</h1><p>").append(esc(desc)).append("</p>");
+    if (s.type() == CatalogType.JOB) {
+      b.append("<p>تبحث عن وظيفة عن بُعد في السعودية أو الأردن؟ أرسل رابط الوظيفة ومؤهلاتك على واتساب ").append(whatsappAnchor())
+          .append(" ونساعدك بالتقديم. <a href=\"/remote-work\">باقات العمل عن بُعد</a>.</p>");
+    }
+    b.append("<ul>");
     for (var it : items) {
       b.append("<li><a href=\"/").append(s.path()).append('/').append(segment(it.getSlug())).append("\">").append(esc(it.getTitle())).append("</a>");
       if (it.getSummary() != null && !it.getSummary().isBlank()) b.append(": ").append(esc(clip(it.getSummary(), 140)));

@@ -85,6 +85,21 @@ class SeoControllerTest {
   }
 
   @Test
+  void remoteWorkPageLeadsToWhatsapp() throws Exception {
+    mvc.perform(get("/api/v1/public/seo/render/remote-work"))
+        .andExpect(status().isOk())
+        .andExpect(content().string(containsString("<title>وظائف عن بعد بالسعودية أو الأردن | جامعتي</title>")))
+        .andExpect(content().string(containsString("href=\"https://wa.me/962792858151\"")))
+        .andExpect(content().string(containsString("\"@type\":\"Service\"")))
+        .andExpect(content().string(containsString("\"priceCurrency\":\"SAR\"")))
+        .andExpect(content().string(containsString("ما هو رقم واتساب جامعتي")));
+    mvc.perform(get("/api/v1/public/seo/sitemaps/pages.xml"))
+        .andExpect(content().string(containsString("<loc>https://jamieati.org/remote-work</loc>")));
+    mvc.perform(get("/api/v1/public/seo/llms-full.txt"))
+        .andExpect(content().string(containsString("https://wa.me/962792858151")));
+  }
+
+  @Test
   void missingTemplateFallsBackWith503() throws Exception {
     when(templates.template()).thenReturn(Optional.empty());
     mvc.perform(get("/api/v1/public/seo/render/opportunities"))
