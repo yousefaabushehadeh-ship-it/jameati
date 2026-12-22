@@ -60,3 +60,16 @@ docker compose -f deploy/hetzner/docker-compose.yml --env-file deploy/hetzner/.e
   sh -c 'mysqldump -u root -p"$MYSQL_ROOT_PASSWORD" jameati' | gzip > backup-$(date +%F).sql.gz
 ```
 (أو فعّل **Backups** من لوحة Hetzner، بتزيد 20% على سعر السيرفر.)
+
+## نقل الموقع لسيرفر جديد (أي استضافة Ubuntu)
+1. **على السيرفر القديم**: `cd ~/jameati && git pull && sudo bash deploy/hetzner/backup.sh`
+   بيطلع ملف `/root/jameati-backup-<التاريخ>.tar.gz` فيه قاعدة البيانات والملفات المرفوعة وملف `.env` (أسرار، لا ترفعه على GitHub).
+2. **على السيرفر الجديد** (Ubuntu 24.04): انقل الملف من القديم، واسترجعه:
+   ```
+   scp root@IP-القديم:/root/jameati-backup-*.tar.gz /root/
+   git clone https://github.com/yousefaabushehadeh-ship-it/jameati.git && cd jameati
+   sudo bash deploy/hetzner/restore.sh /root/jameati-backup-*.tar.gz
+   ```
+   نفس الباسووردات ونفس مفتاح Tab، فما في داعي تغيّر اشي بـ Tab.
+3. افحص الموقع على السيرفر الجديد، بعدين غيّر سجلات A لـ `@` و `www` بـ Namecheap للـ IP الجديد (خلي سجل TXT تبع الإيميل). Caddy بيطلع شهادة HTTPS لحاله.
+4. خلي السيرفر القديم أسبوع على الأقل قبل ما تحذفه.
