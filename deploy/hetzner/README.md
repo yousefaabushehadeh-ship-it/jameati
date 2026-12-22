@@ -73,3 +73,9 @@ docker compose -f deploy/hetzner/docker-compose.yml --env-file deploy/hetzner/.e
    نفس الباسووردات ونفس مفتاح Tab، فما في داعي تغيّر اشي بـ Tab.
 3. افحص الموقع على السيرفر الجديد، بعدين غيّر سجلات A لـ `@` و `www` بـ Namecheap للـ IP الجديد (خلي سجل TXT تبع الإيميل). Caddy بيطلع شهادة HTTPS لحاله.
 4. خلي السيرفر القديم أسبوع على الأقل قبل ما تحذفه.
+
+### ملاحظات Contabo
+- اختار صورة **Ubuntu 24.04** وقت الطلب. إيميل الترحيب بيجيب IP السيرفر وباسوورد root.
+- ادخل من PowerShell: `ssh root@IP-الجديد` (أو من VNC بلوحة Contabo إذا SSH ما زبط).
+- أمر `scp` بالخطوة 2 بيسألك عن باسوورد root تبع السيرفر **القديم**.
+- قبل ما تغيّر الـ DNS، بتقدر تفحص الموقع الجديد من جهازك بـ `curl -k --resolve jamieati.org:443:IP-الجديد https://jamieati.org/api/v1/public/opportunities?size=1`
