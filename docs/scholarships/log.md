@@ -89,6 +89,26 @@
 2026-12-15 | great-scholarships-egypt-2027 | بريطانيا | مصر | https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/egypt
 2026-12-15 | sussex-chancellors-international-2027 | بريطانيا | ALL | https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1970-Chancellor's-International-Scholarships
 2026-12-15 | exeter-excellence-pgt-2027 | بريطانيا | ALL | https://www.exeter.ac.uk/study/funding/award/?id=5911
+2026-12-22 | loughborough-ug-excellence-2027 | بريطانيا | ALL | https://lboro.ac.uk/study/undergraduate/fees-funding/scholarships/excellence-scholarships/
+2026-12-22 | qmul-global-talent-ug-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html
+2026-12-22 | qmul-global-talent-pgt-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship--postgraduate-taught-september-2027.html
+2026-12-22 | dundee-global-excellence-ug-2027 | بريطانيا | ALL | https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-undergraduate-september-2027
+2026-12-22 | uea-international-ug-merit-2027 | بريطانيا | ALL | https://www.uea.ac.uk/study/fees-and-funding/scholarships/international-ug-merit-scholarship
+2026-12-22 | soas-mai-yamani-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/dr-mai-yamani-scholarship
+2026-12-22 | soas-masters-international-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/soas-masters-scholarships-international
+2026-12-22 | sheffield-sabis-merit-2027 | بريطانيا | الإمارات، قطر، عُمان، البحرين | https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/sabis-merit-scholarship-2027
+2026-12-22 | exeter-ug-jordan-2027 | بريطانيا | الأردن | https://www.exeter.ac.uk/study/funding/award/?id=5984
+2026-12-22 | mcmaster-international-entrance-2027 | كندا | ALL | https://registrar.mcmaster.ca/entrance-awards/
+2026-12-22 | strathclyde-hass-deans-intl-excellence-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/humanitiessocialsciencesdeansinternationalexcellencescholarshipseptember/
+2026-12-22 | ntu-international-excellence-2027 | بريطانيا | ALL | https://www.ntu.ac.uk/study-and-courses/international/fees-and-scholarships/scholarships
+2026-12-22 | newcastle-au-vc-academic-merit-2027 | أستراليا | ALL | https://www.newcastle.edu.au/scholarships/UNI_059
+2026-12-22 | bseisu-imperial-2027 | بريطانيا | فلسطين، سوريا، لبنان، الأردن | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/bseisu---imperial-college-london-scholarshipschevening-bseisu-scholarship-20272028.php
+2026-12-22 | imperial-inspires-pgt-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-postgraduate-taught-20272028.php
+2026-12-22 | goldsmiths-palestinian-scholarship-2027 | بريطانيا | فلسطين | https://www.gold.ac.uk/fees-funding/scholarships/palestinian-scholarship/
+2026-12-22 | bseisu-glasgow-2027 | بريطانيا | لبنان، الأردن، فلسطين، سوريا | https://www.gla.ac.uk/scholarships/thebseisu-universityofglasgowscholarship/
+2026-12-22 | imperial-sph-masters-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/school-of-public-health-masters-scholarships-20272028.php
+2026-12-22 | imperial-business-excellence-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-excellence-scholarship-20272028.php
+2026-12-22 | imperial-business-deans-impact-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/deans-impact-scholarship-20272028.php
 2026-12-16 | reach-oxford-2027 | بريطانيا | الجزائر، جزر القمر، جيبوتي، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن، فلسطين | https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship
 2026-12-16 | khalifa-university-phd-2027 | الإمارات | ALL | https://www.ku.ac.ae/scholarship/phd-scholarship
 2026-12-16 | anso-cas-twas-unesco-phd-2027 | الصين | ALL | https://www.twas.org/opportunity/anso-cas-twasunesco-phd-scholarship
