@@ -8,6 +8,7 @@ import Icon from '../components/Icon';
 import { CatalogCard, Loading, LockedStrip, OpportunityCard, SectionHead } from '../components/ui';
 import { CATALOG } from '../lib/format';
 import ParentCompany from '../components/ParentCompany';
+import { packageMessage, waLink } from '../lib/remoteWork';
 
 function CatalogSection({ type, wide }) {
   const cfg = CATALOG[type];
@@ -74,6 +75,20 @@ export default function Home() {
           <div className="grid">{(featured.data || []).map((o) => <OpportunityCard key={o.id} o={o} />)}</div>
         )}
         {lockedCount > 0 && <LockedStrip count={lockedCount} />}
+      </section>
+
+      <section className="container section">
+        <div className="rw-teaser">
+          <div>
+            <span className="pill-ghost pill-gold"><Icon name="globe" size={15} /> باقات جامعتي للعمل عن بُعد</span>
+            <h2>لقيت وظيفة تناسب طموحك؟</h2>
+            <p>أرسل لنا رابط إعلان الوظيفة ومؤهلاتك وخبراتك. نحلّل مدى توافقك مع شروطها، ونحدد لك الباقة المناسبة. الباقات من 150 ريال.</p>
+          </div>
+          <div className="rw-teaser-actions">
+            <a className="btn btn-gold btn-lg" href={waLink(packageMessage())} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> تواصل عبر واتساب</a>
+            <Link className="btn btn-white btn-lg" to="/remote-work">شوف الباقات <Icon name="arrow" size={16} /></Link>
+          </div>
+        </div>
       </section>
 
       <CatalogSection type="COURSE" />
