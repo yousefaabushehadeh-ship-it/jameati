@@ -506,3 +506,7 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .rw-teaser p { color: rgba(255, 255, 255, .8); margin: 0; max-width: 620px; }
 .rw-teaser-actions { display: flex; gap: .6rem; flex-wrap: wrap; }
 @media (max-width: 860px) { .rw-steps { grid-template-columns: 1fr; } }
+.rw-cur { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin-top: 2rem; color: rgba(255, 255, 255, .85); font-size: .9rem; font-weight: 700; }
+.rw-cur button { border: 1px solid rgba(255, 255, 255, .3); background: transparent; color: #fff; border-radius: 999px; padding: .4rem 1rem; font: inherit; cursor: pointer; transition: .15s; }
+.rw-cur button.on { background: #fff; color: var(--navy); border-color: #fff; }
+.rw-cur + .rw-plans { margin-top: 1.2rem; }

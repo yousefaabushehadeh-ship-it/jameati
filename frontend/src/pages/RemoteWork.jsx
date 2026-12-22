@@ -1,6 +1,7 @@
+import { useState } from 'react';
 import { useSeo } from '../lib/seo';
 import Icon from '../components/Icon';
-import { REMOTE_PACKAGES, packageMessage, waLink } from '../lib/remoteWork';
+import { CURRENCIES, REMOTE_PACKAGES, detectCurrency, packageMessage, saveCurrency, waLink } from '../lib/remoteWork';
 
 const STEPS = [
   ['file', 'أرسل لنا', 'رابط إعلان الوظيفة ومؤهلاتك وخبراتك عبر واتساب.'],
@@ -14,6 +15,8 @@ export default function RemoteWork() {
     description: 'لقيت وظيفة عن بُعد تناسب طموحك؟ أرسل لنا رابط الإعلان ومؤهلاتك، نحلّل توافقك ونجهّز لك سيرة ذاتية ورسالة تقديم أو نقدّم عنك أو نؤهلك بالمهارات المطلوبة. الباقات من 150 ريال.',
     path: '/remote-work',
   });
+  const [cur, setCur] = useState(detectCurrency);
+  const pick = (c) => { setCur(c); saveCurrency(c); };
 
   return (
     <>
@@ -26,17 +29,26 @@ export default function RemoteWork() {
             <Icon name="whatsapp" size={20} /> أرسل رابط الوظيفة عبر واتساب
           </a>
 
+          <div className="rw-cur" role="group" aria-label="العملة">
+            <span>الأسعار حسب بلدك:</span>
+            {Object.entries(CURRENCIES).map(([c, info]) => (
+              <button key={c} type="button" className={cur === c ? 'on' : ''} aria-pressed={cur === c} onClick={() => pick(c)}>
+                {info.country} · {info.label}
+              </button>
+            ))}
+          </div>
+
           <div className="plans rw-plans">
             {REMOTE_PACKAGES.map((p) => (
               <div key={p.code} className={`plan ${p.featured ? 'plan-on' : ''}`}>
                 <span className="rw-num">{p.n}</span>
                 <h3>{p.title}</h3>
                 <span className="muted-xs">{p.when}:</span>
-                <div className="price">{p.price} <small>ريال</small></div>
+                <div className="price">{p.price[cur]} <small>{CURRENCIES[cur].label}</small></div>
                 <ul>{p.perks.map((k) => <li key={k}><Icon name="check" size={18} /> {k}</li>)}</ul>
                 <a
                   className={`btn btn-block btn-lg ${p.featured ? 'btn-sky' : 'btn-outline'}`}
-                  href={waLink(packageMessage(p))}
+                  href={waLink(packageMessage(p, cur))}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
