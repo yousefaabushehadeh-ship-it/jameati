@@ -42,6 +42,26 @@
 2026-12-18 | qmul-global-excellence-pgt-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html
 2026-12-18 | leeds-masters-intl-excellence-2027 | بريطانيا | ALL | https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027
 2026-12-18 | leeds-masters-intl-regional-egypt-2027 | بريطانيا | مصر | https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027
+2026-12-21 | sydney-vcis-2027 | أستراليا | ALL | https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html
+2026-12-21 | curtin-global-merit-2027 | أستراليا | ALL | https://scholarships.curtin.edu.au/scholarship/?id=7986
+2026-12-21 | curtin-global-future-leaders-2027 | أستراليا | ALL | https://scholarships.curtin.edu.au/scholarship/?id=7987
+2026-12-21 | utas-aurora-excellence-2027 | أستراليا | ALL | https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-aurora-excellence-scholarship
+2026-12-21 | utas-international-merit-2027 | أستراليا | ALL | https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship
+2026-12-21 | rmit-academic-merit-africa-2027 | أستراليا | الجزائر، جزر القمر، جيبوتي، مصر، ليبيا، موريتانيا، المغرب، الصومال، السودان، تونس | https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-africa
+2026-12-21 | shu-transform-together-2027 | بريطانيا | ALL | https://www.shu.ac.uk/international/fees-scholarships-and-discounts/scholarships-discounts-and-bursaries/transform-together-scholarships
+2026-12-21 | kaist-international-ug-2027 | كوريا الجنوبية | ALL | https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships
+2026-12-21 | swinburne-george-swinburne-excellence-2027 | أستراليا | ALL | https://www.swinburne.edu.au/courses/scholarships/george-swinburne-international-excellence-scholarship
+2026-12-21 | wsu-international-pg-2027 | أستراليا | ALL | https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-postgraduate
+2026-12-21 | wsu-international-ug-2027 | أستراليا | ALL | https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-scholarships-undergraduate
+2026-12-21 | massey-international-study-grants-2027 | نيوزيلندا | ALL | https://www.massey.ac.nz/documents/2465/2027_International_Study_Grants.pdf
+2026-12-21 | ecu-success-scholarship-2027 | أستراليا | ALL | https://www.ecu.edu.au/scholarships/details/2027-ecu-success-scholarship
+2026-12-21 | murdoch-international-futures-2027 | أستراليا | ALL | https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new
+2026-12-21 | csu-vc-international-excellence-2027 | أستراليا | ALL | https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/vice-chancellor-international-scholarship
+2026-12-21 | bond-intl-ug-excellence-2027 | أستراليا | ALL | https://bond.edu.au/scholarship/international-undergraduate-excellence-scholarship
+2026-12-21 | unisq-international-excellence-2027 | أستراليا | ALL | https://www.unisq.edu.au/scholarships/unisqi-international-excellence-scholarship
+2026-12-21 | cdu-global-merit-2027 | أستراليا | ALL | https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Global%20Merit%20Scholarship_Terms%20and%20Conditions.pdf
+2026-12-21 | curtin-john-curtin-global-excellence-2027 | أستراليا | ALL | https://scholarships.curtin.edu.au/Scholarship/?id=7985
+2026-12-21 | vu-block-model-international-2027 | أستراليا | ALL | https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships/vu-block-model-international-scholarship
 2026-12-17 | linnaeus-university-scholarship-2027 | السويد | ALL | https://lnu.se/en/education/study-at-linnaeus-university/scholarships/
 2026-12-17 | uva-amsterdam-merit-science-2027 | هولندا | ALL | https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science
 2026-12-17 | edinburgh-global-ug-maths-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/undergraduate/international/mathematics
