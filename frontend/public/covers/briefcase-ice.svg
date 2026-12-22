@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe6fb"/><stop offset="1" stop-color="#eef7ff"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="710" cy="420" r="190" fill="rgba(59,176,234,.16)"/>
+<circle cx="700" cy="340" r="110" fill="rgba(59,176,234,.16)"/>
+<path d="M0 317 Q 200 271 400 323 T 800 291 V400 H0Z" fill="rgba(59,176,234,.16)"/>
+<circle cx="163" cy="144" r="3" fill="rgba(59,176,234,.16)"/><circle cx="647" cy="248" r="3" fill="rgba(59,176,234,.16)"/><circle cx="738" cy="81" r="5" fill="rgba(59,176,234,.16)"/><circle cx="687" cy="196" r="3" fill="rgba(59,176,234,.16)"/><circle cx="257" cy="157" r="3" fill="rgba(59,176,234,.16)"/><circle cx="347" cy="327" r="3" fill="rgba(59,176,234,.16)"/><circle cx="585" cy="370" r="5" fill="rgba(59,176,234,.16)"/><circle cx="460" cy="44" r="5" fill="rgba(59,176,234,.16)"/><circle cx="41" cy="321" r="4" fill="rgba(59,176,234,.16)"/><circle cx="338" cy="235" r="3" fill="rgba(59,176,234,.16)"/><circle cx="204" cy="77" r="5" fill="rgba(59,176,234,.16)"/><circle cx="563" cy="309" r="3" fill="rgba(59,176,234,.16)"/><circle cx="735" cy="187" r="5" fill="rgba(59,176,234,.16)"/><circle cx="362" cy="152" r="3" fill="rgba(59,176,234,.16)"/>
+<ellipse cx="400" cy="334" rx="190" ry="14" fill="rgba(0,0,0,.12)"/>
+<rect x="470" y="200" width="30" height="110" rx="6" fill="#ffffff" opacity=".6"/><rect x="510" y="160" width="30" height="150" rx="6" fill="#ffffff" opacity=".75"/><rect x="550" y="120" width="30" height="190" rx="6" fill="#ffffff"/>
+<path d="M470 180 L520 140 L550 150 L600 90" stroke="#f0b93b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M584 86 h20 v20" stroke="#f0b93b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 160 v-24 c0-10 8-18 18-18 h64 c10 0 18 8 18 18 v24" stroke="#0b2b63" stroke-width="14" fill="none"/>
+<rect x="230" y="160" width="260" height="160" rx="18" fill="#0b2b63"/><rect x="230" y="160" width="260" height="70" rx="18" fill="#1d4d97"/>
+<rect x="340" y="214" width="40" height="34" rx="8" fill="#f0b93b"/>
+<path transform="translate(200 120) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/><path transform="translate(640 280) scale(0.8)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#f0b93b"/></svg>

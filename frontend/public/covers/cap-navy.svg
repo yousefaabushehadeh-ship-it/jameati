@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2b63"/><stop offset="1" stop-color="#1f6fc0"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="90" cy="-20" r="190" fill="rgba(255,255,255,.08)"/>
+<circle cx="640" cy="340" r="110" fill="rgba(255,255,255,.08)"/>
+<path d="M0 340 Q 200 260 400 329 T 800 305 V400 H0Z" fill="rgba(255,255,255,.08)"/>
+<circle cx="414" cy="235" r="3" fill="rgba(255,255,255,.08)"/><circle cx="285" cy="281" r="4" fill="rgba(255,255,255,.08)"/><circle cx="434" cy="175" r="4" fill="rgba(255,255,255,.08)"/><circle cx="386" cy="318" r="3" fill="rgba(255,255,255,.08)"/><circle cx="536" cy="91" r="4" fill="rgba(255,255,255,.08)"/><circle cx="163" cy="68" r="5" fill="rgba(255,255,255,.08)"/><circle cx="276" cy="292" r="5" fill="rgba(255,255,255,.08)"/><circle cx="636" cy="95" r="4" fill="rgba(255,255,255,.08)"/><circle cx="121" cy="57" r="5" fill="rgba(255,255,255,.08)"/><circle cx="358" cy="261" r="5" fill="rgba(255,255,255,.08)"/><circle cx="123" cy="201" r="4" fill="rgba(255,255,255,.08)"/><circle cx="343" cy="332" r="5" fill="rgba(255,255,255,.08)"/><circle cx="229" cy="302" r="4" fill="rgba(255,255,255,.08)"/><circle cx="473" cy="286" r="4" fill="rgba(255,255,255,.08)"/><circle cx="400" cy="200" r="165" fill="rgba(255,255,255,.13)"/><circle cx="400" cy="200" r="120" fill="rgba(255,255,255,.08)"/>
+<ellipse cx="400" cy="318" rx="150" ry="16" fill="rgba(0,0,0,.12)"/>
+<rect x="290" y="250" width="220" height="56" rx="12" fill="#ffffff" transform="rotate(-6 400 278)"/>
+<rect x="306" y="262" width="190" height="10" rx="5" fill="#e3eefb" transform="rotate(-6 400 278)"/>
+<circle cx="470" cy="292" r="16" fill="#f0b93b" transform="rotate(-6 400 278)"/>
+<path d="M330 170 v60 c0 22 140 22 140 0 v-60z" fill="#0b2b63"/>
+<path d="M400 100 L560 160 L400 220 L240 160Z" fill="#0b2b63"/><path d="M400 112 L530 160 L400 208 L270 160Z" fill="#1d4d97"/>
+<path d="M400 160 L520 190 V250" stroke="#f0b93b" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M508 250 h24 l-4 34 h-16z" fill="#f0b93b"/>
+<circle cx="400" cy="160" r="9" fill="#f0b93b"/>
+<path transform="translate(220 110) scale(1.2)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/><path transform="translate(590 240) scale(0.9)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#f0b93b"/><path transform="translate(600 100) scale(0.7)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/></svg>
