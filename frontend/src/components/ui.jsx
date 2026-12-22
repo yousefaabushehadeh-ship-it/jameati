@@ -2,6 +2,7 @@ import { Link, Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num, restrictedTo } from '../lib/format';
 import Icon from './Icon';
+import { coverFor } from '../lib/covers';
 
 export const Loading = () => <div className="loading"><span className="spinner" /> جاري التحميل…</div>;
 
@@ -55,7 +56,7 @@ export function OpportunityCard({ o }) {
   return (
     <article className={`card item-card ${isClosed(o) ? 'item-closed' : ''}`}>
       <Link to={to} className="stretched" aria-label={o.title} />
-      <Media image={o.coverImage} icon="cap" locked={o.accessLocked} chip={o.category} brand
+      <Media image={coverFor(o)} icon="cap" locked={o.accessLocked} chip={o.category} brand
         extra={!o.accessLocked && <span className={`media-status st-${st.tone}`}>{st.label}</span>} />
       <div className="card-body">
         <h3 className="card-title">{o.title}</h3>

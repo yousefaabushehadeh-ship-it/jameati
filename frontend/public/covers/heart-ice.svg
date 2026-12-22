@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe6fb"/><stop offset="1" stop-color="#eef7ff"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="710" cy="420" r="190" fill="rgba(59,176,234,.16)"/>
+<circle cx="700" cy="340" r="110" fill="rgba(59,176,234,.16)"/>
+<path d="M0 314 Q 200 294 400 328 T 800 313 V400 H0Z" fill="rgba(59,176,234,.16)"/>
+<circle cx="713" cy="42" r="5" fill="rgba(59,176,234,.16)"/><circle cx="143" cy="281" r="3" fill="rgba(59,176,234,.16)"/><circle cx="422" cy="197" r="5" fill="rgba(59,176,234,.16)"/><circle cx="316" cy="319" r="3" fill="rgba(59,176,234,.16)"/><circle cx="629" cy="153" r="3" fill="rgba(59,176,234,.16)"/><circle cx="286" cy="230" r="4" fill="rgba(59,176,234,.16)"/><circle cx="294" cy="75" r="4" fill="rgba(59,176,234,.16)"/><circle cx="338" cy="31" r="5" fill="rgba(59,176,234,.16)"/><circle cx="652" cy="123" r="3" fill="rgba(59,176,234,.16)"/><circle cx="227" cy="78" r="5" fill="rgba(59,176,234,.16)"/><circle cx="486" cy="218" r="5" fill="rgba(59,176,234,.16)"/><circle cx="95" cy="70" r="4" fill="rgba(59,176,234,.16)"/><circle cx="37" cy="70" r="5" fill="rgba(59,176,234,.16)"/><circle cx="765" cy="236" r="4" fill="rgba(59,176,234,.16)"/>
+<ellipse cx="400" cy="334" rx="170" ry="14" fill="rgba(0,0,0,.12)"/>
+<path d="M400 290 C 330 240, 260 200, 260 140 c0-34 26-60 60-60 c34 0 60 30 80 50 c20-20 46-50 80-50 c34 0 60 26 60 60 c0 60-70 100-140 150z" fill="#ffffff"/>
+<path d="M400 266 C 344 226, 288 196, 288 146 c0-22 16-40 38-40 c26 0 50 26 74 50 c24-24 48-50 74-50 c22 0 38 18 38 40 c0 50-56 80-112 120z" fill="#f2678a"/>
+<path d="M316 140 c0-12 8-20 20-20" stroke="#ffffffaa" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M200 300 c40-30 90-40 150-20 l50 16 M600 300 c-40-30-90-40-150-20 l-50 16" stroke="#0b2b63" stroke-width="26" fill="none" stroke-linecap="round"/>
+<path d="M190 300 h40 M570 300 h40" stroke="#f0b93b" stroke-width="26" stroke-linecap="round"/>
+<path transform="translate(220 110) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/><path transform="translate(590 120) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#f0b93b"/><path transform="translate(610 220) scale(0.6)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/></svg>
