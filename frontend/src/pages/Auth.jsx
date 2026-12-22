@@ -1,3 +1,4 @@
+import { useNoIndex } from '../lib/seo';
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
@@ -18,6 +19,7 @@ function AuthCard({ title, sub, children }) {
 }
 
 export function Login() {
+  useNoIndex('تسجيل الدخول');
   const { login } = useAuth();
   const nav = useNavigate();
   const loc = useLocation();
@@ -53,6 +55,7 @@ export function Login() {
 }
 
 export function Register() {
+  useNoIndex('إنشاء حساب');
   const { register } = useAuth();
   const nav = useNavigate();
   const [form, setForm] = useState({ fullName: '', email: '', phone: '', password: '' });
@@ -86,6 +89,7 @@ export function Register() {
 }
 
 export function ForgotPassword() {
+  useNoIndex('استعادة كلمة المرور');
   const [email, setEmail] = useState('');
   const [msg, setMsg] = useState('');
   const [err, setErr] = useState('');
@@ -110,6 +114,7 @@ export function ForgotPassword() {
 }
 
 export function ResetPassword() {
+  useNoIndex('تعيين كلمة المرور');
   const [params] = useSearchParams();
   const [password, setPassword] = useState('');
   const [msg, setMsg] = useState('');
@@ -135,6 +140,7 @@ export function ResetPassword() {
 }
 
 export function VerifyEmail() {
+  useNoIndex('تأكيد البريد');
   const [params] = useSearchParams();
   const [state, setState] = useState({ msg: 'جاري تأكيد بريدك…', ok: null });
   useEffect(() => {

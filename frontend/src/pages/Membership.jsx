@@ -1,3 +1,4 @@
+import { useSeo } from '../lib/seo';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { api, get } from '../lib/api';
@@ -16,6 +17,7 @@ const NO_GUARANTEE = 'القبول قرار الجهة المانحة، فما �
 const CUR = { JOD: 'د.أ', USD: '$' };
 
 export default function Membership() {
+  useSeo({ title: 'الاشتراك وخدمة التقديم على المنح', description: 'تصفح المنح على جامعتي مجاني. الخدمات المدفوعة الاختيارية: الاشتراك السنوي، وخدمة "قدّم معنا" للمساعدة بالتقديم على المنحة خطوة بخطوة.', path: '/membership' });
   const { user } = useAuth();
   const plan = useFetch(() => get('/public/membership-plan'), [user?.id]);
   const [params] = useSearchParams();

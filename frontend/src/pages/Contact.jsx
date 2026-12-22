@@ -1,3 +1,4 @@
+import { useSeo } from '../lib/seo';
 import { useState } from 'react';
 import { post } from '../lib/api';
 import { Field } from '../components/ui';
@@ -5,6 +6,7 @@ import { Field } from '../components/ui';
 const SUBJECTS = { support: 'دعم فني', content: 'ملاحظة على المحتوى', partnership: 'شراكة', privacy: 'الخصوصية', other: 'غير ذلك' };
 
 export default function Contact() {
+  useSeo({ title: 'تواصل معنا', description: 'تواصل مع فريق جامعتي لأي سؤال عن المنح الدراسية أو خدمة المساعدة بالتقديم.', path: '/contact' });
   const [form, setForm] = useState({ name: '', email: '', subject: 'support', message: '', consent: false });
   const [res, setRes] = useState(null);
   const [err, setErr] = useState('');

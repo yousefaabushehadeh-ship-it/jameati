@@ -1,3 +1,4 @@
+import { useSeo } from '../lib/seo';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { get, pageOf } from '../lib/api';
@@ -24,6 +25,7 @@ function CatalogSection({ type, wide }) {
 }
 
 export default function Home() {
+  useSeo({ title: '', path: '/' });
   const [q, setQ] = useState('');
   const nav = useNavigate();
   const { user } = useAuth();

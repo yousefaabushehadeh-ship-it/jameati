@@ -29,4 +29,14 @@ public interface OpportunityRepository extends JpaRepository<Opportunity,Long>,J
       @Param("categories") Collection<String> categories,
       @Param("today") LocalDate today,
       Pageable pageable);
+
+  /** للـ SEO: آخر المنح المفتوحة (موعد قادم أو مفتوحة دائمًا) */
+  @Query("select o from Opportunity o where o.published=true and o.deleted=false "
+      + "and (o.alwaysOpen=true or o.deadline>=:today) order by o.createdAt desc, o.id desc")
+  List<Opportunity> findOpenLatest(@Param("today") LocalDate today, Pageable pageable);
+
+  /** للـ sitemap: الرابط وتاريخ آخر تعديل بس، بدون تحميل الكيان كامل */
+  @Query("select o.slug, o.updatedAt from Opportunity o where o.published=true and o.deleted=false order by o.id")
+  List<Object[]> findSitemapRows(Pageable pageable);
+  long countByPublishedTrueAndDeletedFalse();
 }

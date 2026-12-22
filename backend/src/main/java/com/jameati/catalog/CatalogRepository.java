@@ -48,4 +48,9 @@ public interface CatalogRepository extends JpaRepository<CatalogItem,Long> {
   @Query("select c from CatalogItem c where c.type=com.jameati.catalog.CatalogType.JOB "
       + "and c.published=true and c.deleted=false")
   Page<CatalogItem> findJobRecommendationCandidates(Pageable pageable);
+
+  /** للـ sitemap: النوع والرابط وتاريخ آخر تعديل بس */
+  @Query("select c.type, c.slug, c.updatedAt from CatalogItem c where c.published=true and c.deleted=false order by c.id")
+  java.util.List<Object[]> findSitemapRows(Pageable pageable);
+  long countByPublishedTrueAndDeletedFalse();
 }
