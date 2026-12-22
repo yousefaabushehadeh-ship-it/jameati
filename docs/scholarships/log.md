@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-20 | uea-vc-global-impact-2027 | بريطانيا | ALL | https://www.uea.ac.uk/study/fees-and-funding/scholarships/the-vice-chancellors-global-impact-and-leadership-scholarship-september-start
+2026-12-20 | rhul-international-masters-2027 | بريطانيا | الأردن، مصر، لبنان، العراق، المغرب، تونس، الجزائر، البحرين، السعودية، الإمارات | https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships/royal-holloway-international-masters-scholarship
+2026-12-20 | rhul-international-ug-2027 | بريطانيا | ALL | https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships/royal-holloway-international-undergraduate-scholarship
+2026-12-20 | liverpool-labid-al-fakhri-architecture-2027 | بريطانيا | العراق، الجزائر، مصر، الأردن، لبنان، ليبيا، المغرب، فلسطين، تونس، اليمن | https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/labidal-fakhri/
+2026-12-20 | essex-international-ug-2027 | بريطانيا | الأردن، سوريا، لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.essex.ac.uk/scholarships/international-undergraduate-scholarship
+2026-12-20 | essex-global-talent-masters-2027 | بريطانيا | لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، الأردن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.essex.ac.uk/scholarships/global-talent-masters-scholarship
+2026-12-20 | lancaster-pg-intl-regional-egypt-2027 | بريطانيا | مصر | https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/
+2026-12-20 | lancaster-ug-intl-regional-egypt-2027 | بريطانيا | مصر | https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-international-regional-scholarship/
+2026-12-20 | waikato-vcies-2027 | نيوزيلندا | ALL | https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/vice-chancellors-international-excellence-scholarship/
+2026-12-20 | uwa-global-excellence-2027 | أستراليا | ALL | https://www.uwa.edu.au/study/global-excellence-scholarship
+2026-12-20 | exeter-excellence-ug-2027 | بريطانيا | ALL | https://www.exeter.ac.uk/v8media/universityofexeter/funding/documents/Important-information-TsCs-Exeter-Excellence-UG-2027_28.pdf
+2026-12-20 | coventry-group-scholarship-2027 | بريطانيا | ALL | https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/coventry-university-group-scholarship/
+2026-12-20 | griffith-intl-academic-merit-2027 | أستراليا | ALL | https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship
+2026-12-20 | uow-university-excellence-2027 | أستراليا | ALL | https://www.uow.edu.au/study/scholarships/international/university-excellence-scholarships/
+2026-12-20 | bristol-think-big-ug-2027 | بريطانيا | ALL | https://www.bristol.ac.uk/fees-funding/awards/think-big-undergraduate/
+2026-12-20 | glasgow-world-changers-global-excellence-2027 | بريطانيا | ALL | https://www.gla.ac.uk/scholarships/worldchangersglobalexcellencescholarship
+2026-12-20 | birmingham-pg-high-fliers-2027 | بريطانيا | مصر، الإمارات | https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship
+2026-12-20 | strathclyde-engineering-intl-ug-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarship-undergraduate-september2027/
+2026-12-20 | strathclyde-sbs-deans-excellence-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/sbsdeansexcellencescholarshipforinternationalstudents-september2027/
+2026-12-20 | strathclyde-science-intl-ug-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceundergraduatescholarshipsforinternationalstudents/
 2026-12-18 | ucd-global-excellence-2027 | إيرلندا | ALL | https://www.ucd.ie/global/scholarships/globalexcellencescholarships
 2026-12-18 | st-andrews-intl-excellence-ug-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-excellence-scholarship/
 2026-12-18 | st-andrews-intl-ug-need-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/
