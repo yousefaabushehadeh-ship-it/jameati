@@ -20,7 +20,7 @@
 	# إذا الـ API رجع 5xx منرجع index.html العادي، فالموقع ما بيتأثر
 	@seo_pages {
 		method GET HEAD
-		path_regexp seo ^/(?:(?:about|opportunities|universities|specialities|courses|jobs|organizations|articles)(?:/[^/]+)?)?/?$
+		path_regexp seo ^/(?:(?:about|remote-work|opportunities|universities|specialities|courses|jobs|organizations|articles)(?:/[^/]+)?)?/?$
 	}
 	handle @seo_pages {
 		rewrite * /api/v1/public/seo/render{uri}

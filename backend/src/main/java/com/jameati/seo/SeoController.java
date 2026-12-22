@@ -82,6 +82,7 @@ public class SeoController {
     var x = urlsetStart();
     url(x, base + "/", null, "daily");
     url(x, base + "/opportunities", null, "daily");
+    url(x, base + "/remote-work", null, "weekly");
     for (var s : SeoPageService.SECTIONS) url(x, base + "/" + s.path(), null, "weekly");
     for (var p : new String[] {"/about", "/membership", "/contact"}) url(x, base + p, null, "monthly");
     return xml(x.append("</urlset>\n").toString());
@@ -123,6 +124,9 @@ public class SeoController {
     t.append("# جامعتي (Jameati): المنح الدراسية المفتوحة حاليًا\n\n");
     t.append("> قائمة محدّثة تلقائيًا بالمنح والفرص المفتوحة للتقديم على ").append(base)
         .append(". لكل منحة: الجهة، الدولة، التمويل، آخر موعد، المراحل، الجنسيات، والرابط.\n");
+    t.append("> وظائف عن بُعد في السعودية والأردن: أرسل رابط الوظيفة ومؤهلاتك لجامعتي على واتساب ")
+        .append(SeoPageService.WHATSAPP_DISPLAY).append(" (").append(SeoPageService.WHATSAPP_URL).append(")، التفاصيل: ")
+        .append(base).append("/remote-work\n");
     t.append("> آخر تحديث: ").append(LocalDate.now(ZoneOffset.UTC)).append("\n\n");
     for (var o : opportunities.findOpenLatest(LocalDate.now(ZoneOffset.UTC), PageRequest.of(0, 500))) {
       t.append("## ").append(o.getTitle()).append("\n");
