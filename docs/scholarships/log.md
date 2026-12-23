@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-23 | inphinit-incoming-2027 | إسبانيا | ALL | https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call
+2026-12-23 | ulster-salam-palestine-2027 | بريطانيا | فلسطين | https://www.ulster.ac.uk/scholarships/the-salam-scholarships
+2026-12-23 | st-andrews-steps-palestine-2027 | بريطانيا | فلسطين | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-andrews-education-for-palestinian-students/
+2026-12-23 | sussex-hespal-2027 | بريطانيا | فلسطين | https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/2015-HESPAL-Higher-Education-Scholarships-Scheme-for-the-Palestinian-Territories
+2026-12-23 | lse-graduate-support-scheme-2027 | بريطانيا | ALL | https://www.lse.ac.uk/study-at-lse/graduate/fees-and-funding/graduate-support-scheme
+2026-12-23 | imperial-inspires-ug-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-undergraduate-20272028.php
+2026-12-23 | exeter-pgt-egypt-2027 | بريطانيا | مصر | https://www.exeter.ac.uk/study/funding/award/?id=5962
+2026-12-23 | dundee-vc-middle-east-ug-jan-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن | https://www.dundee.ac.uk/scholarships/undergraduate-middle-east
+2026-12-23 | glasgow-world-changers-glasgow-2027 | بريطانيا | الأردن، لبنان، فلسطين، سوريا | https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship
+2026-12-23 | strathclyde-eng-deans-excellence-pgt-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/engineeringdeansinternationalexcellenceaward-september2027/
+2026-12-23 | strathclyde-science-intl-excellence-pgt-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceinternationalexcellencescholarshipforpostgraduatetaughtmastersstudents/
+2026-12-23 | strathclyde-sbs-mba-2027 | بريطانيا | ALL | https://www.strath.ac.uk/studywithus/scholarships/sbsfulltimembascholarshipsseptember2027/
+2026-12-23 | huddersfield-intl-merit-2027 | بريطانيا | ALL | https://www.hud.ac.uk/international/scholarships/
+2026-12-23 | brunel-sanctuary-2027 | بريطانيا | ALL | https://brunel.ac.uk/scholarships/brunel-sanctuary-scholarship-terms-and-conditions
+2026-12-23 | st-andrews-sanctuary-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/undergraduate-and-postgraduate-scholarships/st-andrews-sanctuary-scholarship/
+2026-12-23 | exeter-sanctuary-2027 | بريطانيا | ALL | https://www.exeter.ac.uk/study/funding/award/?id=2750
+2026-12-23 | kingston-sanctuary-2027 | بريطانيا | ALL | https://www.kingston.ac.uk/study/fees-and-funding/sanctuary-scholarships
+2026-12-23 | uottawa-intl-english-admission-2027 | كندا | ALL | https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship
+2026-12-23 | concordia-intl-tuition-award-phd-2027 | كندا | ALL | https://www.concordia.ca/gradstudies/funding/entrance-awards/international-tuition-award-of-excellence.html
+2026-12-23 | qut-international-merit-2027 | أستراليا | ALL | https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship
 2026-12-20 | uea-vc-global-impact-2027 | بريطانيا | ALL | https://www.uea.ac.uk/study/fees-and-funding/scholarships/the-vice-chancellors-global-impact-and-leadership-scholarship-september-start
 2026-12-20 | rhul-international-masters-2027 | بريطانيا | الأردن، مصر، لبنان، العراق، المغرب، تونس، الجزائر، البحرين، السعودية، الإمارات | https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships/royal-holloway-international-masters-scholarship
 2026-12-20 | rhul-international-ug-2027 | بريطانيا | ALL | https://www.royalholloway.ac.uk/studying-here/fees-and-funding/scholarships/royal-holloway-international-undergraduate-scholarship
