@@ -5,6 +5,7 @@ import { api, get } from '../lib/api';
 import { useFetch } from '../lib/useFetch';
 import { useAuth } from '../lib/auth';
 import Icon from '../components/Icon';
+import PaymentInfo from '../components/PaymentInfo';
 import { ErrorBox, Field, Loading } from '../components/ui';
 import { date, num } from '../lib/format';
 
@@ -74,7 +75,8 @@ export default function Membership() {
             <div className="card checkout">
               <span className="eyebrow">الخطوة الثانية</span>
               <h2>اختر طريقة الدفع</h2>
-              <p className="muted">لن يتم إنشاء عملية دفع قبل الضغط على متابعة.</p>
+              <p className="muted">حوّل المبلغ على أحد الحسابات تحت، وبعدها ارفع صورة الإيصال واضغط متابعة.</p>
+              <PaymentInfo compact />
               {user ? <Checkout pkg={pkg} plan={p} target={pkg.code === 'CONSULTATION' ? target.data : null} onDone={plan.reload} /> : (
                 <Link className="btn btn-sky btn-lg" to="/login" state={{ from: `/membership?plan=${pkg.code}${forSlug ? `&for=${forSlug}` : ''}` }}>سجّل الدخول للمتابعة <Icon name="arrow" size={16} /></Link>
               )}
@@ -116,8 +118,8 @@ function Checkout({ pkg, plan, target, onDone }) {
       <div className="pay-method on">
         <Icon name="upload" size={22} />
         <div>
-          <strong>تحويل CliQ ورفع الإيصال</strong>
-          <span className="muted-xs">حوّل المبلغ{plan.cliqAlias && <> للاسم المستعار <code dir="ltr">{plan.cliqAlias}</code></>} وارفع صورة الإيصال.</span>
+          <strong>تحويل بنكي أو CliQ ورفع الإيصال</strong>
+          <span className="muted-xs">بعد ما تحوّل على أحد الحسابات فوق، ارفع صورة الإيصال هون.</span>
         </div>
       </div>
       <div className="form-2">

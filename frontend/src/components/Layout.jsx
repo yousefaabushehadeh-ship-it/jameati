@@ -128,7 +128,7 @@ function Footer() {
   const cols = [
     ['اكتشف', [['/opportunities', 'كل الفرص'], ['/opportunities?category=منح دراسية', 'المنح الدراسية'], ['/opportunities?category=تدريب', 'تدريب'], ['/courses', 'الدورات'], ['/jobs', 'الوظائف'], ['/articles', 'المقالات']]],
     ['الأدلة', [['/universities', 'الجامعات'], ['/organizations', 'المؤسسات'], ['/specialities', 'التخصصات']]],
-    ['أدواتك', [['/membership', 'الاشتراك السنوي وتقديم المنح'], ['/remote-work', 'باقات العمل عن بُعد'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
+    ['أدواتك', [['/membership', 'الاشتراك السنوي وتقديم المنح'], ['/remote-work', 'باقات العمل عن بُعد'], ['/payment', 'معلومات الدفع البنكي'], ['/me', 'لوحة المستخدم'], ['/me?tab=favorites', 'الفرص المحفوظة']]],
     ['جامعتي', [['/about', 'من نحن'], ['/contact', 'تواصل معنا'], ['/contact', 'الأسئلة الشائعة']]],
   ];
   return (
