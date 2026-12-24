@@ -42,6 +42,26 @@
 2026-12-18 | qmul-global-excellence-pgt-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html
 2026-12-18 | leeds-masters-intl-excellence-2027 | بريطانيا | ALL | https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027
 2026-12-18 | leeds-masters-intl-regional-egypt-2027 | بريطانيا | مصر | https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships-2027
+2026-12-24 | bangor-vc-intl-2027 | بريطانيا | ALL | https://www.bangor.ac.uk/international/future/vice-chancellor-scholarship
+2026-12-24 | qmul-global-merit-pgt-2027 | بريطانيا | ALL | https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship--postgraduate-taught-september-2027.html
+2026-12-24 | cardiff-ug-intl-excellence-2027 | بريطانيا | ALL | https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/undergraduate-excellence-scholarships
+2026-12-24 | auc-excellence-fall-2027 | مصر | ALL | https://www.aucegypt.edu/admissions/scholarships/excellence-program
+2026-12-24 | auc-mastercard-scholars-fall-2027 | مصر | مصر، السودان، ليبيا، تونس، الجزائر، المغرب، موريتانيا، الصومال، جيبوتي، جزر القمر | https://www.aucegypt.edu/admissions/scholarships/donor-funded/mastercard-foundation-scholars-program
+2026-12-24 | york-canada-intl-entrance-2027 | كندا | ALL | https://futurestudents.yorku.ca/financing-your-degree/international-scholarships
+2026-12-24 | carleton-entrance-scholarships-2027 | كندا | ALL | https://carleton.ca/awards/entrance-scholarships/
+2026-12-24 | cityu-hk-entrance-intl-2027 | هونغ كونغ | ALL | https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf
+2026-12-24 | hku-entrance-scholarships-intl-2027 | هونغ كونغ | ALL | https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf
+2026-12-24 | hkust-academic-admissions-scholarship-2027 | هونغ كونغ | ALL | https://join.hkust.edu.hk/uaas
+2026-12-24 | cuhk-admission-scholarship-intl-2027 | هونغ كونغ | ALL | https://admission.cuhk.edu.hk/international/faq.html
+2026-12-24 | hkbu-admission-scholarships-intl-2027 | هونغ كونغ | ALL | https://admissions.hkbu.edu.hk/fees-and-scholarships.html
+2026-12-24 | u-paris-smarts-up-masters-2027 | فرنسا | ALL | https://u-paris.fr/language/en/apply-for-an-incoming-mobility-scholarship/
+2026-12-24 | koc-intl-ug-merit-2027 | تركيا | ALL | https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships
+2026-12-24 | bilkent-intl-scholarships-2027 | تركيا | ALL | https://w3.bilkent.edu.tr/international/scholarships-for-international-students/
+2026-12-24 | saxion-nl-talent-2027 | هولندا | ALL | https://www.saxion.edu/studying-in-the-netherlands/finance-your-studies/scholarships
+2026-12-24 | cuni-fsv-uk-scholars-2027 | التشيك | ALL | https://fsv.cuni.cz/en/study/scholarships-funding-and-fees/fsv-uk-scholars-program
+2026-12-24 | thuas-world-citizen-talent-2027 | هولندا | ALL | https://www.thuas.com/professionals/study-choice/scholarships
+2026-12-24 | gist-intl-ug-scholarship-2027 | كوريا الجنوبية | ALL | https://ewww.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf
+2026-12-24 | sciencespo-emile-boutmy-ug-2027 | فرنسا | ALL | https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/
 2026-12-21 | sydney-vcis-2027 | أستراليا | ALL | https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html
 2026-12-21 | curtin-global-merit-2027 | أستراليا | ALL | https://scholarships.curtin.edu.au/scholarship/?id=7986
 2026-12-21 | curtin-global-future-leaders-2027 | أستراليا | ALL | https://scholarships.curtin.edu.au/scholarship/?id=7987
