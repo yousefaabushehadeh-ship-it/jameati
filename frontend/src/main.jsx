@@ -15,6 +15,7 @@ import Membership from './pages/Membership';
 import Contact from './pages/Contact';
 import About from './pages/About';
 import RemoteWork from './pages/RemoteWork';
+import Payment from './pages/Payment';
 import NotFound from './pages/NotFound';
 import AdminDrafts from './pages/AdminDrafts';
 import { CATALOG } from './lib/format';
@@ -43,6 +44,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             <Route path="contact" element={<Contact />} />
             <Route path="about" element={<About />} />
             <Route path="remote-work" element={<RemoteWork />} />
+            <Route path="payment" element={<Payment />} />
             <Route path="me" element={<RequireAuth><Me /></RequireAuth>} />
             <Route path="admin/drafts" element={<RequireAuth><AdminDrafts /></RequireAuth>} />
             <Route path="*" element={<NotFound />} />
