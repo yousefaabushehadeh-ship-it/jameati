@@ -37,7 +37,13 @@ class OfficialCatalogImportTest {
             "data/official-remote-jobs-saudi.json"),
         Map.of());
 
-    assertThat(result.imported()).isEqualTo(25_573);
+    // ملف الوظائف عن بُعد بيتحدّث يوميًا (tools/remote-jobs)، فعدده بنقرأه من الملف نفسه.
+    int remoteJobs;
+    try (var in = getClass().getClassLoader()
+        .getResourceAsStream("data/official-remote-jobs-saudi.json")) {
+      remoteJobs = new ObjectMapper().readTree(in).path("records").size();
+    }
+    assertThat(result.imported()).isEqualTo(25_473 + remoteJobs);
     assertThat(result.updated()).isZero();
     assertThat(result.manualConflicts()).isZero();
     verify(repository, atLeast(50)).saveAll(any());
