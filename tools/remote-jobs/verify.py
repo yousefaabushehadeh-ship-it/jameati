@@ -5,43 +5,40 @@
 وبعد الدمج في main يسحبها السيرفر تلقائيًا (الملف completeSnapshot).
 بعد الحذف عدّل الرقم في OfficialCatalogImportTest (إجمالي السجلات المستوردة).
 """
-import json, sys, urllib.request, urllib.error, concurrent.futures as cf
+import json, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[2] / "backend/src/main/resources/data/official-remote-jobs-saudi.json"
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.load(r)
+def fetch(url, tries=5):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == tries - 1:
+                raise
+            time.sleep(5 * (i + 1))
 
-_ashby = {}
-def is_open(rec):
-    _, ats, co, job_id = rec["sourceExternalKey"].split(":", 3)
-    try:
-        if ats == "gh":
-            fetch(f"https://boards-api.greenhouse.io/v1/boards/{co}/jobs/{job_id}")
-            return True
-        if ats == "lever":
-            fetch(f"https://api.lever.co/v0/postings/{co}/{job_id}")
-            return True
-        if ats == "ashby":
-            if co not in _ashby:
-                _ashby[co] = {j["id"] for j in fetch(f"https://api.ashbyhq.com/posting-api/job-board/{co}")["jobs"]}
-            return job_id in _ashby[co]
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return False
-        raise
+
+def board_ids(ats, co):
+    """كل أرقام الوظائف المنشورة حاليًا على لوحة الشركة (طلب واحد لكل لوحة، عشان ما ننحظر 429)."""
+    if ats == "gh":
+        return {str(j["id"]) for j in fetch(f"https://boards-api.greenhouse.io/v1/boards/{co}/jobs")["jobs"]}
+    if ats == "lever":
+        return {j["id"] for j in fetch(f"https://api.lever.co/v0/postings/{co}?mode=json")}
+    if ats == "ashby":
+        return {j["id"] for j in fetch(f"https://api.ashbyhq.com/posting-api/job-board/{co}")["jobs"]}
     raise ValueError(f"unknown ATS {ats}")
+
 
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     recs = data["records"]
-    for co in {r["sourceExternalKey"].split(":")[2] for r in recs if ":ashby:" in r["sourceExternalKey"]}:
-        _ashby[co] = {j["id"] for j in fetch(f"https://api.ashbyhq.com/posting-api/job-board/{co}")["jobs"]}
-    with cf.ThreadPoolExecutor(8) as ex:
-        status = list(ex.map(is_open, recs))
+    boards = {tuple(r["sourceExternalKey"].split(":")[1:3]) for r in recs}
+    live = {b: board_ids(*b) for b in sorted(boards)}
+    status = [r["sourceExternalKey"].split(":", 3)[3] in live[tuple(r["sourceExternalKey"].split(":")[1:3])] for r in recs]
     closed = [r for r, ok in zip(recs, status) if not ok]
     for r in closed:
         print("مغلقة:", r["organization"], "-", r["title"], r["website"])
