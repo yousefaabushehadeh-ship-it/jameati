@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-25 | lincoln-global-leaders-2027 | بريطانيا | ALL | https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/thelincolngloballeadersscholarship/
+2026-12-25 | keele-pg-global-2027 | بريطانيا | ALL | https://www.keele.ac.uk/study/postgraduatestudy/tuitionfeesandfunding/postgraduatefunding/postgraduatebursariesandscholarshipsinternational/postgraduateglobalscholarshipinternational2027
+2026-12-25 | keele-ug-global-2027 | بريطانيا | ALL | https://www.keele.ac.uk/study/undergraduate/tuitionfeesandfunding/undergraduatefunding/undergraduatebursariesandscholarshipsinternationalstudents/thekeeleugglobalscholarship2027/
+2026-12-25 | keele-article26-sanctuary-2027 | بريطانيا | ALL | https://www.keele.ac.uk/study/postgraduatestudy/tuitionfeesandfunding/postgraduatefunding/postgraduatebursariesandscholarshipsinternational/article26sanctuaryscholarships2027/
+2026-12-25 | teesside-global-excellence-2027 | بريطانيا | ALL | https://www.tees.ac.uk/sections/international/global_excellence_scholarship.cfm
+2026-12-25 | abertay-principals-excellence-global-2027 | بريطانيا | ALL | https://www.abertay.ac.uk/study-apply/money-fees-and-funding/scholarships/principals-excellence-scholarship-global
+2026-12-25 | ualberta-presidents-intl-distinction-2027 | كندا | ALL | https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html
+2026-12-25 | ualberta-intl-leader-2027 | كندا | ALL | https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html
+2026-12-25 | padova-intl-excellence-2027 | إيطاليا | ALL | https://www.unipd.it/en/padua-international-excellence-scholarship-programme
+2026-12-25 | nus-intl-undergrad-2027 | سنغافورة | ALL | https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/nus-international-undergraduate-scholarship
+2026-12-25 | apu-tuition-reduction-sept-2027 | اليابان | ALL | https://admissions.apu.ac.jp/costs_scholarships/before_enrollment
+2026-12-25 | taiwanicdf-higher-education-2027 | تايوان | الأردن، جيبوتي | https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2
+2026-12-25 | constructor-academic-achievement-2027 | ألمانيا | ALL | https://constructor.university/scholarships
+2026-12-25 | dku-global-leaders-full-2027 | الصين | ALL | https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/
+2026-12-25 | vuw-intl-scholarships-2027 | نيوزيلندا | ALL | https://www.wgtn.ac.nz/scholarships/current/vuw-undergraduate-international-scholarship
+2026-12-25 | latrobe-vc-scholarship-2027 | أستراليا | ALL | https://www.latrobe.edu.au/study/scholarships/other/la-trobe-vice-chancellor-scholarship
+2026-12-25 | latrobe-high-achiever-2027 | أستراليا | ALL | https://www.latrobe.edu.au/study/scholarships/other/la-trobe-high-achiever-scholarship
+2026-12-25 | uclouvain-epl-excellence-2027 | بلجيكا | ALL | https://www.uclouvain.be/fr/facultes/epl/epl-excellence-scholarships-masters-programme
+2026-12-25 | vliruos-icp-connect-2027 | بلجيكا | المغرب، فلسطين | https://www.vliruos.be/get-funded/calls/icp-connect-scholarships-2026-2027
+2026-12-25 | waterloo-intl-entrance-2027 | كندا | ALL | https://uwaterloo.ca/future-students/financing/international-scholarships
 2026-12-23 | inphinit-incoming-2027 | إسبانيا | ALL | https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call
 2026-12-23 | ulster-salam-palestine-2027 | بريطانيا | فلسطين | https://www.ulster.ac.uk/scholarships/the-salam-scholarships
 2026-12-23 | st-andrews-steps-palestine-2027 | بريطانيا | فلسطين | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-andrews-education-for-palestinian-students/
