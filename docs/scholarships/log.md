@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-26 | western-intl-presidents-entrance-2027 | كندا | ALL | https://www.registrar.uwo.ca/Student_finances/scholarships_awards/admission/national_scholarship_program.html
+2026-12-26 | edinburgh-doctoral-college-phd-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/doctoral-college
+2026-12-26 | st-andrews-cs-phd-scholarships-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/school-of-computer-science/school-of-computer-science-pgr-scholarships/
+2026-12-26 | durham-global-grand-challenges-2027 | بريطانيا | ALL | https://dur.ac.uk/study/scholarships/postgraduate/global-grand-challenges-studentships-/
+2026-12-26 | icj-judicial-fellowship-2027 | هولندا | ALL | https://www.icj-cij.org/judicial-fellows-program
+2026-12-26 | ugent-bof-doctoral-global-south-2027 | بلجيكا | الجزائر، جزر القمر، جيبوتي، مصر، الأردن، لبنان، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن، فلسطين | https://www.ugent.be/en/research/funding/bof/dos
+2026-12-26 | bergen-summer-research-school-2027 | النرويج | ALL | https://www.uib.no/en/research/research-schools/bergen-summer-research-school/apply-to-participate
+2026-12-26 | reading-intl-phd-studentships-2027 | بريطانيا | ALL | https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships
+2026-12-26 | heidelberg-laureate-forum-2027 | ألمانيا | ALL | https://www.heidelberg-laureate-forum.org/faq
+2026-12-26 | trent-intl-entrance-scholarships-2027 | كندا | ALL | https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships
+2026-12-26 | ista-austria-phd-2027 | النمسا | ALL | https://phd.ista.ac.at/phd-application-admission/
+2026-12-26 | hertie-full-scholarships-2027 | ألمانيا | ALL | https://hertie-school.org/en/study/funding/full-scholarships
+2026-12-26 | eui-special-doctoral-fellowships-2027 | إيطاليا | الجزائر، جزر القمر، جيبوتي، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، فلسطين، الصومال، السودان، سوريا، اليمن | https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships
+2026-12-26 | eui-italy-mfa-grants-phd-2027 | إيطاليا | مصر، تونس | https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/italian-ministry-of-foreign-affairs-grants-for-foreigners-programme
+2026-12-26 | white-rose-esrc-dtp-2027 | بريطانيا | ALL | https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28
+2026-12-26 | lancaster-ahrc-fhass-doctoral-2027 | بريطانيا | ALL | https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/postgraduate-funding/ahrc-studentships-and-fhass-doctoral-studentships/
+2026-12-26 | nottingham-ahrc-dla-2027 | بريطانيا | ALL | https://www.nottingham.ac.uk/arts/documents/ahrc-studentships/2027-ahrc-dla-applicant-guidance-notes.pdf
+2026-12-26 | imprs-genome-science-gottingen-2027 | ألمانيا | ALL | https://www.uni-goettingen.de/de/557720.html
+2026-12-26 | imprs-plant-sciences-cologne-2027 | ألمانيا | ALL | https://www.mpipz.mpg.de/imprs/imprs-application
+2026-12-26 | galway-goi-hardiman-phd-2027 | إيرلندا | ALL | https://universityofgalway.ie/galwayphd/
 2026-12-25 | lincoln-global-leaders-2027 | بريطانيا | ALL | https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/thelincolngloballeadersscholarship/
 2026-12-25 | keele-pg-global-2027 | بريطانيا | ALL | https://www.keele.ac.uk/study/postgraduatestudy/tuitionfeesandfunding/postgraduatefunding/postgraduatebursariesandscholarshipsinternational/postgraduateglobalscholarshipinternational2027
 2026-12-25 | keele-ug-global-2027 | بريطانيا | ALL | https://www.keele.ac.uk/study/undergraduate/tuitionfeesandfunding/undergraduatefunding/undergraduatebursariesandscholarshipsinternationalstudents/thekeeleugglobalscholarship2027/

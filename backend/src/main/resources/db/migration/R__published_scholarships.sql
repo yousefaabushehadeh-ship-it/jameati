@@ -12977,3 +12977,1078 @@ select o.id, n.nat from opportunities o
 cross join (select 'ALL' as nat) n
 where o.slug = 'waterloo-intl-entrance-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الرئيس الدولية لدخول جامعة ويسترن (100 ألف دولار كندي) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'western-intl-presidents-entrance-2027',
+  'منح الرئيس الدولية لدخول جامعة ويسترن (100 ألف دولار كندي)',
+  true,
+  'جامعة ويسترن الكندية بتقدّم 3 منح بقيمة 100 ألف دولار كندي ومنحة رابعة لحد 100 ألف للطلاب الدوليين المتفوقين اللي داخلين سنة أولى بكالوريوس.',
+  'منح International President''s Entrance Scholarships ومنحة Neen Hodgins President''s International Entrance Scholarship من جامعة ويسترن (Western University) بكندا، ضمن برنامج المنح الوطني.
+
+مين بقدر يقدّم؟
+- طالب دولي (تأشيرة دراسة) داخل سنة أولى بكالوريوس بدوام كامل بالحرم الرئيسي.
+- معدل 90% أو أكثر بصف 12 أو ما يعادله (مقبول IB كمان).
+- لازم مدرستك ترشّحك (المدرسة بتقدر ترشّح لحد 5 طلاب وبيصير فيهم طلاب دوليين).
+
+شو بتغطي؟
+- 3 منح دولية بقيمة 100,000 دولار كندي لكل وحدة.
+- منحة Neen Hodgins: لحد 100,000 دولار كندي (25,000 بالسنة لأربع سنين).
+- المبلغ كبير بس مش بالضرورة بيغطي كل الرسوم والمعيشة.
+
+كيف تقدّم؟
+- قدّم على القبول بويسترن، وبعدين عبّي طلب المنح الوطني الخاص بالطلاب الدوليين أونلاين مع ترشيح المدرسة.
+
+آخر موعد: 14 فبراير 2027 (11:59 مساءً بتوقيت شرق كندا).',
+  'منح دراسية',
+  'جامعة ويسترن',
+  'كندا',
+  'PARTIALLY_FUNDED',
+  '2027-02-14',
+  '14 فبراير 2027',
+  false, false, true,
+  'https://www.registrar.uwo.ca/Student_finances/scholarships_awards/admission/national_scholarship_program.html',
+  'https://www.registrar.uwo.ca/Student_finances/scholarships_awards/admission/national_scholarship_program.html',
+  'Western University', 'https://www.registrar.uwo.ca/Student_finances/scholarships_awards/admission/national_scholarship_program.html',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'western-intl-presidents-entrance-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'western-intl-presidents-entrance-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'western-intl-presidents-entrance-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح كلية الدكتوراه بجامعة إدنبرة (رسوم كاملة وراتب) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'edinburgh-doctoral-college-phd-2027',
+  'منح كلية الدكتوراه بجامعة إدنبرة (رسوم كاملة وراتب)',
+  true,
+  'جامعة إدنبرة بتقدّم منح دكتوراه بتغطي الرسوم كاملة وراتب شهري بمستوى UKRI، مفتوحة لكل الجنسيات للبدء بسنة 2027-2028.',
+  'منح Edinburgh Doctoral College Scholarships من جامعة إدنبرة (University of Edinburgh) ببريطانيا.
+
+مين بقدر يقدّم؟
+- طلاب من كل الجنسيات (بريطانيين ودوليين) بادئين سنة أولى دكتوراه بالحرم سنة 2027-2028.
+- لازم تكون قدّمت على القبول بالدكتوراه قبل طلب المنحة.
+- درجة أولى أو 2:1 بريطانية أو ما يعادلها، وتميّز أكاديمي وقدرة بحثية. الجنسية والوضع المادي ما بيأثروا.
+
+شو بتغطي؟
+- رسوم الجامعة كاملة.
+- راتب سنوي بمستوى UKRI (21,805 جنيه بسنة 2026-27).
+- لمدة 3 لـ 4 سنين حسب التقدّم.
+
+كيف تقدّم؟
+- قدّم على الدكتوراه أولًا، وبعدين قدّم على المنحة من نظام EUCLID عن طريق MyEd. بعض الأقسام (المعلوماتية، الفيزياء) بتقيّمك تلقائيًا، وعلوم الأحياء بتقدّم عن طريق القسم.
+
+آخر موعد: حسب الكلية؛ 2 فبراير 2027 لكلية الآداب والعلوم الإنسانية والاجتماعية، و30 أبريل 2027 لكلية الطب والطب البيطري. تأكد من موعد قسمك.',
+  'منح دراسية',
+  'جامعة إدنبرة',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-02-02',
+  '2 فبراير 2027 (يختلف حسب الكلية، لحد 30 أبريل)',
+  false, true, true,
+  'https://registryservices.ed.ac.uk/student-funding/postgraduate/international/doctoral-college',
+  'https://registryservices.ed.ac.uk/student-funding/postgraduate/international/doctoral-college',
+  'University of Edinburgh', 'https://registryservices.ed.ac.uk/student-funding/postgraduate/international/doctoral-college',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'edinburgh-doctoral-college-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'edinburgh-doctoral-college-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'edinburgh-doctoral-college-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه بكلية علوم الحاسوب بجامعة سانت أندروز =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'st-andrews-cs-phd-scholarships-2027',
+  'منح الدكتوراه بكلية علوم الحاسوب بجامعة سانت أندروز',
+  true,
+  'كلية علوم الحاسوب بجامعة سانت أندروز بتقدّم منح دكتوراه بتغطي الرسوم كليًا أو جزئيًا مع راتب سنوي، مفتوحة للطلاب الدوليين لسنة 2027.',
+  'منح School of Computer Science Scholarships من جامعة سانت أندروز (University of St Andrews) بإسكتلندا.
+
+مين بقدر يقدّم؟
+- المتقدمين لدكتوراه بعلوم الحاسوب، بريطانيين ودوليين، بدوام كامل أو جزئي.
+- الاختيار على أساس التميّز الأكاديمي، وفي مقابلة للمرشحين.
+
+شو بتغطي؟
+- رسوم كاملة أو جزئية، وراتب سنوي (20,467 جنيه بسنة 2026-27).
+- مدة المنحة عادة 3.5 سنين.
+
+كيف تقدّم؟
+- جهّز مقترح بحث ولاقي مشرف من الكلية.
+- قدّم على الدكتوراه، وبقسم Bursaries and Scholarships اكتب إنك بتقدّم على School of Computer Science Scholarship.
+
+آخر موعد: 1 فبراير 2027. النتائج بأسبوع 22 مارس 2027.',
+  'منح دراسية',
+  'جامعة سانت أندروز',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/school-of-computer-science/school-of-computer-science-pgr-scholarships/',
+  'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/school-of-computer-science/school-of-computer-science-pgr-scholarships/',
+  'University of St Andrews', 'https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/school-of-computer-science/school-of-computer-science-pgr-scholarships/',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'st-andrews-cs-phd-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'st-andrews-cs-phd-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'st-andrews-cs-phd-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منحة التحديات العالمية الكبرى للدكتوراه بجامعة دورهام =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'durham-global-grand-challenges-2027',
+  'منحة التحديات العالمية الكبرى للدكتوراه بجامعة دورهام',
+  true,
+  'جامعة دورهام بتقدّم منحة دكتوراه ممولة بالكامل لطالب دولي (وطالب محلي) بمجال التعليم الجيد (هدف التنمية المستدامة 4) للبدء أكتوبر 2027.',
+  'منح Global Grand Challenges Studentships من جامعة دورهام (Durham University) ببريطانيا، بموضوع هدف التنمية المستدامة الرابع: التعليم الجيد.
+
+مين بقدر يقدّم؟
+- حامل درجة أولى أو 2:1 أو خبرة مكافئة، مع مقترح دكتوراه مرتبط بالتعليم الجيد.
+- في منحة لطالب محلي ومنحة لطالب دولي.
+- مش مؤهل إذا مسجّل دكتوراه أصلًا أو عندك تمويل ثاني.
+
+شو بتغطي؟
+- الرسوم كاملة (حتى بالسعر الدولي).
+- راتب سنوي معفى من الضريبة بمستوى UKRI.
+- 5,000 جنيه لدعم البحث والتدريب، لمدة 3.5 سنين.
+
+كيف تقدّم؟
+- قدّم على برنامج الدكتوراه واذكر إنك بدك تنافس على المنحة، وبعدين ابعث نموذج الترشيح والأوراق لقسمك أو أرفق نموذج المنحة بطلبك.
+
+آخر موعد: 8 فبراير 2027 (5 مساءً بتوقيت غرينتش).',
+  'منح دراسية',
+  'جامعة دورهام',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-02-08',
+  '8 فبراير 2027',
+  false, false, true,
+  'https://dur.ac.uk/study/scholarships/postgraduate/global-grand-challenges-studentships-/',
+  'https://dur.ac.uk/study/scholarships/postgraduate/global-grand-challenges-studentships-/',
+  'Durham University', 'https://dur.ac.uk/study/scholarships/postgraduate/global-grand-challenges-studentships-/',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'durham-global-grand-challenges-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'durham-global-grand-challenges-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'durham-global-grand-challenges-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== زمالة محكمة العدل الدولية للخريجين القانونيين 2027-2028 =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'icj-judicial-fellowship-2027',
+  'زمالة محكمة العدل الدولية للخريجين القانونيين 2027-2028',
+  true,
+  'زمالة لمدة 10 أشهر بمحكمة العدل الدولية بلاهاي لخريجي القانون الشباب، بترشيح من الجامعة، مع راتب شهري لا يقل عن 3,500 يورو.',
+  'برنامج Judicial Fellowship Programme من محكمة العدل الدولية (ICJ) بلاهاي، هولندا.
+
+مين بقدر يقدّم؟
+- خريج قانون عمره 31 سنة أو أقل، بنتائج ممتازة وإنجليزي أو فرنسي ممتاز.
+- ما في تقديم فردي: لازم جامعتك ترشّحك.
+- المحكمة بتدوّر على تنوّع بالجنسيات.
+
+شو بتغطي؟
+- من 2027-2028، الجامعة الراعية بتدفع راتب شهري 3,500 يورو على الأقل صافي، مع التأمين الصحي والسفر.
+- في صندوق خاص بيدعم مرشحين من دول نامية تخرّجوا من جامعات بدول نامية ما بتقدر تموّلهم.
+
+كيف تقدّم؟
+- تواصل مع كلية القانون بجامعتك عشان ترشّحك حسب تعليمات المحكمة.
+
+آخر موعد: 5 فبراير 2027. القرار متوقع بأبريل 2027.',
+  'زمالات',
+  'محكمة العدل الدولية',
+  'هولندا',
+  'FULLY_FUNDED',
+  '2027-02-05',
+  '5 فبراير 2027 (بترشيح الجامعة)',
+  false, false, true,
+  'https://www.icj-cij.org/judicial-fellows-program',
+  'https://www.icj-cij.org/judicial-fellows-program',
+  'International Court of Justice', 'https://www.icj-cij.org/judicial-fellows-program',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'icj-judicial-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'icj-judicial-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'icj-judicial-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه لمرشحي الجنوب العالمي بجامعة غنت =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ugent-bof-doctoral-global-south-2027',
+  'منح الدكتوراه لمرشحي الجنوب العالمي بجامعة غنت',
+  true,
+  'جامعة غنت البلجيكية بتموّل دكتوراه مشتركة (ساندويتش) لمدة 4 سنين لمواطني دول الجنوب العالمي، ومنها 14 دولة عربية.',
+  'منح Doctoral Scholarships for Candidates from the Global South (صندوق البحث الخاص BOF) من جامعة غنت (Ghent University) ببلجيكا، دعوة 2027.
+
+مين بقدر يقدّم؟
+- لازم تحمل جنسية وحدة من الدول بالقائمة وتكون جاي منها. من الدول العربية: الجزائر، جزر القمر، جيبوتي، مصر، الأردن، لبنان، موريتانيا، المغرب، الصومال، السودان، سوريا، تونس، اليمن، وفلسطين.
+- لازم مشرف بجامعة غنت ومشرف بجامعة أو مركز بحث شريك ببلدك.
+
+شو بتغطي؟
+- دكتوراه 48 شهر: 24 شهر بتموّلها جامعة غنت (فترات بحث بغنت)، و24 شهر لازم تموّلها الجهة الشريكة ببلدك بدوام كامل.
+- ميزانية سفر 8,000 يورو ومصاريف بحث للمشرف.
+
+كيف تقدّم؟
+- لاقي مشرف بغنت ومشرف ببلدك، وخذ تعهد التمويل من الجهة الشريكة، وابعث النموذج بالإيميل لـ BOFapplication@ugent.be.
+
+آخر موعد: 9 فبراير 2027 (طلب الاستثناء إذا لزم: 15 يناير 2027). البداية 1 أكتوبر 2027.',
+  'منح دراسية',
+  'جامعة غنت',
+  'بلجيكا',
+  'PARTIALLY_FUNDED',
+  '2027-02-09',
+  '9 فبراير 2027',
+  false, false, true,
+  'https://www.ugent.be/en/research/funding/bof/dos',
+  'https://www.ugent.be/en/research/funding/bof/dos',
+  'Ghent University', 'https://www.ugent.be/en/research/funding/bof/dos',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ugent-bof-doctoral-global-south-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'ugent-bof-doctoral-global-south-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'جزر القمر' union all select 'جيبوتي' union all select 'مصر' union all select 'الأردن' union all select 'لبنان' union all select 'موريتانيا' union all select 'المغرب' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن' union all select 'فلسطين') n
+where o.slug = 'ugent-bof-doctoral-global-south-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== مدرسة بيرغن الصيفية للبحث 2027 (منح سفر وسكن) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bergen-summer-research-school-2027',
+  'مدرسة بيرغن الصيفية للبحث 2027 (منح سفر وسكن)',
+  true,
+  'جامعة بيرغن بالنرويج بتنظم مدرسة بحثية صيفية من 7 لـ 17 يونيو 2027 لطلاب الدكتوراه والباحثين الشباب، مع منح بتغطي السفر والسكن.',
+  'Bergen Summer Research School (BSRS) من جامعة بيرغن (University of Bergen) بالنرويج.
+
+مين بقدر يقدّم؟
+- طلاب الدكتوراه، والباحثين الشباب (ومنهم اللي قرّبوا يخلصوا ماجستير مع خبرة عملية)، وحديثي التخرج من الدكتوراه وباحثي ما بعد الدكتوراه.
+- إنجليزي قوي.
+- المنح بس لطلاب الدكتوراه المسجّلين بمؤسسة معتمدة.
+
+شو بتغطي؟
+- ما في رسوم تسجيل.
+- عدد محدود من المنح على أساس الجدارة: المنحة الكاملة بتغطي السفر والسكن، والجزئية بتغطي وحدة منهم. المبلغ حسب بلد الإقامة.
+- التأمين والفيزا على حسابك.
+
+كيف تقدّم؟
+- عبّي طلب من جزئين على موقع المدرسة واختار مساق وحدة من المساقات.
+
+آخر موعد: 1 فبراير 2027.',
+  'منح دراسية',
+  'جامعة بيرغن',
+  'النرويج',
+  'PARTIALLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://www.uib.no/en/research/research-schools/bergen-summer-research-school/apply-to-participate',
+  'https://www.uib.no/en/research/research-schools/bergen-summer-research-school/apply-to-participate',
+  'University of Bergen', 'https://www.uib.no/en/research/research-schools/bergen-summer-research-school/apply-to-participate',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bergen-summer-research-school-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl union all select 'بحث وما بعد الدكتوراه') d
+where o.slug = 'bergen-summer-research-school-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bergen-summer-research-school-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه الدولية بجامعة ريدينغ =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'reading-intl-phd-studentships-2027',
+  'منح الدكتوراه الدولية بجامعة ريدينغ',
+  true,
+  'جامعة ريدينغ البريطانية بتغطي الرسوم الدولية كاملة وراتب سنوي للطلاب الدوليين المقبولين بالدكتوراه، للبدء سبتمبر 2027.',
+  'منح International PhD Studentships من جامعة ريدينغ (University of Reading) ببريطانيا.
+
+مين بقدر يقدّم؟
+- طالب دولي من ناحية الرسوم، قدّم على دكتوراه بالجامعة قبل الموعد (مش لازم يكون معك قبول).
+- مش مشمولة الدكتوراه المهنية (مثل DBA وEdD).
+
+شو بتغطي؟
+- الرسوم الدولية كاملة لحد 4 سنين دوام كامل.
+- 1,000 جنيه بالسنة للتدريب والتطوير.
+- راتب للي بيدرسوا بريدينغ (21,805 جنيه بسنة 2026-27). ما في راتب للدراسة عن بعد، وما بتغطي تكاليف الفيزا.
+
+كيف تقدّم؟
+- قدّم على الدكتوراه واكتب International Research Studentship Competition بخانة المنح، وعبّي نموذج المنحة القصير. كل كلية بترشّح مرشح واحد.
+
+آخر موعد: 15 يناير 2027.',
+  'منح دراسية',
+  'جامعة ريدينغ',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships',
+  'https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships',
+  'University of Reading', 'https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'reading-intl-phd-studentships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'reading-intl-phd-studentships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'reading-intl-phd-studentships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منتدى هايدلبرغ للحائزين على الجوائز 2027 للباحثين الشباب =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'heidelberg-laureate-forum-2027',
+  'منتدى هايدلبرغ للحائزين على الجوائز 2027 للباحثين الشباب',
+  true,
+  'فرصة تلتقي فيها بحائزين على جوائز تورينغ وفيلدز وآبل بألمانيا لمدة أسبوع، للطلاب والباحثين بالرياضيات وعلوم الحاسوب، مع سكن ووجبات مجانية.',
+  'Heidelberg Laureate Forum (HLF) الرابع عشر بهايدلبرغ، ألمانيا، من 11 لـ 18 سبتمبر 2027.
+
+مين بقدر يقدّم؟
+- طلاب الرياضيات وعلوم الحاسوب أو تخصصات قريبة: بكالوريوس أو ماجستير، دكتوراه، أو ما بعد الدكتوراه (الدكتوراه خلال آخر 5 سنين).
+- من كل الجنسيات.
+
+شو بتغطي؟
+- السكن بالفندق مع الفطور، والغدا والعشا خلال الأسبوع.
+- السفر مش مغطى تلقائيًا: لازم تطلب تمويل من جامعتك أولًا، وإذا انرفضت بتقدر تطلب منحة سفر من المنتدى (بتغطي السفر والفيزا).
+- رسالة دعوة وتأمين صحي للسفر لمساعدة الفيزا.
+
+كيف تقدّم؟
+- قدّم أونلاين على موقع المنتدى.
+
+آخر موعد: 11 فبراير 2027 (11:59 مساءً بتوقيت برلين). النتائج آخر أبريل 2027.',
+  'زمالات',
+  'مؤسسة منتدى هايدلبرغ للحائزين على الجوائز',
+  'ألمانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-11',
+  '11 فبراير 2027',
+  false, false, true,
+  'https://www.heidelberg-laureate-forum.org/faq',
+  'https://www.heidelberg-laureate-forum.org/faq',
+  'Heidelberg Laureate Forum Foundation', 'https://www.heidelberg-laureate-forum.org/faq',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'heidelberg-laureate-forum-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه' union all select 'بحث وما بعد الدكتوراه') d
+where o.slug = 'heidelberg-laureate-forum-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'heidelberg-laureate-forum-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدخول الدولية بجامعة ترينت (لحد 15 ألف دولار كندي بالسنة) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'trent-intl-entrance-scholarships-2027',
+  'منح الدخول الدولية بجامعة ترينت (لحد 15 ألف دولار كندي بالسنة)',
+  true,
+  'جامعة ترينت الكندية بتعطي كل طالب دولي منحة دخول تلقائية من 2,500 لـ 5,500 دولار بالسنة، ومنح مرموقة لحد 15 ألف بالسنة بطلب.',
+  'منح International Entrance Scholarships وPrestigious Trent International Scholarships من جامعة ترينت (Trent University) بكندا.
+
+مين بقدر يقدّم؟
+- كل طالب دولي متقدم لبكالوريوس بيتقيّم تلقائيًا لمنحة الدخول حسب معدله (80% وأكثر).
+- المنح المرموقة بطلب، ومش متاحة للي بيبدأوا بالفصل الشتوي.
+
+شو بتغطي؟
+- منحة الدخول التلقائية بالسنة: 5,500 (95-100%)، 4,500 (90-94.9%)، 3,500 (85-89.9%)، 2,500 (80-84.9%)، وبتتجدد إذا حافظت على 80%.
+- المنح المرموقة: لحد 15,000 دولار بالسنة (60,000 على 4 سنين)، منها منحة Moore Family لطلاب من خارج أمريكا الشمالية لحد 12,000 بالسنة.
+
+كيف تقدّم؟
+- قدّم على القبول، وللمنح المرموقة قدّم مرة وحدة من بوابة المتقدمين (Finances ثم International).
+
+آخر موعد: 15 فبراير 2027 للمنح المرموقة (دخول خريف 2027). منحة الدخول تلقائية.',
+  'منح دراسية',
+  'جامعة ترينت',
+  'كندا',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027 (المنح المرموقة)',
+  false, false, true,
+  'https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships',
+  'https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships',
+  'Trent University', 'https://www.trentu.ca/international/discover-trent/tuition-scholarships/scholarships',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'trent-intl-entrance-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'trent-intl-entrance-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'trent-intl-entrance-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== برنامج الدكتوراه الممول بالكامل بمعهد العلوم والتكنولوجيا النمساوي (ISTA) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ista-austria-phd-2027',
+  'برنامج الدكتوراه الممول بالكامل بمعهد العلوم والتكنولوجيا النمساوي (ISTA)',
+  true,
+  'معهد ISTA بالنمسا بيقبل طلاب دكتوراه من كل العالم بعقد عمل 5 سنين وراتب منافس، بالعلوم والرياضيات وعلوم الحاسوب، للبدء سبتمبر 2027.',
+  'برنامج الدكتوراه بمعهد العلوم والتكنولوجيا النمساوي (Institute of Science and Technology Austria – ISTA) قرب فيينا.
+
+مين بقدر يقدّم؟
+- حامل بكالوريوس أو ماجستير، من أي جنسية.
+- المجالات: الأحياء، الكيمياء، علم الأعصاب، الرياضيات، علوم الحاسوب، الفيزياء، علوم البيانات والحوسبة العلمية، الفلك، علوم الأرض.
+
+شو بتغطي؟
+- عقد عمل 5 سنين براتب منافس دوليًا وتأمين اجتماعي كامل.
+- التمويل مستمر لحد مناقشة الرسالة إذا تقدّمك معقول.
+
+كيف تقدّم؟
+- قدّم أونلاين على موقع برنامج الدكتوراه، والمراجعين لازم يبعثوا رسائلهم قبل 12 يناير 2027.
+
+آخر موعد: 8 يناير 2027 (3 مساءً بتوقيت وسط أوروبا). البداية 15 سبتمبر 2027.',
+  'منح دراسية',
+  'معهد العلوم والتكنولوجيا النمساوي',
+  'النمسا',
+  'FULLY_FUNDED',
+  '2027-01-08',
+  '8 يناير 2027',
+  false, true, true,
+  'https://phd.ista.ac.at/phd-application-admission/',
+  'https://phd.ista.ac.at/phd-application-admission/',
+  'ISTA', 'https://phd.ista.ac.at/phd-application-admission/',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ista-austria-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'ista-austria-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ista-austria-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الإعفاء الكامل من الرسوم بمدرسة هيرتي ببرلين (ماجستير) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hertie-full-scholarships-2027',
+  'منح الإعفاء الكامل من الرسوم بمدرسة هيرتي ببرلين (ماجستير)',
+  true,
+  'مدرسة هيرتي للحوكمة ببرلين بتقدّم منح بتغطي 100% من رسوم ماجستير السياسات العامة والشؤون الدولية وعلوم البيانات، ومنها برنامج للطلاب الأفارقة.',
+  'المنح الكاملة (Full Scholarships) من مدرسة هيرتي (Hertie School) ببرلين، ألمانيا، لدخول خريف 2027.
+
+مين بقدر يقدّم؟
+- المقبولين ببرامج ماجستير السياسات العامة (MPP) والشؤون الدولية (MIA) وعلوم البيانات للسياسات العامة (MDS).
+- الاختيار حسب التميّز الأكاديمي والدافع والحاجة المادية. في منح موضوعية (الأمن الدولي، حقوق الإنسان، العمل المناخي، الحوكمة الرقمية، Data for Good) وبرنامج للطلاب الأفارقة (African Scholars Programme).
+
+شو بتغطي؟
+- 100% من الرسوم الدراسية. ما بتغطي المعيشة.
+- في كمان منح جزئية.
+
+كيف تقدّم؟
+- قدّم على البرنامج أولًا، وبعد القبول عندك أسبوعين تعبّي طلب التمويل (مع مقال إضافي لمعظم المنح، وممكن مقابلة).
+
+آخر موعد: 15 يناير 2027 للي بيحتاجوا فيزا ألمانية (من خارج أوروبا)، و15 فبراير 2027 للي ما بيحتاجوا فيزا.',
+  'منح دراسية',
+  'مدرسة هيرتي',
+  'ألمانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027 (للمحتاجين فيزا)',
+  false, false, true,
+  'https://hertie-school.org/en/study/funding/full-scholarships',
+  'https://hertie-school.org/en/study/funding/full-scholarships',
+  'Hertie School', 'https://hertie-school.org/en/study/funding/full-scholarships',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hertie-full-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'hertie-full-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hertie-full-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== زمالات الدكتوراه الخاصة بالمعهد الجامعي الأوروبي بفلورنسا =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'eui-special-doctoral-fellowships-2027',
+  'زمالات الدكتوراه الخاصة بالمعهد الجامعي الأوروبي بفلورنسا',
+  true,
+  'المعهد الجامعي الأوروبي بإيطاليا بيموّل دكتوراه بالتاريخ والقانون والاقتصاد والعلوم السياسية والاجتماعية لمواطني 109 دول، منها 14 دولة عربية، براتب 1,685 يورو بالشهر.',
+  'زمالات EUI Special Doctoral Fellowships من المعهد الجامعي الأوروبي (European University Institute) بفلورنسا، إيطاليا، لسنة 2027-2028.
+
+مين بقدر يقدّم؟
+- مواطني الدول المدرجة. من الدول العربية: الجزائر، جزر القمر، جيبوتي، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، فلسطين، الصومال، السودان، سوريا، اليمن.
+- ماجستير مناسب أو ما يعادله قبل 31 أغسطس 2027.
+- بالتاريخ والقانون والعلوم السياسية والاجتماعية، في استثناء لجنسيات ثانية إذا الحرب أثّرت على دراستهم.
+
+شو بتغطي؟
+- منحة شهرية 1,685 يورو (من يناير 2027)، مع بدل عائلي وبدل سفر وتأمين.
+
+كيف تقدّم؟
+- قدّم على برنامج الدكتوراه بالمعهد واختار EUI Special Doctoral Fellowship Programme بنموذج الطلب.
+
+آخر موعد: 15 يناير 2027 (2 ظهرًا بتوقيت وسط أوروبا).',
+  'منح دراسية',
+  'المعهد الجامعي الأوروبي',
+  'إيطاليا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships',
+  'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships',
+  'European University Institute', 'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'eui-special-doctoral-fellowships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'eui-special-doctoral-fellowships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'جزر القمر' union all select 'جيبوتي' union all select 'العراق' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'فلسطين' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'اليمن') n
+where o.slug = 'eui-special-doctoral-fellowships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح وزارة الخارجية الإيطالية للدكتوراه بالمعهد الجامعي الأوروبي (مصر وتونس) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'eui-italy-mfa-grants-phd-2027',
+  'منح وزارة الخارجية الإيطالية للدكتوراه بالمعهد الجامعي الأوروبي (مصر وتونس)',
+  true,
+  'منحة دكتوراه بالمعهد الجامعي الأوروبي بفلورنسا للطلاب المصريين والتونسيين (ودول ثانية)، براتب 1,685 يورو بالشهر لأربع سنين.',
+  'منح Italian Ministry of Foreign Affairs Grants for Foreigners Programme للدكتوراه بالمعهد الجامعي الأوروبي (EUI) بفلورنسا، إيطاليا.
+
+مين بقدر يقدّم؟
+- مواطني دول محددة، منها من الدول العربية: مصر وتونس (والقائمة فيها كمان ألبانيا، تركيا، الصين، أوكرانيا وغيرها).
+- اللي معهم جنسية أوروبية كمان مش مؤهلين.
+
+شو بتغطي؟
+- 1,685 يورو بالشهر (من يناير 2027) لأول 3 سنين من وزارة الخارجية الإيطالية، والسنة الرابعة بنفس المبلغ من المعهد.
+- تأمين صحي وبدل سفر.
+
+كيف تقدّم؟
+- قدّم على الدكتوراه بالمعهد واختار Grants for Foreigners بخانة جهة التمويل، وإلا ما بتنحسب.
+
+آخر موعد: 15 يناير 2027 (موعد التقديم على دكتوراه المعهد).',
+  'منح دراسية',
+  'المعهد الجامعي الأوروبي ووزارة الخارجية الإيطالية',
+  'إيطاليا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/italian-ministry-of-foreign-affairs-grants-for-foreigners-programme',
+  'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/italian-ministry-of-foreign-affairs-grants-for-foreigners-programme',
+  'European University Institute', 'https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/italian-ministry-of-foreign-affairs-grants-for-foreigners-programme',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'eui-italy-mfa-grants-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'eui-italy-mfa-grants-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'تونس') n
+where o.slug = 'eui-italy-mfa-grants-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه من شراكة وايت روز للعلوم الاجتماعية (ESRC) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'white-rose-esrc-dtp-2027',
+  'منح الدكتوراه من شراكة وايت روز للعلوم الاجتماعية (ESRC)',
+  true,
+  'شراكة وايت روز (ليدز وشيفيلد ويورك وغيرها) بتقدّم منح دكتوراه بالعلوم الاجتماعية من مجلس ESRC، مفتوحة للطلاب الدوليين، للبدء 2027.',
+  'منح ESRC White Rose Doctoral Training Partnership Studentships 2027-28، بجامعات ليدز وشيفيلد ويورك وبرادفورد وشيفيلد هالام وهَل ومانشستر متروبوليتان ببريطانيا.
+
+مين بقدر يقدّم؟
+- طلاب بريطانيين ودوليين، بدرجة أولى أو 2:1 أو ما يعادلها، وIELTS 6.0 (ولا أقل من 5.5 بكل مهارة).
+- لازم تسكن قريب من الجامعة خلال المنحة.
+
+شو بتغطي؟
+- الرسوم بسعر UKRI القياسي، وراتب معيشة (21,805 جنيه بسنة 2026-27) ومنحة دعم بحث.
+- ما بتغطي الفيزا والسفر. تأكد من الجامعة إذا بتغطي فرق الرسوم الدولية.
+
+كيف تقدّم؟
+- المرحلة 1: قدّم على الدكتوراه بالكلية (ويفضّل قبل 6 يناير 2027).
+- المرحلة 2: برقم الطلب، عبّي نموذج WRDTP أونلاين.
+
+آخر موعد: 20 يناير 2027 (5 مساءً بتوقيت بريطانيا).',
+  'منح دراسية',
+  'شراكة وايت روز للتدريب الدكتورالي',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-20',
+  '20 يناير 2027',
+  false, false, true,
+  'https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28',
+  'https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28',
+  'University of Leeds', 'https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'white-rose-esrc-dtp-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'white-rose-esrc-dtp-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'white-rose-esrc-dtp-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه بكلية العلوم الإنسانية والفنون والاجتماعية بجامعة لانكستر =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'lancaster-ahrc-fhass-doctoral-2027',
+  'منح الدكتوراه بكلية العلوم الإنسانية والفنون والاجتماعية بجامعة لانكستر',
+  true,
+  'جامعة لانكستر بتقدّم منح دكتوراه كاملة (AHRC وFHASS) بتغطي الرسوم والراتب، وبتدفع فرق الرسوم الدولية للطلاب الدوليين، للبدء أكتوبر 2027.',
+  'منح AHRC Studentships وFHASS Doctoral Studentships من جامعة لانكستر (Lancaster University) ببريطانيا.
+
+مين بقدر يقدّم؟
+- طلاب بريطانيين ودوليين. لحد 30% من المنح للطلاب الدوليين وبنفس المعايير.
+- عادة درجة أولى أو 2:1، ويفضّل ماجستير أو بتدرسه.
+
+شو بتغطي؟
+- راتب معيشة ورسوم بسعر UKRI، والجامعة بتدفع فرق الرسوم الدولية للفائزين الدوليين.
+
+كيف تقدّم؟
+- قدّم على دكتوراه بالكلية قبل 5 فبراير 2027 واذكر المنحة بخانة مصدر التمويل.
+- عبّي نموذج Funding Starter قبل 11 مارس 2027 (مع مراجعَين).
+- ارفع باقي الأوراق قبل 18 مارس 2027.
+
+آخر موعد: 5 فبراير 2027 لطلب الدكتوراه (والأوراق النهائية 18 مارس 2027).',
+  'منح دراسية',
+  'جامعة لانكستر',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-02-05',
+  '5 فبراير 2027',
+  false, false, true,
+  'https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/postgraduate-funding/ahrc-studentships-and-fhass-doctoral-studentships/',
+  'https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/postgraduate-funding/ahrc-studentships-and-fhass-doctoral-studentships/',
+  'Lancaster University', 'https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/postgraduate-funding/ahrc-studentships-and-fhass-doctoral-studentships/',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'lancaster-ahrc-fhass-doctoral-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'lancaster-ahrc-fhass-doctoral-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'lancaster-ahrc-fhass-doctoral-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه من مجلس AHRC بجامعة نوتنغهام (الآداب والعلوم الإنسانية) =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nottingham-ahrc-dla-2027',
+  'منح الدكتوراه من مجلس AHRC بجامعة نوتنغهام (الآداب والعلوم الإنسانية)',
+  true,
+  'جامعة نوتنغهام بتقدّم منح دكتوراه بالآداب والعلوم الإنسانية من مجلس AHRC لمشاريع بيقترحها الطالب، مفتوحة للدوليين، للبدء أكتوبر 2027.',
+  'منح AHRC Doctoral Landscape Award (DLA) من جامعة نوتنغهام (University of Nottingham) ببريطانيا.
+
+مين بقدر يقدّم؟
+- حامل ماجستير (أو بيخلّصه قبل البداية) أو خبرة مهنية أو إبداعية مكافئة.
+- طلاب بريطانيين ودوليين؛ لحد 30% من المنح للدوليين، ولازم يسكنوا ببريطانيا.
+- مش مؤهل إذا معك دكتوراه أو بتدرسها.
+
+شو بتغطي؟
+- الرسوم بسعر UKRI، وراتب معيشة، ومنحة دعم بحث، لمدة 42 شهر.
+- UKRI ما بيغطي فرق الرسوم الدولية، والجامعة ممكن تغطيه لدخول 2027.
+
+كيف تقدّم؟
+- اختار 2-3 مشرفين، وقدّم على الدكتوراه بنوتنغهام (يفضّل قبل 1 ديسمبر)، وبعدين عبّي نموذج التمويل مع مقترح المشروع ونموذج دعم المشرف.
+
+آخر موعد: 19 يناير 2027 (12 ظهرًا بتوقيت بريطانيا).',
+  'منح دراسية',
+  'جامعة نوتنغهام',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-01-19',
+  '19 يناير 2027',
+  false, false, true,
+  'https://www.nottingham.ac.uk/arts/documents/ahrc-studentships/2027-ahrc-dla-applicant-guidance-notes.pdf',
+  'https://www.nottingham.ac.uk/arts/documents/ahrc-studentships/2027-ahrc-dla-applicant-guidance-notes.pdf',
+  'University of Nottingham', 'https://www.nottingham.ac.uk/arts/documents/ahrc-studentships/2027-ahrc-dla-applicant-guidance-notes.pdf',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nottingham-ahrc-dla-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'nottingham-ahrc-dla-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nottingham-ahrc-dla-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== دكتوراه ممولة بمدرسة ماكس بلانك الدولية لعلوم الجينوم بغوتنغن =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imprs-genome-science-gottingen-2027',
+  'دكتوراه ممولة بمدرسة ماكس بلانك الدولية لعلوم الجينوم بغوتنغن',
+  true,
+  'مدرسة IMPRS لعلوم الجينوم بغوتنغن، ألمانيا، بتقدّم وظائف دكتوراه ممولة بالكامل بالجينوم والبيولوجيا الجزيئية، للبدء صيف أو خريف 2027.',
+  'International Max Planck Research School for Genome Science (IMPRS-GS) بجامعة غوتنغن ومعهد ماكس بلانك، ألمانيا.
+
+مين بقدر يقدّم؟
+- حاملي ماجستير بمجالات قريبة (أحياء، بيوكيمياء، معلوماتية حيوية...)، والمدرسة دولية وبتستقبل متقدمين من كل العالم.
+- بتختار لحد 5 مشرفين ومشاريع، وكل مشروع إله متطلبات.
+
+شو بتغطي؟
+- وظائف دكتوراه ممولة بالكامل حسب الإعلان الرسمي.
+- من المشاريع: الطب الدقيق، الخلايا الجذعية، السرطان، التنظيم الجيني والوراثي، الشيخوخة الخلوية.
+
+كيف تقدّم؟
+- عن طريق أداة التقديم الأونلاين على صفحة البرنامج. للاستفسار: imprs-gs@mpinat.mpg.de.
+
+آخر موعد: 15 يناير 2027.',
+  'منح دراسية',
+  'مدرسة ماكس بلانك الدولية لعلوم الجينوم',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://www.uni-goettingen.de/de/557720.html',
+  'https://www.uni-goettingen.de/de/557720.html',
+  'University of Göttingen / IMPRS-GS', 'https://www.uni-goettingen.de/de/557720.html',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imprs-genome-science-gottingen-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'imprs-genome-science-gottingen-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imprs-genome-science-gottingen-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== دكتوراه ممولة بمدرسة ماكس بلانك الدولية لعلوم النبات بكولونيا =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imprs-plant-sciences-cologne-2027',
+  'دكتوراه ممولة بمدرسة ماكس بلانك الدولية لعلوم النبات بكولونيا',
+  true,
+  'مدرسة IMPRS لعلوم النبات بكولونيا، ألمانيا، بتقدّم وظائف دكتوراه ممولة بالكامل لـ 3 سنين لمتقدمين من كل الدول.',
+  'International Max Planck Research School (IMPRS) for Plant Sciences، بمعهد ماكس بلانك لأبحاث تربية النبات وجامعة كولونيا، ألمانيا (دعوة 2027).
+
+مين بقدر يقدّم؟
+- المدرسة بتشجّع متقدمين من كل الدول.
+- ماجستير أو ما يعادله (4-5 سنين دراسة جامعية بمجال قريب)، ومش لازم يكون خلص وقت التقديم بس قبل البداية.
+- إنجليزي جيد، وشهادة TOEFL أو IELTS مفضّلة مش إجبارية.
+
+شو بتغطي؟
+- وظائف دكتوراه ممولة بالكامل لمدة 3 سنين مع إمكانية تمديد.
+
+كيف تقدّم؟
+- بس عن طريق بوابة gradschool.mpipz.mpg.de، والمراجعين بيبعثوا رسائلهم قبل 19 يناير 2027.
+
+آخر موعد: 5 يناير 2027 (11:59 مساءً بتوقيت وسط أوروبا). الموعد قريب، فقدّم بسرعة.',
+  'منح دراسية',
+  'مدرسة ماكس بلانك الدولية لعلوم النبات',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-05',
+  '5 يناير 2027',
+  false, false, true,
+  'https://www.mpipz.mpg.de/imprs/imprs-application',
+  'https://www.mpipz.mpg.de/imprs/imprs-application',
+  'Max Planck Institute for Plant Breeding Research', 'https://www.mpipz.mpg.de/imprs/imprs-application',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imprs-plant-sciences-cologne-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'imprs-plant-sciences-cologne-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imprs-plant-sciences-cologne-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== منح الدكتوراه من الحكومة الإيرلندية وHardiman بجامعة غالواي =====
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'galway-goi-hardiman-phd-2027',
+  'منح الدكتوراه من الحكومة الإيرلندية وHardiman بجامعة غالواي',
+  true,
+  'جامعة غالواي بإيرلندا بتقدّم منح دكتوراه لكل الجنسيات بتغطي الرسوم كاملة وراتب 25 ألف يورو بالسنة لأربع سنين، للبدء سبتمبر 2027.',
+  'برنامج University of Galway Government of Ireland Scholarships PhD (ومنح Hardiman) من جامعة غالواي (University of Galway) بإيرلندا، لسنة 2027.
+
+مين بقدر يقدّم؟
+- كل الجنسيات، بكل التخصصات.
+- لازم مشرف بجامعة غالواي، ودرجة أولى أو 2:1 أو ماجستير (أو ما يعادلها)، وشروط اللغة الإنجليزية.
+
+شو بتغطي؟
+- راتب 25,000 يورو بالسنة لأربع سنين.
+- إعفاء كامل من الرسوم (للأوروبيين وغير الأوروبيين) وتكاليف بحث. رسوم الطالب السنوية (levy) على حسابك.
+
+كيف تقدّم؟
+- تواصل مع مشرف مبكرًا: إبداء الاهتمام قبل 8 يناير 2027، والنماذج للمشرف قبل 2 فبراير 2027، والمشرف بيقدّم الطلب على نظام CRIS.
+
+آخر موعد: 5 فبراير 2027 (5 مساءً بتوقيت إيرلندا) لتقديم المشرف. البداية 1 سبتمبر 2027.',
+  'منح دراسية',
+  'جامعة غالواي',
+  'إيرلندا',
+  'FULLY_FUNDED',
+  '2027-02-05',
+  '5 فبراير 2027 (إبداء الاهتمام 8 يناير)',
+  false, false, true,
+  'https://universityofgalway.ie/galwayphd/',
+  'https://universityofgalway.ie/galwayphd/',
+  'University of Galway', 'https://universityofgalway.ie/galwayphd/',
+  '2026-12-26 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'galway-goi-hardiman-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'galway-goi-hardiman-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'galway-goi-hardiman-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
