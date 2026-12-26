@@ -42,4 +42,4 @@
    أو `https://api.ashbyhq.com/posting-api/job-board/<board>`) مع نبذة عربية قصيرة، وأعد تشغيل discover.py.
    الهدف 20 كل يوم؛ إذا ما قدرت بعد هيك، انشر الأقل واذكر السبب بالـ PR.
 
-AUTO_MERGE: no
+AUTO_MERGE: yes
