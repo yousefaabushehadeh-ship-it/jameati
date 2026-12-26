@@ -37,6 +37,8 @@ public class RateLimitFilter extends OncePerRequestFilter {
   protected boolean shouldNotFilter(HttpServletRequest request) {
     if (!"POST".equals(request.getMethod())) return true;
     var path = request.getRequestURI();
+    // refresh/logout بيصيروا تلقائيًا مع كل فتح صفحة وما بينفعوا لتخمين الباسوورد، فما بنحسبهم
+    if (path.equals("/api/v1/auth/refresh") || path.equals("/api/v1/auth/logout")) return true;
     return !path.startsWith("/api/v1/auth/") && !path.equals("/api/v1/public/support/contact");
   }
 

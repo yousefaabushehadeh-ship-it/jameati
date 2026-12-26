@@ -266,6 +266,11 @@ code { background: var(--sky-soft); color: var(--navy); padding: .1rem .45rem; b
 .auth-card h1 { font-size: 1.85rem; margin-bottom: .25rem; }
 .auth-sub { color: var(--muted); font-size: .93rem; margin-bottom: 1.6rem; }
 .auth-row { display: flex; justify-content: space-between; align-items: center; font-size: .9rem; }
+.auth-tips { margin: .4rem 0 1rem; padding-inline-start: 1.2rem; color: var(--muted); font-size: .9rem; line-height: 1.9; }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.pw-wrap { position: relative; }
+.pw-wrap input { width: 100%; padding-right: 4.8rem; }
+.pw-toggle { position: absolute; right: .5rem; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--sky, #0ea5e9); font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; padding: .3rem .5rem; }
 .auth-alt { text-align: center; color: var(--muted); font-size: .9rem; margin: 1.2rem 0 0; }
 .form { display: flex; flex-direction: column; gap: 1.05rem; }
 .form-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
