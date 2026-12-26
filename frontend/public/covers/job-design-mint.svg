@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cc8b4"/><stop offset="1" stop-color="#b9ecdf"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="710" cy="420" r="190" fill="rgba(255,255,255,.3)"/>
+<circle cx="100" cy="340" r="110" fill="rgba(255,255,255,.3)"/>
+<path d="M0 302 Q 200 287 400 335 T 800 310 V400 H0Z" fill="rgba(255,255,255,.3)"/>
+<circle cx="634" cy="299" r="5" fill="rgba(255,255,255,.3)"/><circle cx="325" cy="24" r="5" fill="rgba(255,255,255,.3)"/><circle cx="143" cy="87" r="4" fill="rgba(255,255,255,.3)"/><circle cx="515" cy="145" r="4" fill="rgba(255,255,255,.3)"/><circle cx="437" cy="318" r="4" fill="rgba(255,255,255,.3)"/><circle cx="606" cy="57" r="4" fill="rgba(255,255,255,.3)"/><circle cx="85" cy="181" r="5" fill="rgba(255,255,255,.3)"/><circle cx="349" cy="274" r="3" fill="rgba(255,255,255,.3)"/><circle cx="588" cy="285" r="3" fill="rgba(255,255,255,.3)"/><circle cx="433" cy="244" r="3" fill="rgba(255,255,255,.3)"/><circle cx="720" cy="296" r="4" fill="rgba(255,255,255,.3)"/><circle cx="171" cy="271" r="5" fill="rgba(255,255,255,.3)"/><circle cx="101" cy="282" r="4" fill="rgba(255,255,255,.3)"/><circle cx="657" cy="126" r="5" fill="rgba(255,255,255,.3)"/>
+<ellipse cx="400" cy="336" rx="190" ry="14" fill="rgba(0,0,0,.12)"/>
+<path d="M330 90 c-90 0-130 70-120 130 c10 56 70 96 130 90 c30-3 30-30 18-44 c-12-14-4-34 18-34 h40 c40 0 64-30 54-70 c-14-50-70-72-140-72z" fill="#ffffff"/>
+<circle cx="270" cy="190" r="18" fill="#f2678a"/><circle cx="300" cy="140" r="18" fill="#f0b93b"/><circle cx="360" cy="124" r="18" fill="#3bb0ea"/><circle cx="420" cy="150" r="18" fill="#5fcf8f"/><circle cx="276" cy="250" r="18" fill="#0b2b63"/>
+<g transform="translate(540 210) rotate(35)"><rect x="-14" y="-120" width="28" height="170" rx="6" fill="#0b2b63"/><rect x="-14" y="-120" width="28" height="30" rx="6" fill="#f0b93b"/><path d="M-14 50 L0 86 L14 50z" fill="#f5d9a8"/><path d="M-5 74 L0 86 L5 74z" fill="#0b2b63"/></g>
+<path d="M470 300 C 520 260, 590 330, 640 280" stroke="#ffffff" stroke-width="5" fill="none"/>
+<rect x="462" y="292" width="16" height="16" rx="3" fill="#ffffff"/><rect x="632" y="272" width="16" height="16" rx="3" fill="#ffffff"/>
+<path transform="translate(620 110) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/></svg>

@@ -6,6 +6,7 @@ import { CATALOG, num } from '../lib/format';
 import { useSeo } from '../lib/seo';
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
+import { jobCoversForList } from '../lib/covers';
 import { REMOTE_JOBS_CATEGORY, packageMessage, waLink } from '../lib/remoteWork';
 
 const SORTS = [['createdAt,desc', 'الأحدث'], ['views,desc', 'الأكثر مشاهدة'], ['rating,desc', 'الأعلى تقييمًا']];
@@ -25,6 +26,7 @@ export default function CatalogList({ type }) {
     })}`),
     [type, q, category, sort]
   );
+  const jobCovers = type === 'JOB' ? jobCoversForList(res.items) : [];
 
   const set = (k, v) => {
     const next = new URLSearchParams(params);
@@ -69,7 +71,7 @@ export default function CatalogList({ type }) {
         </div>
         {res.error && <ErrorBox error={res.error} onRetry={res.reload} />}
         {!res.loading && !res.error && res.items.length === 0 && <Empty />}
-        <div className="grid">{res.items.map((it) => <CatalogCard key={it.id} type={type} item={it} />)}</div>
+        <div className="grid">{res.items.map((it, i) => <CatalogCard key={it.id} type={type} item={it} cover={jobCovers[i]} />)}</div>
         {res.loading && <Loading />}
         {!res.loading && res.hasMore && (
           <div className="pagination"><button className="btn btn-outline" onClick={res.more}>تحميل المزيد</button></div>

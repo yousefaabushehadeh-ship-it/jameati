@@ -65,3 +65,53 @@ export function coversForList(items = []) {
     return src;
   });
 }
+
+// ---------- صور الوظائف ----------
+// كل وظيفة بتاخذ رسمة حسب مجالها من عنوانها (برمجة، دعم، مبيعات، ترجمة...)، وإذا ما عرفنا المجال
+// بتاخذ رسمة عامة للعمل عن بُعد. الوظائف الجديدة اللي بتنزل كل يوم بتاخذ صورتها لحالها.
+const j = (m, ...bgs) => bgs.map((b) => `/covers/job-${m}-${b}.svg`);
+
+const JOB_TOPICS = [
+  [/translat|interpret|linguist|language|evaluator|annotat|locali[sz]|conversation specialist|ترجم|لغ/i, [...j('translate', 'gold', 'deep')]],
+  [/support|customer|success|service desk|helpdesk|call cent|billing|دعم|خدمة العملاء/i, [...j('headset', 'peach', 'sky')]],
+  [/secur|cyber|crypt|risk|أمن/i, [...j('shield', 'navy', 'mint')]],
+  [/design|\bux\b|\bui\b|graphic|brand|creative|تصميم/i, [...j('design', 'lilac', 'mint')]],
+  [/marketing|social media|\bseo\b|growth|community|developer relations|devrel|تسويق/i, [...j('megaphone', 'peach', 'lilac')]],
+  [/sales|account exec|business develop|\bbdr\b|\bsdr\b|partner|revenue|gtm|مبيعات/i, [...j('chart', 'ice', 'lilac')]],
+  [/financ|finops|account(ant|ing)|tax|payroll|procure|treasur|محاسب|مالي/i, [...j('finance', 'ice', 'deep')]],
+  [/\bhr\b|human resources|talent|recruit|people|موارد بشرية|توظيف/i, [...j('people', 'ice', 'gold')]],
+  [/legal|compliance|contract|counsel|lawyer|government affairs|قانون/i, [...j('writing', 'gold', 'sky'), ...j('board', 'peach')]],
+  [/author|writer|content|editor|copy|documentation|كاتب|محتوى/i, [...j('writing', 'gold', 'sky')]],
+  [/product manager|project manager|program manager|product lead|operations|coordinator|planning|مدير مشروع|عمليات/i, [...j('board', 'sky', 'peach'), ...j('video', 'gold')]],
+  [/cloud|infra|devops|sre|site reliab|platform|kubernetes|k8s|storage|network|database|distributed|mlops|سحاب/i, [...j('cloud', 'sky', 'deep'), ...j('code', 'navy')]],
+  [/engineer|developer|software|program|kernel|backend|frontend|full.?stack|web|python|golang|data|\bai\b|مطور|مبرمج|برمج|مهندس/i, [...j('code', 'navy', 'sky', 'mint'), ...j('cloud', 'sky'), ...j('home', 'mint')]],
+];
+
+const JOB_GENERAL = [...j('home', 'ice', 'mint'), ...j('video', 'gold', 'lilac'), ...j('board', 'sky'), ...j('people', 'ice')];
+
+function jobPool(it) {
+  const text = `${it.title || ''} ${it.arabicTitle || ''}`;
+  return JOB_TOPICS.find(([re]) => re.test(text))?.[1] || JOB_GENERAL;
+}
+
+export function jobCover(it = {}) {
+  if (it.image) return it.image;
+  const pool = jobPool(it);
+  return pool[hash(String(it.slug || it.id || it.title || '')) % pool.length];
+}
+
+// للقائمة: إذا نفس الصورة بالضبط طلعت بآخر 3 كروت بناخذ نسخة ثانية من نفس المجال
+export function jobCoversForList(items = []) {
+  const recent = [];
+  return items.map((it) => {
+    let src = jobCover(it);
+    if (!it.image) {
+      const pool = jobPool(it);
+      const start = pool.indexOf(src);
+      src = pool.map((_, k) => pool[(start + k) % pool.length]).find((c) => !recent.includes(c)) || src;
+    }
+    recent.push(src);
+    if (recent.length > 3) recent.shift();
+    return src;
+  });
+}

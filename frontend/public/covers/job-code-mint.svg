@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cc8b4"/><stop offset="1" stop-color="#b9ecdf"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="710" cy="420" r="190" fill="rgba(255,255,255,.3)"/>
+<circle cx="150" cy="60" r="110" fill="rgba(255,255,255,.3)"/>
+<path d="M0 315 Q 200 299 400 312 T 800 316 V400 H0Z" fill="rgba(255,255,255,.3)"/>
+<circle cx="171" cy="366" r="5" fill="rgba(255,255,255,.3)"/><circle cx="386" cy="106" r="5" fill="rgba(255,255,255,.3)"/><circle cx="749" cy="358" r="5" fill="rgba(255,255,255,.3)"/><circle cx="206" cy="216" r="4" fill="rgba(255,255,255,.3)"/><circle cx="652" cy="239" r="5" fill="rgba(255,255,255,.3)"/><circle cx="615" cy="42" r="5" fill="rgba(255,255,255,.3)"/><circle cx="562" cy="298" r="5" fill="rgba(255,255,255,.3)"/><circle cx="552" cy="114" r="5" fill="rgba(255,255,255,.3)"/><circle cx="406" cy="246" r="3" fill="rgba(255,255,255,.3)"/><circle cx="542" cy="85" r="3" fill="rgba(255,255,255,.3)"/><circle cx="74" cy="373" r="3" fill="rgba(255,255,255,.3)"/><circle cx="643" cy="314" r="4" fill="rgba(255,255,255,.3)"/><circle cx="533" cy="133" r="5" fill="rgba(255,255,255,.3)"/><circle cx="563" cy="289" r="3" fill="rgba(255,255,255,.3)"/>
+<ellipse cx="400" cy="334" rx="200" ry="14" fill="rgba(0,0,0,.12)"/>
+<rect x="230" y="96" width="300" height="210" rx="16" fill="#0b2b63"/><rect x="230" y="96" width="300" height="36" rx="16" fill="#1d4d97"/><rect x="230" y="118" width="300" height="14" fill="#1d4d97"/>
+<circle cx="254" cy="114" r="6" fill="#f2678a"/><circle cx="274" cy="114" r="6" fill="#f0b93b"/><circle cx="294" cy="114" r="6" fill="#5fcf8f"/>
+<path d="M300 186 l-28 26 28 26" stroke="#3bb0ea" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460 186 l28 26 -28 26" stroke="#3bb0ea" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M398 172 l-30 82" stroke="#f0b93b" stroke-width="10" stroke-linecap="round"/>
+<rect x="262" y="270" width="70" height="10" rx="5" fill="#ffffff55"/><rect x="342" y="270" width="110" height="10" rx="5" fill="#5fcf8f"/>
+<g transform="translate(570 230)"><circle r="44" fill="#ffffff"/><path d="M0-44 v-12 M0 44 v12 M-44 0 h-12 M44 0 h12 M31-31 l9-9 M-31 31 l-9 9 M31 31 l9 9 M-31-31 l-9-9" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/><circle r="18" fill="#3bb0ea"/></g>
+<path transform="translate(200 110) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/><path transform="translate(600 110) scale(0.8)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#f0b93b"/></svg>

@@ -7,6 +7,7 @@ import { useAuth } from '../lib/auth';
 import Icon from '../components/Icon';
 import { CatalogCard, Loading, LockedStrip, OpportunityGrid, SectionHead } from '../components/ui';
 import { CATALOG } from '../lib/format';
+import { jobCoversForList } from '../lib/covers';
 import ParentCompany from '../components/ParentCompany';
 import { CURRENCIES, REMOTE_PACKAGES, detectCurrency, packageMessage, waLink } from '../lib/remoteWork';
 
@@ -14,12 +15,13 @@ function CatalogSection({ type, wide }) {
   const cfg = CATALOG[type];
   const res = useFetch(() => get(`/public/catalog/${type}/homepage?requestedLimit=${wide ? 2 : 4}`), [type]);
   const items = pageOf(res.data).items;
+  const jobCovers = jobCoversForList(items);
   if (!res.loading && !items.length) return null;
   return (
     <section className="container section">
       <SectionHead icon={cfg.icon} eyebrow={cfg.eyebrow} title={cfg.homeTitle} sub={cfg.homeSub} more={cfg.more} moreTo={cfg.path} />
       {res.loading ? <Loading /> : (
-        <div className={`grid ${wide ? 'grid-2' : ''}`}>{items.map((it) => <CatalogCard key={it.id} type={type} item={it} />)}</div>
+        <div className={`grid ${wide ? 'grid-2' : ''}`}>{items.map((it, i) => <CatalogCard key={it.id} type={type} item={it} cover={type === 'JOB' ? jobCovers[i] : undefined} />)}</div>
       )}
     </section>
   );

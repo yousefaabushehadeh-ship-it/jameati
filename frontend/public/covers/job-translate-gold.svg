@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c95a"/><stop offset="1" stop-color="#fde7a8"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#g)"/>
+<circle cx="120" cy="420" r="190" fill="rgba(255,255,255,.35)"/>
+<circle cx="100" cy="60" r="110" fill="rgba(255,255,255,.35)"/>
+<path d="M0 311 Q 200 262 400 332 T 800 320 V400 H0Z" fill="rgba(255,255,255,.35)"/>
+<circle cx="306" cy="137" r="4" fill="rgba(255,255,255,.35)"/><circle cx="480" cy="300" r="3" fill="rgba(255,255,255,.35)"/><circle cx="123" cy="136" r="5" fill="rgba(255,255,255,.35)"/><circle cx="529" cy="172" r="5" fill="rgba(255,255,255,.35)"/><circle cx="551" cy="60" r="3" fill="rgba(255,255,255,.35)"/><circle cx="481" cy="279" r="4" fill="rgba(255,255,255,.35)"/><circle cx="458" cy="360" r="3" fill="rgba(255,255,255,.35)"/><circle cx="335" cy="300" r="5" fill="rgba(255,255,255,.35)"/><circle cx="344" cy="53" r="5" fill="rgba(255,255,255,.35)"/><circle cx="197" cy="341" r="3" fill="rgba(255,255,255,.35)"/><circle cx="766" cy="192" r="5" fill="rgba(255,255,255,.35)"/><circle cx="227" cy="90" r="5" fill="rgba(255,255,255,.35)"/><circle cx="761" cy="112" r="4" fill="rgba(255,255,255,.35)"/><circle cx="698" cy="360" r="4" fill="rgba(255,255,255,.35)"/>
+<ellipse cx="400" cy="336" rx="190" ry="14" fill="rgba(0,0,0,.12)"/>
+<g transform="translate(220 90)"><rect width="200" height="140" rx="28" fill="#0b2b63"/><path d="M50 140 l-10 34 44-34" fill="#0b2b63"/>
+<text x="100" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="76" fill="#ffffff">Aa</text></g>
+<g transform="translate(380 160)"><rect width="200" height="140" rx="28" fill="#ffffff"/><path d="M150 140 l10 34 -44-34" fill="#ffffff"/>
+<text x="100" y="104" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-weight="700" font-size="96" fill="#3bb0ea">ع</text></g>
+<path d="M440 110 c40 0 70 16 80 44 M520 154 l4-22 M520 154 l-22-4" stroke="#f0b93b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M360 300 c-40 0-70-12-84-38 M276 262 l-2 22 M276 262 l22 2" stroke="#f0b93b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path transform="translate(620 100) scale(1)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/><path transform="translate(190 280) scale(0.8)" d="M0-14 C2-4 4-2 14 0 C4 2 2 4 0 14 C-2 4-4 2-14 0 C-4-2-2-4 0-14Z" fill="#ffffff"/></svg>
