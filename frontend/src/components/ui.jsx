@@ -2,7 +2,7 @@ import { Link, Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { FUNDING, STATUS, deadlineText, isClosed, CATALOG, num, restrictedTo } from '../lib/format';
 import Icon from './Icon';
-import { coverFor, coversForList } from '../lib/covers';
+import { coverFor, coversForList, jobCover } from '../lib/covers';
 
 export const Loading = () => <div className="loading"><span className="spinner" /> جاري التحميل…</div>;
 
@@ -79,13 +79,14 @@ export function OpportunityCard({ o, cover }) {
   );
 }
 
-export function CatalogCard({ type, item }) {
+export function CatalogCard({ type, item, cover }) {
   const cfg = CATALOG[type];
+  const image = type === 'JOB' ? cover || jobCover(item) : item.image;
   const to = `${cfg.path}/${item.slug}`;
   return (
     <article className="card item-card">
       <Link to={to} className="stretched" aria-label={item.title} />
-      <Media image={item.image} icon={cfg.icon} locked={item.accessLocked} chip={item.category} />
+      <Media image={image} icon={cfg.icon} locked={item.accessLocked} chip={item.category} brand={type === 'JOB'} />
       <div className="card-body">
         <h3 className="card-title">{item.title}</h3>
         {item.accessLocked ? <LockedFoot /> : (
