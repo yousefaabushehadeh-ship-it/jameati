@@ -22,3 +22,23 @@
 | 2026-12-25 | Canonical | Software Engineer - Python and K8s | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/3752633 |
 | 2026-12-25 | Canonical | Ubuntu Security Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/2925180 |
 | 2026-12-25 | Canonical | Travel Operations Specialist | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5075146 |
+| 2026-12-26 | RWS | AI Language Evaluators - Arabic (Saudi Arabia) | Riyadh | Riyadh,Jeddah,Makkah,Madinah,Dammam,Khobar,Dhahran, | https://jobs.lever.co/rws/906ae20d-b146-477a-a8ed-1eb5b3d7ce55 |
+| 2026-12-26 | Cohere | Forward Deployed Engineer, Infrastructure Specialist (Middle East) | Middle East; Dubai; United Arab Emirates; Saudi Arabia; Riya | https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af |
+| 2026-12-26 | Cohere | Forward Deployed Engineer, Agentic Platform | Middle East; Dubai; United Arab Emirates; Saudi Arabia; Riya | https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9 |
+| 2026-12-26 | Cohere | Government Affairs Lead - Middle East (UAE or Saudi Arabia based) | United Arab Emirates; Dubai; Saudi Arabia; Riyadh | https://jobs.ashbyhq.com/cohere/2dc8b505-128a-4bc8-b8c1-7084e7d26530 |
+| 2026-12-26 | Cohere | Technical Program Manager, AI Delivery (Dammam) | Saudi Arabia; Saudi Arabia, Eastern Province | https://jobs.ashbyhq.com/cohere/ab45a550-14a2-4a74-abfb-83688d4508c1 |
+| 2026-12-26 | Railway | Senior Infra Engineer: Observability | Global | https://jobs.ashbyhq.com/Railway/4856389c-44d8-4635-ba51-5fc1b8a49ca8 |
+| 2026-12-26 | Railway | Senior Infra Engineer: Baremetal Orchestration | Global | https://jobs.ashbyhq.com/Railway/d93c8794-6058-4295-83a0-092b05664f34 |
+| 2026-12-26 | Supabase | Support Engineer (EMEA - Weekends) | Remote, EMEA | https://jobs.ashbyhq.com/supabase/590a0742-97f1-47f4-81a2-567efc939ae2 |
+| 2026-12-26 | Supabase | Database Support Engineer (EMEA) | Remote, EMEA | https://jobs.ashbyhq.com/supabase/3889002e-536e-4046-a330-70e942b0cc96 |
+| 2026-12-26 | GitLab | Staff Backend Engineer (Go), Application Lifecycle | Remote, United Kingdom; EMEA | https://job-boards.greenhouse.io/gitlab/jobs/8982684002 |
+| 2026-12-26 | OKX | Senior Legal Analyst | EMEA; Remote Roles - EMEA | https://job-boards.greenhouse.io/okx/jobs/8044329003 |
+| 2026-12-26 | OKX | Head of Marketing Compliance | EMEA; Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8016694003 |
+| 2026-12-26 | OKX | Senior Compliance Manager, Derivatives Trade Reporting | Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8203038003 |
+| 2026-12-26 | OKX | Social & Motion Brand Designer | London, England, United Kingdom; Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8223101003 |
+| 2026-12-26 | OKX | Head of Tax Information Reporting | EMEA; Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8066179003 |
+| 2026-12-26 | Canonical | Regional HR Manager - EMEA | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/6180909 |
+| 2026-12-26 | Canonical | Technical Product Marketing Manager - Cybersecurity | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/6793868 |
+| 2026-12-26 | Canonical | Software Engineer - Solutions Engineering | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/3290946 |
+| 2026-12-26 | Canonical | Senior Security Operations Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5391149 |
+| 2026-12-26 | Canonical | Kernel Build Automation Engineer - Ubuntu Linux | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/7334725 |
