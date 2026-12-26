@@ -39,6 +39,14 @@ services:
       MAIL_FRONTEND_URL: https://${SITE_DOMAIN}
       SITE_URL: https://${SITE_DOMAIN}
       MPGS_FRONTEND_RETURN_URL: https://${SITE_DOMAIN}
+      # إيميل (لروابط "نسيت كلمة المرور" وتأكيد البريد). بيتعبّى بـ: bash deploy/hetzner/set-mail.sh
+      SPRING_MAIL_HOST: ${SMTP_HOST:-localhost}
+      SPRING_MAIL_PORT: ${SMTP_PORT:-1025}
+      SPRING_MAIL_USERNAME: ${SMTP_USERNAME:-}
+      SPRING_MAIL_PASSWORD: ${SMTP_PASSWORD:-}
+      SPRING_MAIL_SMTP_AUTH: ${SMTP_AUTH:-false}
+      SPRING_MAIL_STARTTLS_ENABLE: ${SMTP_STARTTLS:-false}
+      MAIL_FROM: ${MAIL_FROM:-no-reply@jameati.local}
       BOOTSTRAP_ADMIN_ENABLED: ${BOOTSTRAP_ADMIN_ENABLED:-false}
       BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL:-}
       BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:-}

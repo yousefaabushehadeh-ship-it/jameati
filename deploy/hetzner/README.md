@@ -48,6 +48,11 @@ cd ~/jameati && git pull && bash deploy/hetzner/set-domain.sh example.com
 cd jameati && bash deploy/hetzner/setup.sh
 ```
 
+## باسوورد الأدمن والإيميل
+- نسيت باسوورد الأدمن؟ على السيرفر: `bash ~/jameati/deploy/hetzner/rotate-secrets.sh admin`. بيعمل باسوورد جديد، بيجرب الدخول فيه بنفسه، وبيقلك إذا نجح.
+- عشان توصل روابط "نسيت كلمة المرور" للمستخدمين لازم إيميل يبعت منه: `bash ~/jameati/deploy/hetzner/set-mail.sh`
+  (مع Gmail: فعّل التحقق بخطوتين، وبعدين اعمل App Password من https://myaccount.google.com/apppasswords وحطه لما يسألك).
+
 ## أوامر مفيدة
 ```
 docker compose -f deploy/hetzner/docker-compose.yml --env-file deploy/hetzner/.env ps
