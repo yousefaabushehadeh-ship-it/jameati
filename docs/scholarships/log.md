@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-27 | tcd-empower-phd-2027 | إيرلندا | ALL | https://www.tcd.ie/graduatestudies/awards/empower/
+2026-12-27 | turkiye-burslari-2027 | تركيا | ALL | https://www.turkiyeburslari.gov.tr/calendar
+2026-12-27 | ytb-isdb-joint-scholarship-2027 | تركيا | ALL | https://turkiyeburslari.gov.tr/duyurular/ytb-islam-kalkinma-bankasi-isdb-ortak-burs-programi-2027-basvuru-donemi-128
+2026-12-27 | edinburgh-divinity-phd-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/divinity/school-scholarships
+2026-12-27 | stias-iso-lomso-2028 | جنوب أفريقيا | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.stias.ac.za/fellowships/apply/iso-lomso/
+2026-12-27 | glasgow-african-excellence-2027 | بريطانيا | الجزائر، مصر، ليبيا، المغرب، تونس، السودان، موريتانيا | https://www.gla.ac.uk/scholarships/universityofglasgowafricanexcellenceaward
+2026-12-27 | bristol-vc-scholarship-ug-2027 | بريطانيا | ALL | https://bristol.ac.uk/students/support/finances/scholarships/vc-scholarship
+2026-12-27 | edinburgh-law-ewen-cameron-phd-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/law/law-cameron
+2026-12-27 | edinburgh-eca-phd-scholarships-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/edinburgh-college-of-art/school-scholarships
+2026-12-27 | edinburgh-cahss-research-awards-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/cross-disciplinary/college-awards
+2026-12-27 | aims-ai-for-science-masters-2027 | جنوب أفريقيا | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://ai.aims.ac.za/
+2026-12-27 | edinburgh-gtf-big-maths-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-undergraduates/international-and-eu-students/global
+2026-12-27 | dcu-empower-phd-2027 | إيرلندا | ALL | https://www.dcu.ie/empower-signup
+2026-12-27 | academia-sinica-tiip-2027 | تايوان | ALL | https://tigpsip.apps.sinica.edu.tw/pageEligibility.php
+2026-12-27 | scripts-bgts-doctoral-2027 | ألمانيا | ALL | https://www.scripts-berlin.eu/birt/bgts/bgts-application/index.html
+2026-12-27 | mpia-summer-internship-2027 | ألمانيا | ALL | https://www.mpia.de/en/careers/internships/summer
+2026-12-27 | vbc-summer-school-2027 | النمسا | ALL | https://training.vbc.ac.at/how-to-apply/
+2026-12-27 | crassh-global-south-fellowships-2028 | بريطانيا | مصر، الأردن، لبنان، سوريا، العراق، فلسطين، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.crassh.cam.ac.uk/research/fellowships/global-south-fellowships/
+2026-12-27 | imprs-microbial-life-marburg-2027 | ألمانيا | ALL | https://imprs-marburg.mpg.de/
+2026-12-27 | unesco-china-great-wall-fellowships-2027 | الصين | الجزائر، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، فلسطين، السودان، سوريا، تونس، اليمن | https://www.unesco.org/en/fellowships/greatwall
 2026-12-26 | western-intl-presidents-entrance-2027 | كندا | ALL | https://www.registrar.uwo.ca/Student_finances/scholarships_awards/admission/national_scholarship_program.html
 2026-12-26 | edinburgh-doctoral-college-phd-2027 | بريطانيا | ALL | https://registryservices.ed.ac.uk/student-funding/postgraduate/international/doctoral-college
 2026-12-26 | st-andrews-cs-phd-scholarships-2027 | بريطانيا | ALL | https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/school-of-computer-science/school-of-computer-science-pgr-scholarships/
