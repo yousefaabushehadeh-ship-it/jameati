@@ -42,3 +42,23 @@
 | 2026-12-26 | Canonical | Software Engineer - Solutions Engineering | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/3290946 |
 | 2026-12-26 | Canonical | Senior Security Operations Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5391149 |
 | 2026-12-26 | Canonical | Kernel Build Automation Engineer - Ubuntu Linux | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/7334725 |
+| 2026-12-27 | Canonical | Sales Development Representative (Arabic Speaker) | Home based - EMEA; Home Based - Americas; Home Based - Asia  | https://job-boards.greenhouse.io/canonical/jobs/7668160 |
+| 2026-12-27 | Canonical | Entry-level communications specialist | Home based - EMEA; Remote Based | https://job-boards.greenhouse.io/canonical/jobs/5152303 |
+| 2026-12-27 | Canonical | Junior Ads Specialist | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/6642933 |
+| 2026-12-27 | Canonical | Accountant | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/5569916 |
+| 2026-12-27 | Canonical | Distributed Systems Testing Software Engineer, Python / Go | Home Based - Americas; Home based - EMEA; Home Based - Ameri | https://job-boards.greenhouse.io/canonical/jobs/2969042 |
+| 2026-12-27 | Superside | Account Director | Global | Global | remote | https://jobs.lever.co/superside/164e09f2-41db-469a-ac65-c9036247a3a3 |
+| 2026-12-27 | Superside | AI Creative Technologist | EMEA | EMEA | remote | https://jobs.lever.co/superside/2e3f7ff5-8b1e-45e3-bbdc-65ab16c291e1 |
+| 2026-12-27 | Superside | Creative (Motion Design) | Global | Global | remote | https://jobs.lever.co/superside/b714cc57-df70-483e-be78-5cd898339e9a |
+| 2026-12-27 | Superside | Senior Account Manager | Global | Global | remote | https://jobs.lever.co/superside/9951089c-3c7a-4d18-bd90-594b31c6cd3a |
+| 2026-12-27 | Superside | Senior Performance Strategist | Global | Global | remote | https://jobs.lever.co/superside/f82bcaab-687c-4cfc-90ca-52259d498a29 |
+| 2026-12-27 | Polygon Labs | Platform Engineer | EMEA - Remote | https://jobs.ashbyhq.com/polygon-labs/bd4f73d1-08b5-410a-9c7a-34a2f65ac45a |
+| 2026-12-27 | Polygon Labs | AI Platform Engineer | EMEA - Remote; USA - Remote | https://jobs.ashbyhq.com/polygon-labs/ec7277f7-4757-4863-967c-eecaee0d0740 |
+| 2026-12-27 | Polygon Labs | Senior Rust Engineer | EMEA - Remote; Americas - Remote; APAC - Remote | https://jobs.ashbyhq.com/polygon-labs/b07d2908-84a7-45b6-87d6-0b96f2f258d9 |
+| 2026-12-27 | OKX | Associate General Counsel | EMEA; Remote Roles - EMEA; EMEA; Sliema, Malta  | https://job-boards.greenhouse.io/okx/jobs/8042769003 |
+| 2026-12-27 | OKX | General Manager, Africa | EMEA; Remote Roles - EMEA | https://job-boards.greenhouse.io/okx/jobs/7987764003 |
+| 2026-12-27 | OKX | Senior Social Media Manager/Global Social Media Lead | London, England, United Kingdom; Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8223069003 |
+| 2026-12-27 | OKX | Principal Product Manager - Simple Trading, Growth & Retention | Remote Roles - EMEA; Sliema, Malta; EMEA | https://job-boards.greenhouse.io/okx/jobs/8010187003 |
+| 2026-12-27 | OKX | VIP Relationship Manager, Emerging Markets | South Africa (Remote); Remote Roles - EMEA | https://job-boards.greenhouse.io/okx/jobs/7731917003 |
+| 2026-12-27 | Supabase | Account Executive (German-Speaking) | Remote, EMEA; Europe | https://jobs.ashbyhq.com/supabase/a069c886-1107-408e-88b4-e1aa8d33d4bc |
+| 2026-12-27 | Supabase | Account Executive (ASEAN) | Remote, Global | https://jobs.ashbyhq.com/supabase/9a48e441-16c8-488d-a056-0e132f09d65d |
