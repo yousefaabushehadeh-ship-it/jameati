@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-28 | amgen-scholars-asia-2027 | اليابان / سنغافورة / الصين / الهند | البحرين، العراق، الأردن، الكويت، لبنان، عُمان، قطر، السعودية، فلسطين، سوريا، الإمارات، اليمن | https://amgenscholars.com/asia-program/
+2026-12-28 | soas-felix-non-indian-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.soas.ac.uk/study/student-life/finance/scholarships/felix-non-indian-scholarship
+2026-12-28 | birmingham-haywood-history-of-art-phd-2027 | بريطانيا | ALL | https://www.birmingham.ac.uk/study/scholarships-funding/haywood-doctoral-scholarship
+2026-12-28 | unesco-equatorial-guinea-women-scientists-2027 | أفريقيا (بلد الباحثة) | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa
+2026-12-28 | bi-msc-international-scholarship-2027 | النرويج | ALL | https://www.bi.no/en/programmes-and-individual-courses/scholarships/master-of-science-international-scholarship/
+2026-12-28 | bi-presidential-scholarship-2027 | النرويج | ALL | https://www.bi.no/en/programmes-and-individual-courses/scholarships/bi-presidential-scholarships
+2026-12-28 | bi-future-african-leader-2027 | النرويج | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.bi.no/en/programmes-and-individual-courses/scholarships/future-african-leader-scholarship/
+2026-12-28 | dalhousie-masters-research-scholarship-2027 | كندا | ALL | https://www.dal.ca/faculty/gradstudies/finance-your-studies/scholarships-bursaries/masters-research-scholarship.html
+2026-12-28 | imperial-aeronautics-msc-scholarship-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/department-of-aeronautics-msc-scholarship-20272028.php
+2026-12-28 | imperial-bioengineering-msc-bursary-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/msc-department-scholarship---bioengineering-20272028.php
+2026-12-28 | imperial-alex-fortescue-phd-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/alex-fortescue-phd-scholarship-20272028.php
+2026-12-28 | imperial-jean-alero-thomas-2027 | بريطانيا | ALL | https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/dr-jean-alero-thomas-scholarship-20272028.php
+2026-12-28 | royal-society-newton-international-2027 | بريطانيا | ALL | https://royalsociety.org/grants/newton-international/
+2026-12-28 | twas-fapesp-postdoc-2027 | البرازيل | ALL | https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries
+2026-12-28 | diw-berlin-graduate-center-phd-2027 | ألمانيا | ALL | https://www.diw.de/en/diw_01.c.799242.en/application.html
+2026-12-28 | mannheim-gess-doctoral-2027 | ألمانيا | ALL | https://www.uni-mannheim.de/gess/apply/
+2026-12-28 | berlin-school-of-economics-phd-2027 | ألمانيا | ALL | https://berlinschoolofeconomics.de/phd-programm/application
+2026-12-28 | geneva-academy-llm-mas-scholarships-2027 | سويسرا | الجزائر، مصر، العراق، الأردن، لبنان، ليبيا، موريتانيا، المغرب، فلسطين، الصومال، السودان، سوريا، تونس، اليمن، جيبوتي، جزر القمر | https://geneva-academy.ch/masters-of-advanced-studies/how-to-apply/
+2026-12-28 | udst-amiri-scholarship-2027 | قطر | ALL | https://udst.edu.qa/amirischolarship
+2026-12-28 | itm-dgd-predoctoral-2027 | بلجيكا | المغرب، فلسطين | https://publicdocs.itg.be/education/predoc/ITM-DGD-Predoctoral-scholarship-call-2027.pdf
 2026-12-27 | tcd-empower-phd-2027 | إيرلندا | ALL | https://www.tcd.ie/graduatestudies/awards/empower/
 2026-12-27 | turkiye-burslari-2027 | تركيا | ALL | https://www.turkiyeburslari.gov.tr/calendar
 2026-12-27 | ytb-isdb-joint-scholarship-2027 | تركيا | ALL | https://turkiyeburslari.gov.tr/duyurular/ytb-islam-kalkinma-bankasi-isdb-ortak-burs-programi-2027-basvuru-donemi-128

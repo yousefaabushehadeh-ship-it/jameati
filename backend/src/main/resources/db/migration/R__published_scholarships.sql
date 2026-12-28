@@ -15122,3 +15122,1120 @@ select o.id, n.nat from opportunities o
 cross join (select 'الجزائر' as nat union all select 'مصر' union all select 'العراق' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'فلسطين' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن') n
 where o.slug = 'unesco-china-great-wall-fellowships-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ===== Daily batch 2026-12-28 (20) =====
+
+-- amgen-scholars-asia-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'amgen-scholars-asia-2027',
+  'برنامج Amgen Scholars Asia للبحث الصيفي 2027 (طوكيو، كيوتو، سنغافورة، تسينغهوا، حيدر أباد)',
+  true,
+  'برنامج بحث صيفي ممول لطلاب البكالوريوس بجامعات آسيا ومنها جامعات الدول العربية بغرب آسيا: تذكرة طيران وسكن ومصروف شهري.',
+  'برنامج Amgen Scholars Asia بيستضيف طلاب بكالوريوس بالعلوم الحياتية والطبية والكيمياء لمدة حوالي 8 أسابيع بمختبرات خمس جامعات: جامعة طوكيو وجامعة كيوتو (اليابان)، الجامعة الوطنية بسنغافورة، جامعة تسينغهوا (الصين)، وIIIT حيدر أباد (الهند).
+
+مين بقدر يقدّم؟
+- طالب بكالوريوس بجامعة بدولة آسيوية حسب تصنيف الأمم المتحدة، ومن الدول العربية: الأردن، فلسطين، لبنان، سوريا، العراق، السعودية، الإمارات، قطر، الكويت، البحرين، عُمان، اليمن (الشرط مكان الجامعة اللي بتدرس فيها).
+- مخلص سنة دراسية وحدة على الأقل، وما بتتخرج قبل البرنامج، وراجع تكمل البكالوريوس بعده.
+- معدل قوي، إنجليزي كويس (مثلًا TOEFL iBT 72 أو IELTS 5.5 بطوكيو)، واهتمام بالدكتوراه.
+
+شو بتغطي؟ (مثال جامعة طوكيو)
+- تذكرة طيران ذهاب وعودة.
+- سكن خلال البرنامج.
+- مصروف 280,000 ين ياباني (كيوتو: 180,000 ين مع السفر والسكن).
+- تكاليف ملتقى Amgen Scholars Asia بكيوتو (3-5 أغسطس 2027).
+- التأمين الصحي على حسابك.
+
+الأوراق المطلوبة
+- طلب أونلاين على موقع الجامعة المضيفة، ورسالتين توصية بنفس الموعد.
+
+آخر موعد: 1 فبراير 2027 لكل الجامعات الخمس. البرنامج تقريبًا من أول يونيو لـ 5 أغسطس 2027.',
+  'منح دراسية',
+  'Amgen Foundation والجامعات المضيفة',
+  'اليابان / سنغافورة / الصين / الهند',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://amgenscholars.com/asia-program/',
+  'https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html',
+  'Amgen Scholars', 'https://amgenscholars.com/asia-program/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'amgen-scholars-asia-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'amgen-scholars-asia-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'البحرين' as nat union all select 'العراق' union all select 'الأردن' union all select 'الكويت' union all select 'لبنان' union all select 'عُمان' union all select 'قطر' union all select 'السعودية' union all select 'فلسطين' union all select 'سوريا' union all select 'الإمارات' union all select 'اليمن') n
+where o.slug = 'amgen-scholars-asia-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- soas-felix-non-indian-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'soas-felix-non-indian-2027',
+  'منحة Felix لغير الهنود بجامعة SOAS لندن 2027 (ماجستير أو دكتوراه)',
+  true,
+  'منحة كاملة وحدة بجامعة SOAS لمواطني الدول النامية، وبالأولوية لسوريا والعراق وفلسطين: رسوم كاملة وراتب معيشة وتذكرة طيران.',
+  'منحة Felix (Non-Indian) بجامعة SOAS بلندن لسنة الدخول سبتمبر 2027.
+
+مين بقدر يقدّم؟
+- مواطن دولة نامية وعايش فيها حاليًا (مش ساكن أو بدرس برّا بلده).
+- المنحة موجهة بالأساس لمواطني سوريا والعراق وفلسطين (الضفة وغزة) وأفغانستان وإيران المقيمين ببلدهم.
+- للماجستير: لازم بكالوريوس بدرجة أولى (First class أو ما يعادلها). للدكتوراه: ماجستير بدرجة أولى.
+- دراسة بدوام كامل بس.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة.
+- راتب معيشة.
+- تذكرة طيران ذهاب وعودة.
+- عدد المنح: وحدة بس، فالمنافسة قوية.
+
+كيف تقدّم؟
+- قدّم طلب قبول كامل للبرنامج بـ SOAS قبل الموعد.
+- قدّم طلب المنحة من بوابة SOAS (بتوصلك بيانات الدخول بعد ما تقدّم للبرنامج).
+- لازم يكون معك قبول مشروط بالموعد، وقبول نهائي قبل اجتماع اللجنة. المقابلات أونلاين بأبريل ومايو 2027.
+
+آخر موعد: 26 فبراير 2027، الساعة 11:59 الصبح بتوقيت بريطانيا.',
+  'منح دراسية',
+  'SOAS University of London',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-02-26',
+  '26 فبراير 2027',
+  false, false, true,
+  'https://www.soas.ac.uk/study/student-life/finance/scholarships/felix-non-indian-scholarship',
+  'https://www.soas.ac.uk/study/student-life/finance/scholarships/felix-non-indian-scholarship',
+  'SOAS', 'https://www.soas.ac.uk/study/student-life/finance/scholarships/felix-non-indian-scholarship',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'soas-felix-non-indian-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'soas-felix-non-indian-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'فلسطين' union all select 'سوريا' union all select 'لبنان' union all select 'العراق' union all select 'مصر' union all select 'اليمن' union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'soas-felix-non-indian-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- birmingham-haywood-history-of-art-phd-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'birmingham-haywood-history-of-art-phd-2027',
+  'زمالة Haywood للدكتوراه بتاريخ الفن بجامعة برمنغهام 2027',
+  true,
+  'منحة دكتوراه بتاريخ الفن بجامعة برمنغهام مفتوحة لكل الجنسيات: خصم بقيمة الرسوم المحلية ومنحة معيشة صغيرة.',
+  'زمالة Haywood Doctoral Scholarship لطلاب الدكتوراه بتاريخ الفن (History of Art) بجامعة برمنغهام، للبدء بسبتمبر 2027.
+
+مين بقدر يقدّم؟
+- أي جنسية، طلاب محليين أو دوليين.
+- دكتوراه بحثية بتاريخ الفن بحرم Edgbaston.
+
+شو بتغطي؟
+- خصم من الرسوم يساوي رسوم الطالب المحلي (Home)، والطالب الدولي بيدفع الفرق.
+- منحة معيشة صغيرة.
+- مخطط إنها تستمر 3 سنين مع مراجعة سنوية.
+- يعني المنحة جزئية للطالب الدولي.
+
+كيف تقدّم؟
+- قدّم طلب دكتوراه عادي من بوابة الجامعة.
+- اذكر بالـ Personal Statement إنك بدك تنافس على زمالة Haywood، واحكي كيف رح تشارك بالحياة البحثية للقسم.
+
+آخر موعد: 24 فبراير 2027.',
+  'منح دراسية',
+  'University of Birmingham',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-24',
+  '24 فبراير 2027',
+  false, false, true,
+  'https://www.birmingham.ac.uk/study/scholarships-funding/haywood-doctoral-scholarship',
+  'https://www.birmingham.ac.uk/study/scholarships-funding/haywood-doctoral-scholarship',
+  'University of Birmingham', 'https://www.birmingham.ac.uk/study/scholarships-funding/haywood-doctoral-scholarship',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'birmingham-haywood-history-of-art-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'birmingham-haywood-history-of-art-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'birmingham-haywood-history-of-art-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- unesco-equatorial-guinea-women-scientists-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'unesco-equatorial-guinea-women-scientists-2027',
+  'زمالة اليونسكو وغينيا الاستوائية للعالمات الشابات بأفريقيا 2027',
+  true,
+  'منحة بحثية بقيمة 25,000 دولار لعالمة أفريقية تحت 45 سنة بتحمل دكتوراه بعلوم الحياة، ومفتوحة للدول العربية الأفريقية.',
+  'برنامج UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa، دعوة 2027.
+
+مين بقدر تقدّم؟
+- باحثة بتحمل جنسية دولة أفريقية، ومن الدول العربية: مصر وليبيا وتونس والجزائر والمغرب وموريتانيا والسودان والصومال وجيبوتي وجزر القمر.
+- بتشتغل بمختبر معترف فيه بأفريقيا.
+- عمرها أقل من 45 سنة وقت التقديم.
+- معها دكتوراه بعلوم الحياة (Life Sciences) وبتشتغل ببحث بيخدم التنمية المستدامة.
+
+شو بتغطي؟
+- منحة بحثية 25,000 دولار لمشروع مدته سنة (23,000 ببداية المشروع و2,000 بعد التقرير النهائي).
+- منحتين بالسنة بس.
+
+الأوراق المطلوبة
+- مقترح مشروع بحثي لسنة، وخطة عمل وجدول زمني، وميزانية مفصلة.
+- ملخص الأبحاث السابقة وأهم المنشورات، وسيرة ذاتية مفصلة، ورسالتين توصية.
+- الطلب بالإنجليزي أو الفرنسي من نموذج التقديم على صفحة اليونسكو، والترشيح الرسمي بيكون عن طريق حكومة بلدك واللجنة الوطنية لليونسكو.
+
+آخر موعد: 15 مارس 2027.',
+  'زمالات',
+  'اليونسكو وحكومة غينيا الاستوائية',
+  'أفريقيا (بلد الباحثة)',
+  'FULLY_FUNDED',
+  '2027-03-15',
+  '15 مارس 2027',
+  false, false, true,
+  'https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa',
+  'https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa',
+  'UNESCO', 'https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'unesco-equatorial-guinea-women-scientists-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'unesco-equatorial-guinea-women-scientists-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'unesco-equatorial-guinea-women-scientists-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bi-msc-international-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bi-msc-international-scholarship-2027',
+  'منحة الماجستير الدولية بكلية BI النرويجية للأعمال 2027',
+  true,
+  'إعفاء من الرسوم الدراسية لسنة أو سنتين لطلاب الماجستير الدوليين بكلية BI بالنرويج.',
+  'منحة Master of Science International Scholarship من BI Norwegian Business School لطلاب السنة الأولى بالماجستير.
+
+مين بقدر يقدّم؟
+- طالب دولي مش مقيم بالنرويج (اللي درس البكالوريوس بالنرويج بينحسب محلي ومش مؤهل).
+- معدل 4.0 على الأقل بمقياس ECTS (يعني تقريبًا B أو أعلى).
+- أول درجة ماجستير، وبدوام كامل (مش لبرنامج BI-Luiss).
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة لسنتين بشرط التقدم الأكاديمي، وبعض الفائزين بياخدوها لسنة وحدة.
+- ما بتغطي المعيشة، فهي منحة جزئية.
+
+الأوراق المطلوبة
+- طلب قبول كامل من البوابة الإلكترونية.
+- سيرة ذاتية ورسالة منحة صفحة وحدة بملف PDF واحد بقسم Scholarship.
+- لازم تقبل عرض القبول عشان ينظروا بطلب المنحة. القرارات بآخر أبريل.
+
+آخر موعد: 1 مارس 2027.',
+  'منح دراسية',
+  'BI Norwegian Business School',
+  'النرويج',
+  'PARTIALLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/master-of-science-international-scholarship/',
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/master-of-science-international-scholarship/',
+  'BI Norwegian Business School', 'https://www.bi.no/en/programmes-and-individual-courses/scholarships/master-of-science-international-scholarship/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bi-msc-international-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bi-msc-international-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bi-msc-international-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bi-presidential-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bi-presidential-scholarship-2027',
+  'منحة BI الرئاسية للماجستير بالنرويج 2027',
+  true,
+  'منحة للمتفوقين جدًا بكلية BI النرويجية: رسوم كاملة لسنتين وراتب معيشة 50,000 كرونة نرويجية بالفصل للطلاب الدوليين.',
+  'منحة BI Presidential Scholarship لأوائل المتقدمين لبرامج الماجستير بكلية BI النرويجية للأعمال.
+
+مين بقدر يقدّم؟
+- طلاب نرويجيين ودوليين (اللي درس البكالوريوس بالنرويج بينحسب مقيم).
+- معدل بأعلى درجة: A بمقياس ECTS أو ما يعادله.
+- أول ماجستير بدوام كامل (مش لبرنامج BI-Luiss).
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة كل فصل لحد سنتين بشرط التقدم الأكاديمي.
+- للطلاب الدوليين: راتب معيشة 50,000 كرونة نرويجية بكل فصل.
+
+الأوراق المطلوبة
+- رسالة منحة صفحة وحدة وسيرة ذاتية بملف PDF واحد بقسم Scholarship بطلب القبول.
+- القرارات بآخر أبريل.
+
+آخر موعد: 1 مارس 2027.',
+  'منح دراسية',
+  'BI Norwegian Business School',
+  'النرويج',
+  'FULLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/bi-presidential-scholarships',
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/bi-presidential-scholarships',
+  'BI Norwegian Business School', 'https://www.bi.no/en/programmes-and-individual-courses/scholarships/bi-presidential-scholarships',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bi-presidential-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bi-presidential-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bi-presidential-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bi-future-african-leader-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bi-future-african-leader-2027',
+  'منحة قادة أفريقيا المستقبليين بكلية BI النرويجية 2027',
+  true,
+  'منحة ماجستير للأفارقة بكلية BI بالنرويج: رسوم كاملة لسنتين وراتب معيشة 50,000 كرونة بالفصل، ومفتوحة للدول العربية الأفريقية.',
+  'منحة Future African Leader Scholarship من BI Norwegian Business School لبرامج الماجستير بأوسلو وبيرغن وتروندهايم.
+
+مين بقدر يقدّم؟
+- مواطن دولة أفريقية، ومن الدول العربية: مصر وليبيا وتونس والجزائر والمغرب وموريتانيا والسودان والصومال وجيبوتي وجزر القمر.
+- مش مقيم بالنرويج.
+- معدل 4.0 على الأقل بمقياس ECTS، ونتيجة GMAT أو GRE قوية.
+- أول ماجستير بدوام كامل.
+- أفضلية لطلاب أو خريجي جامعات أفريقية أعضاء بشبكة GBSN أو اللي حضروا فعاليات GMAC أو SEED بأفريقيا.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة لسنتين.
+- راتب معيشة 50,000 كرونة نرويجية بكل فصل، بشرط التقدم الأكاديمي.
+
+الأوراق المطلوبة
+- سيرة ذاتية ورسالة منحة صفحة وحدة بقسم Scholarship بطلب القبول، مع تفاصيل أي فعالية GBSN أو GMAC أو SEED حضرتها.
+
+آخر موعد: 1 مارس 2027.',
+  'منح دراسية',
+  'BI Norwegian Business School',
+  'النرويج',
+  'FULLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/future-african-leader-scholarship/',
+  'https://www.bi.no/en/programmes-and-individual-courses/scholarships/future-african-leader-scholarship/',
+  'BI Norwegian Business School', 'https://www.bi.no/en/programmes-and-individual-courses/scholarships/future-african-leader-scholarship/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bi-future-african-leader-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'bi-future-african-leader-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'bi-future-african-leader-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- dalhousie-masters-research-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dalhousie-masters-research-scholarship-2027',
+  'منحة الماجستير البحثي بجامعة دالهاوزي الكندية 2027',
+  true,
+  'منحة 20,000 دولار كندي لسنة لطلاب الماجستير البحثي (بالرسالة) بجامعة دالهاوزي، مفتوحة للطلاب الدوليين.',
+  'منحة Master''s Research Scholarship من كلية الدراسات العليا بجامعة دالهاوزي (هاليفاكس، كندا).
+
+مين بقدر يقدّم؟
+- طلاب كنديين أو دوليين.
+- داخلين أو مسجلين ببرنامج ماجستير بحثي بالرسالة (thesis-based) بدوام كامل.
+- إذا مسجل أصلًا، ما تكون خلصت أكثر من 3 فصول لبداية المنحة.
+
+شو بتغطي؟
+- 20,000 دولار كندي لسنة وحدة، بتنصرف على 3 فصول.
+- منحة جزئية، ما بتغطي الرسوم الدولية كاملة.
+
+كيف بيختاروا؟
+- تقييم على الجدارة: التفوق الأكاديمي 50%، القدرة البحثية 30%، الصفات الشخصية 20%.
+- قدّم من منصة FGS للمنح تحت فئة Major Scholarship Application for Non-Tri-Agency Applicants. طلب واحد بس لكل شخص.
+
+آخر موعد: الجولة الثانية بتفتح 5 يناير 2027 وبتسكّر 28 فبراير 2027 (منتصف الليل بتوقيت الأطلسي).',
+  'منح دراسية',
+  'Dalhousie University',
+  'كندا',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://www.dal.ca/faculty/gradstudies/finance-your-studies/scholarships-bursaries/masters-research-scholarship.html',
+  'https://www.dal.ca/faculty/gradstudies/finance-your-studies/scholarships-bursaries/masters-research-scholarship.html',
+  'Dalhousie University', 'https://www.dal.ca/faculty/gradstudies/finance-your-studies/scholarships-bursaries/masters-research-scholarship.html',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dalhousie-masters-research-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'dalhousie-masters-research-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dalhousie-masters-research-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imperial-aeronautics-msc-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imperial-aeronautics-msc-scholarship-2027',
+  'منحة قسم هندسة الطيران لماجستير إمبريال كوليدج 2027-2028',
+  true,
+  'منحتين بتغطي الرسوم كاملة (محلية أو دولية) لماجستير الطرق الحسابية المتقدمة بالطيران أو المواد المركبة بإمبريال.',
+  'Department of Aeronautics MSc Scholarship بإمبريال كوليدج لندن لسنة 2027-2028.
+
+مين بقدر يقدّم؟
+- طلاب جدد محليين أو دوليين، دوام كامل أو جزئي.
+- البرامج المؤهلة: MSc Advanced Computational Methods for Aeronautics, Flow Management and Fluid-Structure Interaction، وMSc Composites.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة بالسعر المحلي أو الدولي حسب وضعك.
+- ما بتغطي المعيشة.
+- عدد المنح: 2.
+
+كيف تقدّم؟
+- ما في طلب منحة منفصل: قدّم طلب كامل لأحد البرامج المؤهلة قبل الموعد وبتنحسب تلقائيًا.
+
+آخر موعد: 1 مارس 2027.',
+  'منح دراسية',
+  'Imperial College London',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/department-of-aeronautics-msc-scholarship-20272028.php',
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/department-of-aeronautics-msc-scholarship-20272028.php',
+  'Imperial College London', 'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/department-of-aeronautics-msc-scholarship-20272028.php',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imperial-aeronautics-msc-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'imperial-aeronautics-msc-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imperial-aeronautics-msc-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imperial-bioengineering-msc-bursary-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imperial-bioengineering-msc-bursary-2027',
+  'منحة قسم الهندسة الحيوية لماجستير إمبريال كوليدج 2027-2028',
+  true,
+  '10 منح نقدية بقيمة 6,200 جنيه إسترليني لطلاب ماجستير الهندسة الحيوية الجدد بإمبريال، لكل الجنسيات.',
+  'MSc Department Scholarship - Bioengineering بإمبريال كوليدج لندن لسنة 2027-2028.
+
+مين بقدر يقدّم؟
+- طلاب جدد من أي بلد، محليين أو دوليين.
+- البرامج: MSc Biomedical Engineering، MSc Engineering for Biomedicine، MSc Human and Biological Robotics، MSc Medical Device Design and Entrepreneurship.
+
+شو بتغطي؟
+- مبلغ نقدي لمرة وحدة 6,200 جنيه إسترليني (مش خصم من الرسوم).
+- عدد المنح: 10. منحة جزئية.
+
+كيف تقدّم؟
+- ما في طلب منفصل: كل الطلبات اللي بتوصل قبل الموعد بتنحسب تلقائيًا، واللجنة بتختار حسب التفوق الأكاديمي.
+
+آخر موعد: 10 مارس 2027.',
+  'منح دراسية',
+  'Imperial College London',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-03-10',
+  '10 مارس 2027',
+  false, false, true,
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/msc-department-scholarship---bioengineering-20272028.php',
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/msc-department-scholarship---bioengineering-20272028.php',
+  'Imperial College London', 'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/msc-department-scholarship---bioengineering-20272028.php',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imperial-bioengineering-msc-bursary-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'imperial-bioengineering-msc-bursary-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imperial-bioengineering-msc-bursary-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imperial-alex-fortescue-phd-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imperial-alex-fortescue-phd-2027',
+  'منحة Alex Fortescue للدكتوراه بالهندسة الكهربائية بإمبريال كوليدج 2027',
+  true,
+  'منحة دكتوراه كاملة بإمبريال لأي جنسية بمواضيع الذكاء البشري والاصطناعي: رسوم كاملة وراتب لندن لمدة 3.5 سنين.',
+  'Alex Fortescue PhD Scholarship بقسم الهندسة الكهربائية والإلكترونية بإمبريال كوليدج لندن، للبدء 2027-2028.
+
+مين بقدر يقدّم؟
+- أي جنسية، برسوم محلية أو دولية.
+- طلاب جدد بس.
+- المشروع لازم يكون بموضوع Human and Artificial Intelligence.
+
+شو بتغطي؟
+- الرسوم الدراسية كاملة (محلية أو دولية).
+- راتب بمعدل UKRI للندن لمدة 3.5 سنين.
+- منحة وحدة بس.
+
+كيف تقدّم؟
+- قدّم طلب دكتوراه لقسم الهندسة الكهربائية والإلكترونية قبل الموعد.
+- إذا أخذت عرض، المشرف هو اللي بيرشحك للمنحة، فاحكي معه عنها بالمقابلة.
+
+آخر موعد: 1 مارس 2027.',
+  'منح دراسية',
+  'Imperial College London',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/alex-fortescue-phd-scholarship-20272028.php',
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/alex-fortescue-phd-scholarship-20272028.php',
+  'Imperial College London', 'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/alex-fortescue-phd-scholarship-20272028.php',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imperial-alex-fortescue-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'imperial-alex-fortescue-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imperial-alex-fortescue-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imperial-jean-alero-thomas-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imperial-jean-alero-thomas-2027',
+  'منحة Dr Jean Alero Thomas لماجستير الطب المخبري بإمبريال كوليدج 2027',
+  true,
+  'منحة جزئية أو كاملة بقيمة الرسوم المحلية لبرامج MSc وMRes المخبرية بكلية الطب بإمبريال، لكل الجنسيات.',
+  'Dr Jean Alero Thomas Scholarship بكلية الطب بإمبريال كوليدج لندن، للبدء أكتوبر 2027.
+
+مين بقدر يقدّم؟
+- أي جنسية، برسوم محلية أو دولية، دوام كامل أو جزئي.
+- طلاب جدد ببرامج MSc أو MRes المخبرية المؤهلة بكلية الطب.
+
+شو بتغطي؟
+- تمويل جزئي أو كامل للرسوم بحد أقصى سعر الطالب المحلي (Home)، والطالب الدولي بيدفع الفرق.
+
+كيف تقدّم؟
+- قدّم على برنامج مؤهل (ما لازم يكون معك عرض قبول قبل طلب المنحة).
+- عبّي نموذج المنحة الإلكتروني على صفحة منح كلية الطب.
+
+آخر موعد: 23 أبريل 2027.',
+  'منح دراسية',
+  'Imperial College London',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-23',
+  '23 أبريل 2027',
+  false, false, true,
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/dr-jean-alero-thomas-scholarship-20272028.php',
+  'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/dr-jean-alero-thomas-scholarship-20272028.php',
+  'Imperial College London', 'https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/dr-jean-alero-thomas-scholarship-20272028.php',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imperial-jean-alero-thomas-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'imperial-jean-alero-thomas-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imperial-jean-alero-thomas-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- royal-society-newton-international-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'royal-society-newton-international-2027',
+  'زمالات نيوتن الدولية من الجمعية الملكية البريطانية 2027',
+  true,
+  'زمالة ما بعد الدكتوراه لسنتين ببريطانيا لباحثين من خارجها بالعلوم الطبيعية، بقيمة لحد 280,000 جنيه إسترليني.',
+  'Royal Society Newton International Fellowships، جولة 2027.
+
+مين بقدر يقدّم؟
+- باحث مقيم خارج بريطانيا ومش حامل الجنسية البريطانية.
+- معه دكتوراه (أو ناقش الرسالة) قبل موعد الإغلاق، وخبرته بعد الدكتوراه مش أكثر من 5 سنين.
+- بحثه بالعلوم الطبيعية (للعلوم الإنسانية والاجتماعية في برنامج منفصل من الأكاديمية البريطانية).
+- إنجليزي قوي، ولازم يكون معك مضيف بجامعة أو مركز بحثي ببريطانيا.
+
+شو بتغطي؟
+- لحد 280,000 جنيه إسترليني على سنتين: راتب، ومصاريف بحث، وتكاليف الانتقال والفيزا إلك ولعيلتك.
+
+آخر موعد: التقديم بيفتح 13 يناير 2027 وبيسكّر 10 مارس 2027. النتائج قبل 31 أغسطس 2027.',
+  'زمالات',
+  'The Royal Society',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-03-10',
+  '10 مارس 2027 (التقديم من 13 يناير)',
+  false, true, true,
+  'https://royalsociety.org/grants/newton-international/',
+  'https://royalsociety.org/grants/newton-international/',
+  'The Royal Society', 'https://royalsociety.org/grants/newton-international/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'royal-society-newton-international-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'royal-society-newton-international-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'royal-society-newton-international-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- twas-fapesp-postdoc-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'twas-fapesp-postdoc-2027',
+  'زمالة TWAS-FAPESP لما بعد الدكتوراه بالبرازيل 2027',
+  true,
+  'زمالة ما بعد الدكتوراه لحد 12 شهر بجامعات ولاية ساو باولو لباحثين من الدول النامية، بالتعاون مع مشرف من قائمة FAPESP.',
+  'برنامج TWAS-FAPESP Postdoctoral Fellowship Programme for Developing Countries.
+
+مين بقدر يقدّم؟
+- مواطن ومقيم دائم بدولة نامية من قائمة TWAS (وفيها أغلب الدول العربية).
+- معه دكتوراه بالعلوم الطبيعية أو التطبيقية أو الاجتماعية خلال آخر 7 سنين. ما في حد عمر.
+- ما معه إقامة بالبرازيل أو بدولة متقدمة، ومش موجود بالبرازيل حاليًا.
+- معه قبول من مشرف بمؤسسة بولاية ساو باولو (USP وUNICAMP وUNESP وغيرها)، وإنجليزي كويس.
+
+شو بتغطي؟
+- زمالة بحثية من FAPESP لمدة لحد 12 شهر (التفاصيل المالية بوثيقة الدعوة الرسمية).
+
+كيف تقدّم؟
+- المشرفين سجلوا اهتمامهم لحد 1 نوفمبر 2026 وانتشرت قائمتهم 1 ديسمبر 2026، فاختار مشرف من القائمة وتواصل معه وخذ منه رسالة قبول.
+- المشرف هو اللي بيقدّم المقترح الكامل على نظام SAGe، وانت لازم تكون مسجّل فيه (عن طريق ORCID).
+- المطلوب: مشروع بحثي 4 صفحات، وخطة إدارة بيانات، وكشف علامات الدكتوراه، وشهادات مؤسسية.
+
+آخر موعد: 1 أبريل 2027 للمقترح الكامل. النتائج بأغسطس 2027.',
+  'زمالات',
+  'TWAS وFAPESP',
+  'البرازيل',
+  'FULLY_FUNDED',
+  '2027-04-01',
+  '1 أبريل 2027',
+  false, false, true,
+  'https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries',
+  'https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries',
+  'TWAS', 'https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'twas-fapesp-postdoc-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'twas-fapesp-postdoc-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'twas-fapesp-postdoc-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- diw-berlin-graduate-center-phd-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'diw-berlin-graduate-center-phd-2027',
+  'دكتوراه الاقتصاد الممولة بمعهد DIW برلين 2027',
+  true,
+  'دكتوراه اقتصاد ممولة لخمس سنين بمعهد DIW برلين بدون رسوم: منحة 1,650 يورو شهريًا بأول سنة ثم وظيفة بحثية.',
+  'برنامج الدكتوراه بمركز الدراسات العليا بمعهد DIW Berlin (المعهد الألماني للبحوث الاقتصادية)، دفعة 2027.
+
+مين بقدر يقدّم؟
+- معه ماجستير أو دبلوم بالاقتصاد أو إدارة الأعمال، أو تخصص قريب (هندسة صناعية، رياضيات، إحصاء، علوم اجتماعية كمية) مع خلفية اقتصادية كافية.
+- البكالوريوس لحاله ما بيكفي.
+- إثبات إنجليزي (TOEFL أو IELTS) إلا إذا درست سنة على الأقل بالإنجليزي.
+
+شو بتغطي؟
+- بدون رسوم دراسية.
+- أول سنة: منحة 1,650 يورو بالشهر.
+- السنين 2 لـ 5: عادة وظيفة بحثية بالمعهد (TVöD EG 13، بنسبة 75%) بشرط الأداء.
+- رسوم فصلية حوالي 380 يورو بالجامعة وبتشمل المواصلات.
+
+كيف تقدّم؟
+- من بوابة التقديم الإلكترونية بس (الإيميل مرفوض).
+
+آخر موعد: 15 يناير 2027، الساعة 23:59 بتوقيت وسط أوروبا.',
+  'منح دراسية',
+  'DIW Berlin',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://www.diw.de/en/diw_01.c.799242.en/application.html',
+  'https://www.diw.de/en/diw_01.c.799242.en/application.html',
+  'DIW Berlin', 'https://www.diw.de/en/diw_01.c.799242.en/application.html',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'diw-berlin-graduate-center-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'diw-berlin-graduate-center-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'diw-berlin-graduate-center-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- mannheim-gess-doctoral-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'mannheim-gess-doctoral-2027',
+  'برامج الدكتوراه الممولة بكلية مانهايم للدراسات العليا GESS 2027',
+  true,
+  'دكتوراه ممولة بالكامل بجامعة مانهايم بالاقتصاد وإدارة الأعمال والعلوم الاجتماعية، والتمويل لخمس سنين بالاقتصاد.',
+  'برامج الدكتوراه بكلية Graduate School of Economic and Social Sciences (GESS) بجامعة مانهايم، للبدء خريف 2027.
+
+البرامج
+- الاقتصاد (CDSE).
+- إدارة الأعمال (CDSB): محاسبة، تمويل، نظم معلومات، إدارة، تسويق، عمليات، ضرائب.
+- العلوم الاجتماعية (CDSS): سياسة، علم نفس، علم بيانات اجتماعي، علم اجتماع.
+
+مين بقدر يقدّم؟
+- معه ماجستير بالتخصص أو ما يعادله، وبيقبلوا تخصصات كمية قريبة (رياضيات، هندسة) إذا الخلفية كافية.
+- برنامج الاقتصاد بيطلب GRE General.
+
+شو بتغطي؟
+- البرامج معلنة كممولة بالكامل. بالاقتصاد التمويل لخمس سنين: منحة بأول سنتين ثم وظيفة مساعد بحث، بشرط النجاح بمرحلة المواد.
+
+كيف تقدّم؟
+- من بوابة التقديم الإلكترونية لـ GESS (البريد العادي مرفوض).
+
+آخر موعد: الجولة المبكرة 15 يناير 2027، والموعد النهائي 31 مارس 2027.',
+  'منح دراسية',
+  'University of Mannheim',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-03-31',
+  '31 مارس 2027 (مبكر: 15 يناير)',
+  false, false, true,
+  'https://www.uni-mannheim.de/gess/apply/',
+  'https://www.uni-mannheim.de/gess/apply/',
+  'University of Mannheim', 'https://www.uni-mannheim.de/gess/apply/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'mannheim-gess-doctoral-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'mannheim-gess-doctoral-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'mannheim-gess-doctoral-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- berlin-school-of-economics-phd-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'berlin-school-of-economics-phd-2027',
+  'دكتوراه الاقتصاد الممولة بكلية برلين للاقتصاد BSE 2027',
+  true,
+  'دكتوراه اقتصاد أو إدارة أعمال ببرلين بدون رسوم: منحة 1,650 يورو شهريًا بمرحلة التأهيل ثم وظيفة بحثية.',
+  'برنامج الدكتوراه بكلية Berlin School of Economics، للبدء أكتوبر 2027.
+
+مين بقدر يقدّم؟
+- ماجستير بالاقتصاد أو إدارة الأعمال بعلامات ممتازة، أو تخصص قريب (هندسة صناعية، إحصاء، علوم اجتماعية كمية) مع خلفية كافية.
+- حملة البكالوريوس بيقدروا يقدّموا إذا قدّموا كمان على ماجستير بمسار سريع.
+- إثبات إنجليزي (TOEFL أو IELTS مستحسن)، وGRE مستحسن مش إجباري. ما بتحتاج مشرف قبل التقديم.
+
+شو بتغطي؟
+- بدون رسوم دراسية.
+- مرحلة التأهيل: منحة 1,650 يورو بالشهر، مع بدل عائلة إذا في.
+- مرحلة الرسالة: عادة وظيفة بمؤسسة عضو بشرط الأداء.
+- رسوم فصلية حوالي 300-350 يورو بتشمل المواصلات ببرلين.
+
+كيف تقدّم؟
+- من بوابة التقديم الإلكترونية بس. رسائل التوصية لحد 19 يناير 2027.
+
+آخر موعد: 15 يناير 2027.',
+  'منح دراسية',
+  'Berlin School of Economics',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-15',
+  '15 يناير 2027',
+  false, false, true,
+  'https://berlinschoolofeconomics.de/phd-programm/application',
+  'https://berlinschoolofeconomics.de/phd-programm/application',
+  'Berlin School of Economics', 'https://berlinschoolofeconomics.de/phd-programm/application',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'berlin-school-of-economics-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'berlin-school-of-economics-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'berlin-school-of-economics-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- geneva-academy-llm-mas-scholarships-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'geneva-academy-llm-mas-scholarships-2027',
+  'منح أكاديمية جنيف لماجستير القانون الدولي الإنساني وحقوق الإنسان 2027-2028',
+  true,
+  'منح كاملة لماجستير LLM-MAS بأكاديمية جنيف لمواطني الدول النامية (ومنها أغلب الدول العربية): رسوم ومعيشة 10 شهور.',
+  'منح Geneva Academy of International Humanitarian Law and Human Rights لبرامج LLM-MAS اللي بتبدأ سبتمبر 2027.
+
+البرامج
+- LLM-MAS in International Humanitarian Law and Human Rights.
+- LLM-MAS in International Crimes, Justice and Human Rights.
+- دوام كامل وحضوري بجنيف.
+
+مين بقدر يقدّم؟
+- مواطني الدول غير الغربية حسب قائمة الدول المستفيدة من المساعدات الإنمائية (OECD DAC)، ومن الدول العربية: الجزائر ومصر والعراق والأردن ولبنان وليبيا وموريتانيا والمغرب وفلسطين والصومال والسودان وسوريا وتونس واليمن وجيبوتي وجزر القمر.
+- الاختيار حسب التفوق الأكاديمي والأنشطة والحاجة المادية.
+
+شو بتغطي؟
+- منح كاملة بس: الرسوم الدراسية ومصاريف المعيشة بجنيف لمدة 10 شهور. العدد محدود والمنافسة قوية.
+
+الأوراق المطلوبة
+- طلب القبول، ووثيقة طلب المنحة الإضافية المذكورة بدليل التقديم.
+
+آخر موعد: 17 يناير 2027 لطلبات المنح (الطلبات العادية لحد 17 فبراير 2027 بس بدون منحة).',
+  'منح دراسية',
+  'Geneva Academy',
+  'سويسرا',
+  'FULLY_FUNDED',
+  '2027-01-17',
+  '17 يناير 2027 (للمنح)',
+  false, false, true,
+  'https://geneva-academy.ch/masters-of-advanced-studies/how-to-apply/',
+  'https://geneva-academy.ch/masters-of-advanced-studies/how-to-apply/',
+  'Geneva Academy', 'https://geneva-academy.ch/masters-of-advanced-studies/how-to-apply/',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'geneva-academy-llm-mas-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'geneva-academy-llm-mas-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'مصر' union all select 'العراق' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'موريتانيا' union all select 'المغرب' union all select 'فلسطين' union all select 'الصومال' union all select 'السودان' union all select 'سوريا' union all select 'تونس' union all select 'اليمن' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'geneva-academy-llm-mas-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- udst-amiri-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'udst-amiri-scholarship-2027',
+  'المنحة الأميرية لجامعة الدوحة للعلوم والتكنولوجيا 2027 (بكالوريوس)',
+  true,
+  'منحة بكالوريوس بقطر للطلاب الدوليين المتفوقين (90% وأكثر): إعفاء من الرسوم وراتب شهري وسكن وتأمين وتذكرة سنوية.',
+  'المنحة الأميرية (Amiri Scholarship) بجامعة الدوحة للعلوم والتكنولوجيا UDST، لدفعة خريف 2027.
+
+مين بقدر يقدّم؟
+- خريجي المدارس الحكومية والخاصة والدولية من داخل قطر وخارجها، من كل الجنسيات.
+- معدل الثانوية 90% أو أكثر (أو ما يعادله).
+- 90% بالرياضيات وبالكيمياء أو الفيزياء (العلوم الصحية: مادتين من الأحياء والكيمياء والفيزياء)، مع شروط إضافية لبعض التخصصات.
+- الكليات: الأعمال، الحوسبة وتكنولوجيا المعلومات، الهندسة والتكنولوجيا، العلوم الصحية.
+
+شو بتغطي؟ (للطلاب الدوليين)
+- إعفاء كامل من رسوم البكالوريوس ورسوم الكتب.
+- راتب شهري.
+- تأمين صحي، وسكن ومواصلات، ورسوم الفيزا.
+- تذكرة سفر ذهاب وعودة سنويًا.
+
+كيف تقدّم؟
+- قدّم أولًا طلب قبول بالجامعة، وبعدين عبّي نموذج المنحة ببوابة المتقدمين.
+
+آخر موعد: التقديم من 10 يناير 2027 لحد 31 مارس 2027.',
+  'منح دراسية',
+  'جامعة الدوحة للعلوم والتكنولوجيا (UDST)',
+  'قطر',
+  'FULLY_FUNDED',
+  '2027-03-31',
+  '31 مارس 2027 (التقديم من 10 يناير)',
+  false, true, true,
+  'https://udst.edu.qa/amirischolarship',
+  'https://udst.edu.qa/amirischolarship',
+  'UDST', 'https://udst.edu.qa/amirischolarship',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'udst-amiri-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'udst-amiri-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'udst-amiri-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- itm-dgd-predoctoral-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'itm-dgd-predoctoral-2027',
+  'منحة ما قبل الدكتوراه من معهد الطب الاستوائي بأنتويرب ITM-DGD 2027 (المغرب وفلسطين)',
+  true,
+  'منحة تدريب بحثي 3 لـ 6 شهور بمعهد الطب الاستوائي ببلجيكا لباحثين من المغرب وفلسطين ودول أخرى: معيشة وسكن وتذكرة.',
+  'برنامج ITM-DGD Predoctoral Scholarship من معهد الطب الاستوائي (ITM) بأنتويرب، دعوة 2027.
+
+مين بقدر يقدّم؟
+- باحث بداية مسيرة، مقيم بدولة منخفضة أو متوسطة الدخل ومن جنسية مؤهلة. من الدول العربية: المغرب وفلسطين (وفي عدد محدود لجنسيات دول نامية ثانية، اسأل المعهد).
+- مرتبط بجامعة أو معهد بحثي ببلده، وعنده قدرة واضحة على الدكتوراه بس ناقصه بعض المهارات البحثية.
+- بإشراف مشترك من فريق ببلده وفريق بـ ITM.
+- مش مؤهل إذا معه جنسية دولة غنية، أو اشتغل أكثر من سنة بدولة غنية خلال آخر 3 سنين.
+
+شو بتغطي؟ (فترة أنتويرب)
+- بدل معيشة 28 يورو باليوم لحد 6 شهور، وبدل سكن.
+- رسوم تدريب 1,470 يورو بالشهر وتأمين 63 يورو بالشهر.
+- تذكرة سفر ذهاب وعودة و200 يورو لمصاريف السفر.
+
+المدة: 3 لـ 6 شهور بين 15 يونيو 2027 و14 يونيو 2028.
+
+كيف تقدّم؟
+- الطلب بالإيميل لمكتب المعهد حسب وثيقة الدعوة الرسمية.
+
+آخر موعد: 1 فبراير 2027، الساعة 5 مساءً بتوقيت بلجيكا.',
+  'زمالات',
+  'Institute of Tropical Medicine Antwerp',
+  'بلجيكا',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://publicdocs.itg.be/education/predoc/ITM-DGD-Predoctoral-scholarship-call-2027.pdf',
+  'https://publicdocs.itg.be/education/predoc/ITM-DGD-Predoctoral-scholarship-call-2027.pdf',
+  'ITM Antwerp', 'https://publicdocs.itg.be/education/predoc/ITM-DGD-Predoctoral-scholarship-call-2027.pdf',
+  '2026-12-28 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'itm-dgd-predoctoral-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'itm-dgd-predoctoral-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'المغرب' as nat union all select 'فلسطين') n
+where o.slug = 'itm-dgd-predoctoral-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
