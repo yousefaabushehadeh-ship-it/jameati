@@ -62,3 +62,23 @@
 | 2026-12-27 | OKX | VIP Relationship Manager, Emerging Markets | South Africa (Remote); Remote Roles - EMEA | https://job-boards.greenhouse.io/okx/jobs/7731917003 |
 | 2026-12-27 | Supabase | Account Executive (German-Speaking) | Remote, EMEA; Europe | https://jobs.ashbyhq.com/supabase/a069c886-1107-408e-88b4-e1aa8d33d4bc |
 | 2026-12-27 | Supabase | Account Executive (ASEAN) | Remote, Global | https://jobs.ashbyhq.com/supabase/9a48e441-16c8-488d-a056-0e132f09d65d |
+| 2026-12-28 | Metabase | Success Engineer (Global) | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/20d0af01-5532-4c22-bf64-474f15b1df05 |
+| 2026-12-28 | Metabase | Open Source Community Advocate | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/0a585401-4d13-4313-9614-1888153bfddc |
+| 2026-12-28 | Metabase | Product Designer | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/b6ab96a1-5d3f-4e5b-a611-5a79d333d62f |
+| 2026-12-28 | Metabase | Software Engineer (Frontend) | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/8f02d3fa-edf4-4433-a6d1-4f9e517ac8f9 |
+| 2026-12-28 | Metabase | Enterprise Account Manager | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/5c6ef24f-8f66-4085-b9c9-5aa7c95b8612 |
+| 2026-12-28 | LiveKit | Software Engineer, Agents | North America; EMEA | https://jobs.ashbyhq.com/livekit/1757f49e-7e19-4c45-85f7-e4637dff66fb |
+| 2026-12-28 | LiveKit | Research Engineer (Reinforcement Learning) | North America; EMEA | https://jobs.ashbyhq.com/livekit/b0c02c3f-790f-4cd8-960d-220800d35367 |
+| 2026-12-28 | Deepgram | EMEA Account Executive | London, UK; EMEA - Remote | https://jobs.ashbyhq.com/Deepgram/cdecda60-85d8-4b7f-94db-c4665b3d5988 |
+| 2026-12-28 | Deepgram | Research Staff, LLMs [EMEA - Remote] | EU - Remote; Remote- Ireland; Switzerland; EMEA - Remote | https://jobs.ashbyhq.com/Deepgram/dd71e31d-2b22-4e9b-8f24-bdd221ea13fa |
+| 2026-12-28 | Deepgram | Research Staff, Voice AI Foundations [Remote] | London, UK; Remote- Ireland; Switzerland; The Netherlands; C | https://jobs.ashbyhq.com/Deepgram/12fd68d7-5034-41f5-a992-022691a25f53 |
+| 2026-12-28 | Deepgram | Director of AI/ML Research, Text-to-Speech | EMEA - Remote; London, UK; Remote- Ireland; EU - Remote; Swi | https://jobs.ashbyhq.com/Deepgram/a0678103-1b9c-44a4-92c0-f705850a8fa1 |
+| 2026-12-28 | Superside | Salesforce Operations Senior Manager | EMEA | EMEA | remote | https://jobs.lever.co/superside/5c8dd7c8-9f18-4d87-9e13-da9b0f97f204 |
+| 2026-12-28 | PlanetScale | Solutions Engineer | Remote - EMEA, Remote - NA; Remote - EMEA; Remote - NA | https://job-boards.greenhouse.io/planetscale/jobs/4052805009 |
+| 2026-12-28 | OKX | Assistant VIP Relationship Manager - Western Europe | Netherlands (Remote); Remote Roles - EMEA | https://job-boards.greenhouse.io/okx/jobs/8228205003 |
+| 2026-12-28 | Aptos Labs | Community Manager (Korea) | Korea; Remote - Global | https://job-boards.greenhouse.io/aptoslabs/jobs/4686651005 |
+| 2026-12-28 | Canonical | Graduate Recruitment Analyst | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/6464146 |
+| 2026-12-28 | Canonical | Junior Campaign Manager | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/6492597 |
+| 2026-12-28 | Canonical | Accounts Receivable Clerk | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/5243483 |
+| 2026-12-28 | Canonical | Junior Project Manager | Home Based - Americas; Home Based - APAC; Home Based - Ameri | https://job-boards.greenhouse.io/canonical/jobs/5861481 |
+| 2026-12-28 | Canonical | Senior Design Researcher - User Science | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/7528950 |
