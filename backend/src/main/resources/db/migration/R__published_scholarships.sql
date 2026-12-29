@@ -16239,3 +16239,1086 @@ select o.id, n.nat from opportunities o
 cross join (select 'المغرب' as nat union all select 'فلسطين') n
 where o.slug = 'itm-dgd-predoctoral-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- college-of-europe-enp-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'college-of-europe-enp-2027',
+  'منح كلية أوروبا (College of Europe) لخريجي دول الجوار الأوروبي 2027-2028',
+  true,
+  'منحة بتغطي الرسوم والسكن والأكل والسفر لماجستير سنة بكلية أوروبا (بروج ببلجيكا أو ناتولين ببولندا) لخريجين من 9 دول عربية. آخر موعد 13 كانون الثاني 2027.',
+  'كلية أوروبا (College of Europe) من أعرق المعاهد الأوروبية للدراسات العليا بشؤون الاتحاد الأوروبي (قانون، اقتصاد، علاقات دولية، سياسة). عندها منح مخصصة لخريجي دول سياسة الجوار الأوروبي (ENP) للسنة الدراسية 2027-2028.
+
+مين بقدر يقدّم؟
+- خريج جامعي من دول الجوار. من الدول العربية: الجزائر، مصر، الأردن، لبنان، ليبيا، المغرب، فلسطين، سوريا، تونس.
+- بتقدّم على برنامج ماجستير سنة واحدة بحرم بروج (بلجيكا) أو حرم ناتولين (وارسو، بولندا)، وبتنطبق عليك شروط القبول الأكاديمية للكلية.
+
+شو بتغطي؟
+- المصاريف الأكاديمية (الرسوم).
+- السكن والأكل بالحرم.
+- تكاليف السفر.
+
+كيف تقدّم؟
+- قدّم طلب القبول أونلاين على موقع الكلية، وحدّد إنك بدك تنافس على منح الجوار الأوروبي (ENP). المنح بتنفرز بعد ما يسكّر باب التقديم.
+
+آخر موعد: 13 كانون الثاني 2027 (باب التقديم فتح 14 تشرين الأول 2026).',
+  'منح دراسية',
+  'College of Europe',
+  'بلجيكا / بولندا',
+  'FULLY_FUNDED',
+  '2027-01-13',
+  '13 يناير 2027',
+  false, true, true,
+  'https://www.coleurope.eu/admission/scholarships/scholarships-university-graduates-coming-european-neighbourhood',
+  'https://www.coleurope.eu/admission',
+  'College of Europe', 'https://www.coleurope.eu/admission/scholarships/scholarships-university-graduates-coming-european-neighbourhood',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'college-of-europe-enp-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'college-of-europe-enp-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الجزائر' as nat union all select 'مصر' union all select 'الأردن' union all select 'لبنان' union all select 'ليبيا' union all select 'المغرب' union all select 'فلسطين' union all select 'سوريا' union all select 'تونس') n
+where o.slug = 'college-of-europe-enp-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ksj-mit-academic-year-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ksj-mit-academic-year-fellowship-2027',
+  'زمالة نايت للصحافة العلمية بمعهد MIT للسنة الأكاديمية 2027-2028',
+  true,
+  'زمالة سنة بمعهد MIT بأمريكا للصحفيين العلميين من كل العالم: 87,500 دولار راتب و5,000 دولار للسفر والسكن وتأمين صحي. آخر موعد 9 كانون الثاني 2027.',
+  'برنامج Knight Science Journalism (KSJ) بمعهد ماساتشوستس للتكنولوجيا (MIT) بيستضيف كل سنة مجموعة صحفيين بيغطوا العلوم والصحة والبيئة والتكنولوجيا، لسنة دراسة واستكشاف بجامعات MIT وهارفارد.
+
+مين بقدر يقدّم؟
+- صحفيين محترفين بيغطوا العلم والتكنولوجيا والصحة والبيئة (موظفين أو مستقلين)، والبرنامج بشجّع المتقدمين الدوليين.
+- لازم تقدر تاخد فيزا أمريكية (عادة J-1). إذا بلدك من الدول اللي أمريكا موقفة إصدار الفيز لمواطنيها، البرنامج بنصح تستنى، إلا إذا معك جنسية ثانية بدون قيود.
+- الإقامة بمنطقة بوسطن/كامبريدج طول فترة الزمالة.
+
+شو بتغطي؟
+- راتب 87,500 دولار على 9.5 شهور.
+- 5,000 دولار للسفر والسكن ببداية الزمالة.
+- تأمين صحي إلك ولعيلتك المرافقة، ودعم حضانة للأطفال (500 لـ 750 دولار بالشهر لمن ينطبق عليه).
+- مواصلات مدعومة ودخول مجاني أو مخفّض للمتاحف.
+
+كيف تقدّم؟
+- الطلب أونلاين على صفحة البرنامج الرسمية.
+
+آخر موعد: 9 كانون الثاني 2027، الساعة 11:59 مساءً بتوقيت شرق أمريكا.',
+  'زمالات',
+  'Knight Science Journalism Program at MIT',
+  'أمريكا',
+  'FULLY_FUNDED',
+  '2027-01-09',
+  '9 يناير 2027',
+  false, true, true,
+  'https://ksj.mit.edu/fellowships/academic-year-fellowship/',
+  'https://ksj.mit.edu/fellowships/academic-year-fellowship/',
+  'MIT Knight Science Journalism', 'https://ksj.mit.edu/fellowships/academic-year-fellowship/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ksj-mit-academic-year-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'ksj-mit-academic-year-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ksj-mit-academic-year-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ksj-mit-africa-middle-east-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ksj-mit-africa-middle-east-fellowship-2027',
+  'زمالة MIT لتطوير الصحافة العلمية في أفريقيا والشرق الأوسط 2027',
+  true,
+  'فصل دراسي بمعهد MIT لصحفيين علميين مقيمين بأفريقيا أو الشرق الأوسط: 40,000 دولار و5,000 للسفر والسكن وتأمين صحي. آخر موعد 9 كانون الثاني 2027.',
+  'زمالة من برنامج Knight Science Journalism بمعهد MIT مخصصة للصحفيين اللي بيغطوا العلوم والصحة والبيئة بأفريقيا والشرق الأوسط، لفصل الخريف 2027 (تقريبًا من آب لكانون الأول).
+
+مين بقدر يقدّم؟
+- صحفي مقيم بأفريقيا أو الشرق الأوسط، وعنده 3 سنين خبرة على الأقل بتغطية العلوم أو الصحة أو البيئة بالمنطقة.
+- إنجليزي قوي.
+- قادر ياخد فيزا أمريكية (عادة J-1). إذا بلدك عليه قيود فيزا أمريكية، البرنامج بنصح تستنى إلا إذا معك جواز ثاني بدون قيود.
+
+شو بتغطي؟
+- راتب 40,000 دولار على 4.5 شهور.
+- 5,000 دولار للسفر والسكن.
+- تأمين صحي إلك ولعيلتك، ودعم حضانة لمن ينطبق عليه.
+- مواصلات ومتاحف بأسعار مخفّضة.
+
+كيف تقدّم؟
+- الطلب أونلاين على صفحة الزمالة الرسمية.
+
+آخر موعد: 9 كانون الثاني 2027، الساعة 11:59 مساءً بتوقيت شرق أمريكا.',
+  'زمالات',
+  'Knight Science Journalism Program at MIT',
+  'أمريكا',
+  'FULLY_FUNDED',
+  '2027-01-09',
+  '9 يناير 2027',
+  false, false, true,
+  'https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/',
+  'https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/',
+  'MIT Knight Science Journalism', 'https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ksj-mit-africa-middle-east-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'ksj-mit-africa-middle-east-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'فلسطين' union all select 'سوريا' union all select 'لبنان' union all select 'العراق' union all select 'مصر' union all select 'السعودية' union all select 'الإمارات' union all select 'الكويت' union all select 'قطر' union all select 'البحرين' union all select 'عُمان' union all select 'اليمن' union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'ksj-mit-africa-middle-east-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- oist-research-internship-fall-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'oist-research-internship-fall-2027',
+  'تدريب بحثي ممول بمعهد أوكيناوا للعلوم والتكنولوجيا OIST في اليابان (خريف 2027)',
+  true,
+  'تدريب بحثي 4 لـ 6 شهور بمعهد OIST باليابان لطلاب البكالوريوس والماجستير والخريجين: تذكرة طيران وسكن مجاني و2,400 ين عن كل يوم عمل. آخر موعد 15 نيسان 2027.',
+  'معهد أوكيناوا للعلوم والتكنولوجيا (OIST) بيفتح برنامج التدريب البحثي (Research Internship) لدورة خريف 2027، والتدريب بيكون بين 1 تشرين الأول 2027 و31 آذار 2028 لمدة 4 لـ 6 شهور.
+
+مين بقدر يقدّم؟
+- طالب بآخر سنتين من البكالوريوس، أو طالب ماجستير بأي سنة، أو خريج بكالوريوس أو ماجستير.
+- إذا لسا طالب، لازم موافقة جامعتك.
+- طلاب الدكتوراه الحاليين أو السابقين مش مؤهلين.
+- ما في شرط جنسية.
+
+شو بتغطي؟
+- تذكرة طيران ذهاب وعودة.
+- سكن مفروش داخل أو قريب من الحرم على حساب المعهد.
+- بدل 2,400 ين ياباني عن كل يوم عمل.
+- مساعدة بالفيزا (شهادة الأهلية CoE) واشتراك بباص المعهد.
+
+ملاحظة: في رسوم طلب 5,000 ين ما بترجع.
+
+كيف تقدّم؟
+- اختار المشرفين والمشاريع المتاحة على صفحة المعهد، وقدّم أونلاين.
+
+آخر موعد: 15 نيسان 2027، الساعة 11:59 مساءً بتوقيت اليابان (النتائج منتصف حزيران 2027).',
+  'زمالات',
+  'Okinawa Institute of Science and Technology (OIST)',
+  'اليابان',
+  'FULLY_FUNDED',
+  '2027-04-15',
+  '15 أبريل 2027',
+  false, false, true,
+  'https://www.oist.jp/admissions/research-internship/apply-research-internship',
+  'https://www.oist.jp/admissions/research-internship/apply-research-internship',
+  'OIST', 'https://www.oist.jp/admissions/research-internship/apply-research-internship',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'oist-research-internship-fall-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'oist-research-internship-fall-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'oist-research-internship-fall-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- iiasa-yssp-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'iiasa-yssp-2027',
+  'برنامج العلماء الشباب الصيفي YSSP بمعهد IIASA في النمسا 2027',
+  true,
+  '3 شهور بحث صيفي بمعهد IIASA قرب فيينا لطلاب الدكتوراه، والتمويل حسب بلدك (الدول الأعضاء مثل مصر بتمول مشاركيها عادة). آخر موعد 10 كانون الثاني 2027.',
+  'المعهد الدولي لتحليل النظم التطبيقية (IIASA) بلاكسنبورغ قرب فيينا بيفتح التقديم على برنامج العلماء الشباب الصيفي (YSSP) لسنة 2027. البرنامج بيمتد من 1 حزيران لـ 28 آب تقريبًا، وبتشتغل فيه على مشروع بحثي مع باحثين من المعهد.
+
+مين بقدر يقدّم؟
+- طالب دكتوراه، والأفضل يكون باقي له سنة أو سنتين ليخلص، وبحثه مرتبط بمجالات المعهد (مناخ، طاقة، مياه، سكان، غذاء، اقتصاد، أنظمة...).
+- إنجليزي كافي، وتفرّغ كامل وحضور شخصي طول الصيف.
+
+التمويل:
+- التمويل بيختلف حسب بلدك: المنظمات الوطنية بالدول الأعضاء بالمعهد (ومنها مصر عن طريق أكاديمية البحث العلمي) بتمول مشاركينها عادة، وفي زمالات من المعهد. اقرأ صفحة التكاليف والتمويل بموقع المعهد قبل ما تقدّم.
+
+كيف تقدّم؟
+- الطلب أونلاين عن طريق منصة Onlyfy، وما بتقدر تحفظ الطلب بالنص، فجهّز كل شي قبل.
+
+آخر موعد: 10 كانون الثاني 2027، الساعة 11 مساءً بتوقيت وسط أوروبا.',
+  'زمالات',
+  'International Institute for Applied Systems Analysis (IIASA)',
+  'النمسا',
+  'PARTIALLY_FUNDED',
+  '2027-01-10',
+  '10 يناير 2027',
+  false, false, true,
+  'https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information',
+  'https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information',
+  'IIASA', 'https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'iiasa-yssp-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'iiasa-yssp-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'iiasa-yssp-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ncku-distinguished-international-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ncku-distinguished-international-scholarship-2027',
+  'منحة التميّز للطلاب الدوليين بجامعة تشنغ كونغ الوطنية NCKU في تايوان 2027',
+  true,
+  'إعفاء من الرسوم الدراسية للبكالوريوس، وإعفاء من الرسوم مع راتب شهري يحدده كل كلية للماجستير والدكتوراه بجامعة NCKU. آخر موعد للتقديم 3 آذار 2027.',
+  'جامعة تشنغ كونغ الوطنية (NCKU) بمدينة تاينان من أقوى جامعات تايوان بالهندسة والعلوم والطب، وبتقدّم منحة Distinguished International Student Scholarship للطلاب الدوليين الجدد بدفعة خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي بيقدّم على برنامج درجة كاملة (بكالوريوس أو ماجستير أو دكتوراه) بالجامعة لدفعة خريف 2027.
+- طلاب الماجستير والدكتوراه لازم يعملوا مقابلة مع القسم.
+- مش مؤهل إذا معك إقامة تايوانية على أساس عمل، وإذا أجّلت التسجيل بتخسر المنحة.
+
+شو بتغطي؟
+- البكالوريوس: إعفاء من الرسوم الدراسية.
+- الماجستير والدكتوراه: إعفاء من الرسوم الدراسية والرسوم الأخرى، وراتب شهري بتحدده كل كلية.
+- ما بتنجمع عادة مع منح الحكومة التايوانية.
+
+كيف تقدّم؟
+- قدّم طلب القبول الدولي أونلاين، وحدّد طلب المنحة بالطلب حسب دليل القبول.
+
+آخر موعد: باب التقديم لخريف 2027 من 11 كانون الأول 2026 لحد 3 آذار 2027.',
+  'منح دراسية',
+  'National Cheng Kung University (NCKU)',
+  'تايوان',
+  'PARTIALLY_FUNDED',
+  '2027-03-03',
+  '3 مارس 2027',
+  false, false, true,
+  'https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en',
+  'https://oia.ncku.edu.tw/p/404-1032-229817.php?Lang=en',
+  'NCKU Office of International Affairs', 'https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ncku-distinguished-international-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'ncku-distinguished-international-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ncku-distinguished-international-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ncku-elite-doctoral-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ncku-elite-doctoral-scholarship-2027',
+  'منحة الدكتوراه للنخبة بجامعة تشنغ كونغ الوطنية NCKU في تايوان 2027',
+  true,
+  'إعفاء كامل من الرسوم وراتب لحد 25,000 دولار تايواني بالشهر لطلاب الدكتوراه الدوليين المتميزين بجامعة NCKU، لأول 4 سنين. آخر موعد للتقديم 3 آذار 2027.',
+  'منحة NCKU Elite Doctoral Scholarship من جامعة تشنغ كونغ الوطنية بتايوان لطلاب الدكتوراه الدوليين بدوام كامل (من دفعات 2026-2027 وما بعد).
+
+مين بقدر يقدّم؟
+- طالب دولي مقبول ببرنامج دكتوراه بدوام كامل بالجامعة، بأول 4 سنين من الدراسة.
+- ما في طلب منفصل: القسم هو اللي بيرشّح المتقدمين المتميزين، فاذكر اهتمامك بالمنحة وتواصل مع القسم والمشرف.
+
+شو بتغطي؟
+- إعفاء كامل من الرسوم الدراسية والرسوم الأخرى.
+- راتب شهري لحد 25,000 دولار تايواني.
+
+كيف تقدّم؟
+- قدّم على الدكتوراه عن طريق نظام القبول الدولي للجامعة لدفعة خريف 2027.
+
+آخر موعد: باب التقديم لخريف 2027 بيسكّر 3 آذار 2027.',
+  'منح دراسية',
+  'National Cheng Kung University (NCKU)',
+  'تايوان',
+  'FULLY_FUNDED',
+  '2027-03-03',
+  '3 مارس 2027',
+  false, false, true,
+  'https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en',
+  'https://oia.ncku.edu.tw/p/404-1032-229817.php?Lang=en',
+  'NCKU Office of International Affairs', 'https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ncku-elite-doctoral-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'ncku-elite-doctoral-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ncku-elite-doctoral-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nthu-international-ug-scholarship-fall-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nthu-international-ug-scholarship-fall-2027',
+  'منحة جامعة تسينغ هوا الوطنية NTHU للطلاب الدوليين بالبكالوريوس (خريف 2027)',
+  true,
+  'منحة كاملة (رسوم + 5,000 دولار تايواني شهريًا) أو إعفاء من الرسوم لطلاب البكالوريوس الدوليين بجامعة NTHU بتايوان. آخر موعد 25 كانون الثاني 2027.',
+  'جامعة تسينغ هوا الوطنية (NTHU) بمدينة هسينشو من أقوى جامعات تايوان بالعلوم والهندسة، وبتقدّم منحة NTHU International Student Scholarship للطلاب الدوليين الجدد بالبكالوريوس لدفعة خريف 2027.
+
+مين بقدر يقدّم؟
+- طالب دولي بيقدّم على بكالوريوس بالجامعة حسب أنظمة وزارة التعليم التايوانية للطلاب الدوليين، وبيدفع رسوم الطالب الدولي.
+- ما بتنجمع مع منحة حكومية تايوانية ثانية.
+- مش مؤهل إذا معك إقامة على أساس تصريح عمل، والمتقدمين لكلية أبحاث أشباه الموصلات ما بيقدروا يقدموا عليها.
+
+شو بتغطي؟
+- النوع (A): رسوم دراسية ورسوم أخرى ورسوم الساعات، وبدل معيشة 5,000 دولار تايواني بالشهر.
+- النوع (B): إعفاء من الرسوم بس.
+- المنحة لسنة، وبتنجدّد لحد 4 سنين بطلب كل سنة.
+- ما بتغطي التأمين والسكن.
+
+كيف تقدّم؟
+- بطلب القبول أونلاين، علّم خيار التقديم على المنحة بقسم المعلومات الشخصية.
+
+آخر موعد: 25 كانون الثاني 2027، الساعة 3 العصر بتوقيت تايوان (النتائج آخر نيسان لأول أيار 2027).',
+  'منح دراسية',
+  'National Tsing Hua University (NTHU)',
+  'تايوان',
+  'PARTIALLY_FUNDED',
+  '2027-01-25',
+  '25 يناير 2027',
+  false, false, true,
+  'https://oga.site.nthu.edu.tw/var/file/524/1524/img/4520/ApplicationGuidelinesforFall2027(UG).pdf',
+  'https://apply.nthu.edu.tw/en/article/212-admission',
+  'NTHU Office of Global Affairs', 'https://oga.site.nthu.edu.tw/var/file/524/1524/img/4520/ApplicationGuidelinesforFall2027(UG).pdf',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nthu-international-ug-scholarship-fall-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'nthu-international-ug-scholarship-fall-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nthu-international-ug-scholarship-fall-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- acor-jordanian-graduate-student-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'acor-jordanian-graduate-student-scholarship-2027',
+  'منحة طلاب الدراسات العليا الأردنيين من المركز الأمريكي للأبحاث ACOR بعمّان 2027',
+  true,
+  'منحة 3,000 دولار لطالب أردني بالماجستير أو الدكتوراه بجامعة أردنية بمجالات التراث الثقافي. آخر موعد 15 شباط 2027.',
+  'المركز الأمريكي للأبحاث (ACOR) بعمّان بيقدّم منحة Jordanian Graduate Student Scholarship للفترة من 1 حزيران 2027 لـ 31 أيار 2028.
+
+مين بقدر يقدّم؟
+- مواطن أردني مسجّل ببرنامج ماجستير أو دكتوراه بجامعة أردنية.
+- تخصصك مرتبط بالتراث الثقافي (آثار، تاريخ، تراث، متاحف وما شابه).
+
+شو بتغطي؟
+- منحة وحدة بقيمة 3,000 دولار.
+
+كيف تقدّم؟
+- الطلب أونلاين عن طريق بوابة زمالات ACOR (SM Apply) المربوطة بصفحة الزمالات، وللأسئلة: fellowships@acorjordan.org.
+
+آخر موعد: 15 شباط 2027.',
+  'منح دراسية',
+  'American Center of Research (ACOR), Amman',
+  'الأردن',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://acorjordan.org/fellowships-2/',
+  'https://acorjordan.org/fellowships-2/',
+  'ACOR Jordan', 'https://acorjordan.org/fellowships-2/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'acor-jordanian-graduate-student-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'acor-jordanian-graduate-student-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat) n
+where o.slug = 'acor-jordanian-graduate-student-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- acor-james-sauer-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'acor-james-sauer-fellowship-2027',
+  'زمالة جيمس ساور من المركز الأمريكي للأبحاث ACOR لطلاب الآثار الأردنيين 2027',
+  true,
+  'زمالة 2,500 دولار لطالب دراسات عليا أردني بتخصص الآثار أو التراث الثقافي، بأي جامعة بالعالم. آخر موعد 15 شباط 2027.',
+  'زمالة James A. Sauer Fellowship من المركز الأمريكي للأبحاث (ACOR) بعمّان، لدورة 2027-2028.
+
+مين بقدر يقدّم؟
+- طالب دراسات عليا (ماجستير أو دكتوراه) بجنسية أردنية.
+- مسجّل ببرنامج آثار أو تراث ثقافي، بأي دولة (مش لازم بالأردن).
+
+شو بتغطي؟
+- زمالة وحدة بقيمة 2,500 دولار لدعم دراستك أو بحثك.
+
+كيف تقدّم؟
+- الطلب أونلاين عن طريق بوابة زمالات ACOR المربوطة بصفحة الزمالات، وللأسئلة: fellowships@acorjordan.org.
+
+آخر موعد: 15 شباط 2027.',
+  'زمالات',
+  'American Center of Research (ACOR), Amman',
+  'الأردن / أي دولة',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://acorjordan.org/fellowships-2/',
+  'https://acorjordan.org/fellowships-2/',
+  'ACOR Jordan', 'https://acorjordan.org/fellowships-2/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'acor-james-sauer-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'acor-james-sauer-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat) n
+where o.slug = 'acor-james-sauer-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- acor-frederick-wenger-award-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'acor-frederick-wenger-award-2027',
+  'منحة فريدريك-وينغر من المركز الأمريكي للأبحاث ACOR للطلاب الأردنيين 2027',
+  true,
+  'منحتين بقيمة 2,000 دولار لكل وحدة لطلاب أردنيين بالبكالوريوس أو الدراسات العليا بجامعات أردنية، مع أفضلية للتراث الثقافي. آخر موعد 15 شباط 2027.',
+  'منحة Frederick-Wenger Memorial Endowment من المركز الأمريكي للأبحاث (ACOR) بعمّان.
+
+مين بقدر يقدّم؟
+- مواطن أردني مسجّل ببكالوريوس أو ماجستير أو دكتوراه بجامعة أردنية.
+- المنحة مفتوحة لكل التخصصات، بس الأفضلية للدراسة المرتبطة بالتراث الثقافي الأردني.
+
+شو بتغطي؟
+- منحتين، كل وحدة 2,000 دولار.
+
+كيف تقدّم؟
+- الطلب أونلاين عن طريق بوابة زمالات ACOR المربوطة بصفحة الزمالات، وللأسئلة: fellowships@acorjordan.org.
+
+آخر موعد: 15 شباط 2027.',
+  'منح دراسية',
+  'American Center of Research (ACOR), Amman',
+  'الأردن',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://acorjordan.org/fellowships-2/',
+  'https://acorjordan.org/fellowships-2/',
+  'ACOR Jordan', 'https://acorjordan.org/fellowships-2/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'acor-frederick-wenger-award-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'acor-frederick-wenger-award-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat) n
+where o.slug = 'acor-frederick-wenger-award-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- acor-jennifer-groot-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'acor-jennifer-groot-fellowship-2027',
+  'زمالة جينيفر غروت من المركز الأمريكي للأبحاث ACOR للتحضير للدراسات العليا بالخارج 2027',
+  true,
+  'دعم للأردنيين والمقيمين بالأردن (وخصوصًا السوريين) للتحضير للدراسات العليا بأوروبا أو الأمريكيتين: دورات إنجليزي وتحضير امتحانات ومتابعة من ACOR. آخر موعد 15 شباط 2027.',
+  'زمالة Jennifer C. Groot II Memorial Fellowship من المركز الأمريكي للأبحاث (ACOR) بعمّان، بتساعد الشباب يتحضّروا للتقديم على دراسات عليا بالخارج.
+
+مين بقدر يقدّم؟
+- أردنيين أو مقيمين بالأردن، وخصوصًا السوريين.
+- ناوي تقدّم على دراسات عليا بأوروبا أو الأمريكيتين.
+- الأفضلية لتخصصات الآثار والتاريخ والتراث الثقافي الأردني.
+
+شو بتغطي؟
+- دورات لغة إنجليزية وتحضير لامتحانات مثل IELTS/TOEFL/GRE، ومتابعة ودعم من فريق ACOR بالتقديم. المركز ما ذكر مبلغ محدد بالصفحة.
+
+كيف تقدّم؟
+- الطلب أونلاين عن طريق بوابة زمالات ACOR المربوطة بصفحة الزمالات، وللأسئلة: fellowships@acorjordan.org.
+
+آخر موعد: 15 شباط 2027.',
+  'زمالات',
+  'American Center of Research (ACOR), Amman',
+  'الأردن',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://acorjordan.org/fellowships-2/',
+  'https://acorjordan.org/fellowships-2/',
+  'ACOR Jordan', 'https://acorjordan.org/fellowships-2/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'acor-jennifer-groot-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'acor-jennifer-groot-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'سوريا') n
+where o.slug = 'acor-jennifer-groot-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- wenner-gren-dissertation-fieldwork-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'wenner-gren-dissertation-fieldwork-2027',
+  'منحة وينر-غرين للعمل الميداني لأطروحة الدكتوراه بالأنثروبولوجيا 2027',
+  true,
+  'لحد 25,000 دولار لطلاب الدكتوراه بالأنثروبولوجيا من أي جنسية لتمويل البحث الميداني للأطروحة. آخر موعد 1 أيار 2027.',
+  'مؤسسة وينر-غرين (Wenner-Gren Foundation) الأمريكية من أكبر ممولي أبحاث الأنثروبولوجيا بالعالم، وبتقدّم منحة Dissertation Fieldwork Grant مرتين بالسنة.
+
+مين بقدر يقدّم؟
+- طلاب من أي جنسية أو جامعة.
+- مسجّل بدكتوراه بالأنثروبولوجيا، أو معك شهادة سابقة بالأنثروبولوجيا، أو مشرفك من القسم.
+- لازم تكون مخلص كل متطلبات الدكتوراه غير الأطروحة قبل بداية المنحة.
+- المشاريع بسوريا وبعض الدول الثانية بتحتاج أوراق إضافية قبل صرف المبلغ.
+
+شو بتغطي؟
+- لحد 25,000 دولار لتكاليف البحث الميداني، وممكن تغطي مراحل منفصلة (مثلًا صيفين).
+- ما بتغطي المصاريف الإدارية للجامعة.
+
+كيف تقدّم؟
+- عن طريق بوابة المؤسسة، اللي بتفتح قبل الموعد بشهرين.
+
+آخر موعد: 1 أيار 2027 (والدورة اللي بعدها 1 تشرين الثاني).',
+  'منح دراسية',
+  'Wenner-Gren Foundation',
+  'أمريكا (البحث بأي بلد)',
+  'PARTIALLY_FUNDED',
+  '2027-05-01',
+  '1 مايو 2027',
+  false, false, true,
+  'https://www.wennergren.org/grant/dissertation-fieldwork-grant/',
+  'https://www.wennergren.org/grant/dissertation-fieldwork-grant/',
+  'Wenner-Gren Foundation', 'https://www.wennergren.org/grant/dissertation-fieldwork-grant/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'wenner-gren-dissertation-fieldwork-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'wenner-gren-dissertation-fieldwork-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'wenner-gren-dissertation-fieldwork-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- wenner-gren-post-phd-research-grant-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'wenner-gren-post-phd-research-grant-2027',
+  'منحة وينر-غرين البحثية لما بعد الدكتوراه بالأنثروبولوجيا 2027',
+  true,
+  'لحد 25,000 دولار لحملة الدكتوراه بالأنثروبولوجيا من أي جنسية لتمويل مشروع بحثي. آخر موعد 1 أيار 2027.',
+  'منحة Post-Ph.D. Research Grant من مؤسسة وينر-غرين (Wenner-Gren Foundation) لتمويل أبحاث الأنثروبولوجيا بعد الدكتوراه.
+
+مين بقدر يقدّم؟
+- باحثين من أي جنسية أو جهة.
+- معك دكتوراه بالأنثروبولوجيا وقت التقديم، أو دكتوراه بمجال قريب مع تعيين أكاديمي بالأنثروبولوجيا.
+- الباحثين المستقلين والكبار بقدروا يقدموا.
+
+شو بتغطي؟
+- لحد 25,000 دولار لتكاليف البحث، بدون حد لمدة المشروع، وممكن تغطي مراحل منفصلة.
+- ما بتغطي المصاريف الإدارية للمؤسسة اللي بتشتغل فيها.
+
+كيف تقدّم؟
+- عن طريق بوابة المؤسسة اللي بتفتح قبل الموعد بشهرين (حوالي 1 آذار). المنحة للمشاريع اللي بتبلش خلال 2028.
+
+آخر موعد: 1 أيار 2027.',
+  'زمالات',
+  'Wenner-Gren Foundation',
+  'أمريكا (البحث بأي بلد)',
+  'PARTIALLY_FUNDED',
+  '2027-05-01',
+  '1 مايو 2027',
+  false, false, true,
+  'https://wennergren.org/program/post-phd-research-grant/',
+  'https://wennergren.org/program/post-phd-research-grant/',
+  'Wenner-Gren Foundation', 'https://wennergren.org/program/post-phd-research-grant/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'wenner-gren-post-phd-research-grant-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'wenner-gren-post-phd-research-grant-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'wenner-gren-post-phd-research-grant-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- wenner-gren-wadsworth-international-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'wenner-gren-wadsworth-international-fellowship-2027',
+  'زمالة وادزورث الدولية من مؤسسة وينر-غرين لدكتوراه الأنثروبولوجيا بالخارج 2027',
+  true,
+  '20,000 دولار بالسنة (لحد 3 سنين) لطلاب من دول نامية بدهم يدرسوا دكتوراه أنثروبولوجيا بجامعة برّا بلدهم: رسوم وسفر ومعيشة. آخر موعد 1 آذار 2027.',
+  'زمالة Wadsworth International Fellowship من مؤسسة وينر-غرين (Wenner-Gren Foundation) بتدعم طلاب من دول فيها فرص قليلة للتدريب المتقدم بالأنثروبولوجيا، ليدرسوا الدكتوراه بجامعة بدولة ثانية.
+
+مين بقدر يقدّم؟
+- مواطن دولة مش من الدول عالية الدخل (فدول الخليج مستثناة)، وبدك تدرس الدكتوراه برّا بلدك.
+- معك طلب دكتوراه قيد الدراسة بجامعة مضيفة، ومشرف من الجامعة المضيفة ومشرف من جامعة ببلدك.
+- للتأكد إن بلدك مؤهل: internationalprograms@wennergren.org.
+
+شو بتغطي؟
+- 20,000 دولار بالسنة، وبتنجدّد لحد سنتين زيادة، وممكن تقدّم على سنة إضافية لكتابة الأطروحة.
+- بتصرفها على السفر والمعيشة والرسوم والتأمين والكتب وتكاليف البحث.
+
+كيف تقدّم؟
+- عن طريق بوابة المؤسسة، اللي بتفتح قبل الموعد بشهرين. القرارات بحدود 1 أيار.
+
+آخر موعد: 1 آذار 2027 (للزمالات اللي بتبلش بالسنة الدراسية 2027-2028).',
+  'منح دراسية',
+  'Wenner-Gren Foundation',
+  'أي دولة (برّا بلدك)',
+  'PARTIALLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://wennergren.org/program/wadsworth-international-fellowships/',
+  'https://wennergren.org/program/wadsworth-international-fellowships/',
+  'Wenner-Gren Foundation', 'https://wennergren.org/program/wadsworth-international-fellowships/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'wenner-gren-wadsworth-international-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'wenner-gren-wadsworth-international-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'الأردن' as nat union all select 'فلسطين' union all select 'سوريا' union all select 'لبنان' union all select 'العراق' union all select 'مصر' union all select 'اليمن' union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'wenner-gren-wadsworth-international-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- leakey-foundation-research-grants-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'leakey-foundation-research-grants-2027',
+  'منح مؤسسة ليكي البحثية لدراسات أصل الإنسان 2027',
+  true,
+  'لحد 20,000 دولار لطلاب الدكتوراه المتقدمين ولحد 30,000 لحملة الدكتوراه من أي جنسية، لأبحاث أصل الإنسان وتطوره. آخر موعد 10 كانون الثاني 2027.',
+  'مؤسسة ليكي (The Leakey Foundation) الأمريكية بتمول أبحاث أصل الإنسان وتطوره (أنثروبولوجيا حيوية، علم الحفريات البشرية، علم الرئيسيات، آثار ما قبل التاريخ وغيرها).
+
+مين بقدر يقدّم؟
+- طالب دكتوراه متقدم (خلص كل شي غير الأطروحة)، أو حامل دكتوراه.
+- لازم تكون تابع لجامعة أو متحف.
+- ما في شرط جنسية، البرنامج مفتوح لكل العالم.
+- طلاب البكالوريوس والماجستير مش مؤهلين.
+
+شو بتغطي؟
+- لحد 20,000 دولار لطلاب الدكتوراه.
+- لحد 30,000 دولار للباحثين بعد الدكتوراه.
+
+كيف تقدّم؟
+- الطلب أونلاين على موقع المؤسسة (القرارات بنيسان لدورة الربيع).
+
+آخر موعد: 10 كانون الثاني 2027 (والدورة اللي بعدها 15 تموز).',
+  'زمالات',
+  'The Leakey Foundation',
+  'أمريكا (البحث بأي بلد)',
+  'PARTIALLY_FUNDED',
+  '2027-01-10',
+  '10 يناير 2027',
+  false, false, true,
+  'https://leakeyfoundation.org/grant/research/',
+  'https://leakeyfoundation.org/grant/research/',
+  'The Leakey Foundation', 'https://leakeyfoundation.org/grant/research/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'leakey-foundation-research-grants-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl union all select 'بحث وما بعد الدكتوراه') d
+where o.slug = 'leakey-foundation-research-grants-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'leakey-foundation-research-grants-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ceu-gerd-bucerius-history-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ceu-gerd-bucerius-history-scholarship-2027',
+  'منحة غيرد بوسيريوس لماجستير الدراسات التاريخية بالجامعة الأوروبية المركزية CEU بفيينا 2027',
+  true,
+  'إعفاء كامل من الرسوم وراتب شهري للسكن والمعيشة و1,000 يورو للبحث لماجستير الدراسات التاريخية بجامعة CEU بفيينا. آخر موعد 2 شباط 2027.',
+  'الجامعة الأوروبية المركزية (CEU) بفيينا أعلنت عن منحة Gerd Bucerius History Scholarship لماجستير الدراسات التاريخية اللي بيبلش أيلول 2027.
+
+مين بقدر يقدّم؟
+- كل المتقدمين لماجستير الدراسات التاريخية (سنة أو سنتين) بمسار التاريخ أو مسار دراسات العصور القديمة المتأخرة والوسطى.
+- الاختيار على أساس التميّز الأكاديمي.
+
+شو بتغطي؟
+- إعفاء من الرسوم الدراسية 100%.
+- راتب شهري للسكن والمعيشة بفيينا.
+- 1,000 يورو مرة وحدة لمصاريف البحث.
+
+كيف تقدّم؟
+- ما في طلب منفصل: قدّم على البرنامج بأوراق القبول العادية بـ CEU، وفيك تذكر بطلبك إذا بدك تشتغل مع أستاذ معيّن.
+
+آخر موعد: 2 شباط 2027.',
+  'منح دراسية',
+  'Central European University (CEU)',
+  'النمسا',
+  'FULLY_FUNDED',
+  '2027-02-02',
+  '2 فبراير 2027',
+  false, false, true,
+  'https://www.ceu.edu/news/2026-12/scholarship-announcement-gerd-bucerius-history-scholarship',
+  'https://www.ceu.edu/news/2026-12/scholarship-announcement-gerd-bucerius-history-scholarship',
+  'CEU', 'https://www.ceu.edu/news/2026-12/scholarship-announcement-gerd-bucerius-history-scholarship',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ceu-gerd-bucerius-history-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'ceu-gerd-bucerius-history-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ceu-gerd-bucerius-history-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ceu-masters-financial-aid-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ceu-masters-financial-aid-2027',
+  'منح الجامعة الأوروبية المركزية CEU بفيينا لطلاب الماجستير 2027-2028',
+  true,
+  'إعفاء من 50% لـ 80% من الرسوم (وأحيانًا كامل) وراتب 300 لـ 750 يورو بالشهر لطلاب الماجستير من كل الدول بجامعة CEU. آخر جولة للمنح 2 شباط 2027.',
+  'الجامعة الأوروبية المركزية (CEU) بفيينا، جامعة معروفة بالعلوم الاجتماعية والإنسانية والقانون والسياسات العامة والأعمال، بتقدّم منح على أساس التميّز لطلاب الماجستير.
+
+مين بقدر يقدّم؟
+- متقدمين من أي دولة على أغلب برامج الماجستير بدوام كامل. شوف صفحة برنامجك أول.
+- المنح الجامعية بتنعطى بس بأول جولتين للتقديم.
+
+شو بتغطي؟
+- منحة رسوم (Master''s Tuition Award): بتغطي 50% لـ 80% من الرسوم، والتغطية الكاملة بحالات استثنائية.
+- منحة معيشة (Master''s Stipend Award): من 300 لـ 750 يورو بالشهر.
+
+كيف تقدّم؟
+- بطلب القبول بـ CEU، علّم إنك بدك منحة بقسم Funding.
+
+آخر موعد: 2 شباط 2027 (الجولة الثانية، آخر جولة فيها منح من الجامعة).',
+  'منح دراسية',
+  'Central European University (CEU)',
+  'النمسا',
+  'PARTIALLY_FUNDED',
+  '2027-02-02',
+  '2 فبراير 2027',
+  false, false, true,
+  'https://www.ceu.edu/admissions/financial-aid',
+  'https://www.ceu.edu/admissions/master',
+  'CEU', 'https://www.ceu.edu/admissions/financial-aid',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ceu-masters-financial-aid-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'ceu-masters-financial-aid-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ceu-masters-financial-aid-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- hanze-scholarship-masters-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hanze-scholarship-masters-2027',
+  'منحة جامعة هانزه للعلوم التطبيقية للماجستير في هولندا 2027-2028',
+  true,
+  '10,000 يورو بالسنة (1,000 بالشهر) لطلاب الماجستير من خارج أوروبا بجامعة هانزه بخرونينغن، وممكن معها NL Scholarship. التقديم من 1 آذار لـ 30 نيسان 2027.',
+  'جامعة هانزه للعلوم التطبيقية (Hanze University of Applied Sciences) بمدينة خرونينغن الهولندية بتقدّم منحة Hanze Scholarship لطلاب الماجستير من خارج أوروبا اللي بيبلشوا أيلول 2027.
+
+مين بقدر يقدّم؟
+- جنسيتك من خارج المنطقة الاقتصادية الأوروبية (EEA) وبتدفع الرسوم الدولية.
+- مقبول ببرنامج ماجستير بدوام كامل من البرامج المشمولة بالمنحة.
+- لازم تدرس فعليًا بالجامعة وتشارك بالمحاضرات والمشاريع.
+
+شو بتغطي؟
+- 10,000 يورو بالسنة الدراسية، بتنصرف 1,000 يورو بالشهر.
+- في كمان منحة NL Scholarship (5,000 يورو مرة وحدة) بنفس فترة التقديم لمن ما درس بهولندا قبل.
+- في منحة للسنة الثانية بشروط (30 نقطة ECTS وموافقة البرنامج).
+
+كيف تقدّم؟
+- لازم توخذ قبول بالبرنامج أول، وبعدها مسؤول القبول بيبعتلك رابط التقديم على المنحة.
+
+آخر موعد: التقديم من 1 آذار لـ 30 نيسان 2027، والنتائج لحد 11 حزيران 2027.',
+  'منح دراسية',
+  'Hanze University of Applied Sciences',
+  'هولندا',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  '30 أبريل 2027',
+  false, false, true,
+  'https://www.hanze.nl/en/studychoice/studying-at-hanze/financing-your-studies',
+  'https://www.hanze.nl/en/studychoice/studying-at-hanze/financing-your-studies',
+  'Hanze University of Applied Sciences', 'https://www.hanze.nl/en/studychoice/studying-at-hanze/financing-your-studies',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hanze-scholarship-masters-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'hanze-scholarship-masters-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hanze-scholarship-masters-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- dalarna-university-scholarships-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dalarna-university-scholarships-2027',
+  'منح جامعة دالارنا السويدية لطلاب الماجستير الدوليين (خريف 2027)',
+  true,
+  'خصم 5,000 كرونة من رسوم أول فصل لمن يختار دالارنا أول خيار، ومنح تفوّق لحد 70,000 كرونة على مدار البرنامج. آخر موعد 15 شباط 2027.',
+  'جامعة دالارنا (Dalarna University) بالسويد عندها منحتين لطلاب الماجستير اللي بيدفعوا رسوم وبيبلشوا خريف 2027.
+
+1) منحة Choose Dalarna First
+- إذا حطّيت برنامج ماجستير بدالارنا كأول خيار على موقع UniversityAdmissions.se وقدّمت بالموعد، وانقبلت، وانت مطالب بدفع الرسوم.
+- بتاخد خصم ثابت 5,000 كرونة سويدية من فاتورة أول فصل.
+- طلب المنحة بيفتح بكانون الثاني 2027، وآخر موعد 15 شباط 2027.
+
+2) منحة التفوّق الأكاديمي (Academic Excellence)
+- بتنصرف كل فصل لمن يخلص 30 نقطة بالفصل منهم 15 بأعلى علامات، وبتختلف حسب البرنامج: مثلًا علم البيانات 10,000 كرونة بالفصل (لحد 70,000 بالمجمل)، والبيئة المبنية الموفّرة للطاقة 15,000 بالفصل (لحد 50,000).
+- بتقدّم عليها كل فصل بعد النتائج.
+
+ملاحظة: المنح جزئية وما بتغطي كل الرسوم، وما بتنجمع مع منحة المعهد السويدي (SI).
+
+آخر موعد: 15 شباط 2027 لمنحة Choose Dalarna First.',
+  'منح دراسية',
+  'Dalarna University',
+  'السويد',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://www.du.se/en/study-at-du/tuition-fees-and-scholarships/scholarships/',
+  'https://www.du.se/en/study-at-du/tuition-fees-and-scholarships/scholarships/',
+  'Dalarna University', 'https://www.du.se/en/study-at-du/tuition-fees-and-scholarships/scholarships/',
+  '2026-12-29 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dalarna-university-scholarships-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'dalarna-university-scholarships-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dalarna-university-scholarships-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);

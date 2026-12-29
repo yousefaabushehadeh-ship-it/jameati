@@ -63,9 +63,13 @@ class OpportunitySearchIntegrationTest {
     save("jordan-scholarship","منح دراسية","الأردن",FundingType.FULLY_FUNDED,"ماجستير","الهندسة");
     save("turkey-scholarship","منح دراسية","تركيا",FundingType.FULLY_FUNDED,"ماجستير","الهندسة");
     opportunities.flush();
-    var page=opportunities.findAll(OpportunitySpecifications.publicFilter(new Filter("منح في تركيا",null,"الأردن",null,null,null,null,null),14),PageRequest.of(0,1));
-    assertThat(page.getContent()).extracting(Opportunity::getSlug).contains("search-jordan-scholarship").doesNotContain("search-turkey-scholarship");
+    var filter=OpportunitySpecifications.publicFilter(new Filter("منح في تركيا",null,"الأردن",null,null,null,null,null),14);
+    var all=opportunities.findAll(filter,PageRequest.of(0,500));
+    assertThat(all.getContent()).extracting(Opportunity::getSlug).contains("search-jordan-scholarship").doesNotContain("search-turkey-scholarship");
+    var page=opportunities.findAll(filter,PageRequest.of(0,1));
     assertThat(page.getSize()).isEqualTo(1);
+    assertThat(page.getContent()).hasSize(1);
+    assertThat(page.getContent().get(0).getCountry()).isEqualTo("الأردن");
   }
 
   @Test void nationalityFilterHidesOnlyScholarshipsRestrictedToOtherCountries() {

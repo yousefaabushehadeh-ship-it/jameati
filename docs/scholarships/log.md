@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-29 | college-of-europe-enp-2027 | بلجيكا / بولندا | الجزائر، مصر، الأردن، لبنان، ليبيا، المغرب، فلسطين، سوريا، تونس | https://www.coleurope.eu/admission/scholarships/scholarships-university-graduates-coming-european-neighbourhood
+2026-12-29 | ksj-mit-academic-year-fellowship-2027 | أمريكا | ALL | https://ksj.mit.edu/fellowships/academic-year-fellowship/
+2026-12-29 | ksj-mit-africa-middle-east-fellowship-2027 | أمريكا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/
+2026-12-29 | oist-research-internship-fall-2027 | اليابان | ALL | https://www.oist.jp/admissions/research-internship/apply-research-internship
+2026-12-29 | iiasa-yssp-2027 | النمسا | ALL | https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information
+2026-12-29 | ncku-distinguished-international-scholarship-2027 | تايوان | ALL | https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en
+2026-12-29 | ncku-elite-doctoral-scholarship-2027 | تايوان | ALL | https://oia.ncku.edu.tw/p/404-1032-229890.php?Lang=en
+2026-12-29 | nthu-international-ug-scholarship-fall-2027 | تايوان | ALL | https://oga.site.nthu.edu.tw/var/file/524/1524/img/4520/ApplicationGuidelinesforFall2027(UG).pdf
+2026-12-29 | acor-jordanian-graduate-student-scholarship-2027 | الأردن | الأردن | https://acorjordan.org/fellowships-2/
+2026-12-29 | acor-james-sauer-fellowship-2027 | الأردن / أي دولة | الأردن | https://acorjordan.org/fellowships-2/
+2026-12-29 | acor-frederick-wenger-award-2027 | الأردن | الأردن | https://acorjordan.org/fellowships-2/
+2026-12-29 | acor-jennifer-groot-fellowship-2027 | الأردن | الأردن، سوريا | https://acorjordan.org/fellowships-2/
+2026-12-29 | wenner-gren-dissertation-fieldwork-2027 | أمريكا (البحث بأي بلد) | ALL | https://www.wennergren.org/grant/dissertation-fieldwork-grant/
+2026-12-29 | wenner-gren-post-phd-research-grant-2027 | أمريكا (البحث بأي بلد) | ALL | https://wennergren.org/program/post-phd-research-grant/
+2026-12-29 | wenner-gren-wadsworth-international-fellowship-2027 | أي دولة (برّا بلدك) | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://wennergren.org/program/wadsworth-international-fellowships/
+2026-12-29 | leakey-foundation-research-grants-2027 | أمريكا (البحث بأي بلد) | ALL | https://leakeyfoundation.org/grant/research/
+2026-12-29 | ceu-gerd-bucerius-history-scholarship-2027 | النمسا | ALL | https://www.ceu.edu/news/2026-12/scholarship-announcement-gerd-bucerius-history-scholarship
+2026-12-29 | ceu-masters-financial-aid-2027 | النمسا | ALL | https://www.ceu.edu/admissions/financial-aid
+2026-12-29 | hanze-scholarship-masters-2027 | هولندا | ALL | https://www.hanze.nl/en/studychoice/studying-at-hanze/financing-your-studies
+2026-12-29 | dalarna-university-scholarships-2027 | السويد | ALL | https://www.du.se/en/study-at-du/tuition-fees-and-scholarships/scholarships/
 2026-12-28 | amgen-scholars-asia-2027 | اليابان / سنغافورة / الصين / الهند | البحرين، العراق، الأردن، الكويت، لبنان، عُمان، قطر، السعودية، فلسطين، سوريا، الإمارات، اليمن | https://amgenscholars.com/asia-program/
 2026-12-28 | soas-felix-non-indian-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.soas.ac.uk/study/student-life/finance/scholarships/felix-non-indian-scholarship
 2026-12-28 | birmingham-haywood-history-of-art-phd-2027 | بريطانيا | ALL | https://www.birmingham.ac.uk/study/scholarships-funding/haywood-doctoral-scholarship
