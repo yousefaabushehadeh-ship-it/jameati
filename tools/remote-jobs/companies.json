@@ -57,6 +57,7 @@
   {"ats": "gh", "board": "planetscale", "name": "PlanetScale", "about": "شركة قواعد بيانات سحابية (MySQL/Vitess وPostgreSQL) تخدم شركات تقنية كبرى، وتوظّف عن بُعد."},
   {"ats": "lever", "board": "metabase", "name": "Metabase", "about": "شركة برمجيات مفتوحة المصدر لتحليل البيانات ولوحات المؤشرات، وفريقها يعمل عن بُعد بالكامل من دول مختلفة."},
   {"ats": "ashby", "board": "livekit", "name": "LiveKit", "about": "منصة مفتوحة المصدر للصوت والفيديو اللحظي ووكلاء الذكاء الاصطناعي الصوتيين، وتوظّف عن بُعد."},
-  {"ats": "ashby", "board": "runpod", "name": "Runpod", "about": "منصة سحابية لتشغيل نماذج الذكاء الاصطناعي على معالجات الرسوميات (GPU)، وتوظّف عن بُعد."}
+  {"ats": "ashby", "board": "runpod", "name": "Runpod", "about": "منصة سحابية لتشغيل نماذج الذكاء الاصطناعي على معالجات الرسوميات (GPU)، وتوظّف عن بُعد."},
+  {"ats": "ashby", "board": "wundergraph", "name": "WunderGraph", "about": "شركة ألمانية ناشئة تطوّر Cosmo، منصة مفتوحة المصدر لربط واجهات GraphQL، وتوظّف عن بُعد عبر Deel."}
  ]
 }
