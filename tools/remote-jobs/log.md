@@ -82,3 +82,23 @@
 | 2026-12-28 | Canonical | Accounts Receivable Clerk | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/5243483 |
 | 2026-12-28 | Canonical | Junior Project Manager | Home Based - Americas; Home Based - APAC; Home Based - Ameri | https://job-boards.greenhouse.io/canonical/jobs/5861481 |
 | 2026-12-28 | Canonical | Senior Design Researcher - User Science | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/7528950 |
+| 2026-12-29 | Metabase | CI Engineer | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/ee8203b5-2cf7-4eae-afd6-3f9724761ad9 |
+| 2026-12-29 | Metabase | Security Engineer | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/a0196239-ed3e-4bb0-9760-a52c2fcc0e21 |
+| 2026-12-29 | Metabase | Software Engineer (Backend) | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/85f454d8-e795-4978-8a2b-4b8bfa7d7c37 |
+| 2026-12-29 | Metabase | Senior SRE/DevOps Engineer | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee |
+| 2026-12-29 | Metabase | Head of Partnerships | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/771f4955-3ae9-4849-b5e4-f79d5c481342 |
+| 2026-12-29 | LiveKit | Senior Software Engineer, Distributed Systems | North America; EMEA | https://jobs.ashbyhq.com/livekit/ca47c69a-36eb-48cb-b61b-4134eff78030 |
+| 2026-12-29 | LiveKit | Staff Software Engineer, Distributed Systems | North America; EMEA | https://jobs.ashbyhq.com/livekit/b278b3c7-f9cd-4564-9c6b-ee655de75039 |
+| 2026-12-29 | LiveKit | Senior Infrastructure Engineer | North America; EMEA | https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085 |
+| 2026-12-29 | LiveKit | Staff Infrastructure Engineer | North America; EMEA | https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760 |
+| 2026-12-29 | LiveKit | Senior Product Engineer | North America; San Francisco, CA (Hybrid); EMEA | https://jobs.ashbyhq.com/livekit/463e2769-bb85-4429-96a3-3a175eb228cd |
+| 2026-12-29 | OKX | Head of Marketing Compliance | Remote Roles - EMEA; San Jose, United States (US) | https://job-boards.greenhouse.io/okx/jobs/8014747003 |
+| 2026-12-29 | OKX | Head of Tax Information Reporting | Remote Roles - EMEA; EMEA | https://job-boards.greenhouse.io/okx/jobs/8046685003 |
+| 2026-12-29 | Aptos Labs | Head of Enterprise GTM – Shelby Platform | US/Global (Remote); HQ | https://job-boards.greenhouse.io/aptoslabs/jobs/4645494005 |
+| 2026-12-29 | WunderGraph | Senior/Staff Software Engineer (EMEA) | EMEA | https://jobs.ashbyhq.com/WunderGraph/b6f74cd5-4bd7-4c06-b865-3f61a9f3de8a |
+| 2026-12-29 | WunderGraph | VP of Engineering | EMEA | https://jobs.ashbyhq.com/WunderGraph/79e3f9ed-e998-46c4-88ef-5d02dbb22840 |
+| 2026-12-29 | Canonical | Software Engineer - Python - Cloud - graduate level | Home Based - Americas; Home Based - Americas; Home Based - E | https://job-boards.greenhouse.io/canonical/jobs/3257589 |
+| 2026-12-29 | Canonical | Organisational Development Associate | Home Based - Americas; Home based - EMEA; Home Based - Ameri | https://job-boards.greenhouse.io/canonical/jobs/8160237 |
+| 2026-12-29 | Canonical | Accounts Payable Clerk | Home based - EMEA; Office Based - London, UK; Home Based - E | https://job-boards.greenhouse.io/canonical/jobs/7971310 |
+| 2026-12-29 | Canonical | Content Marketing Manager | Home based - EMEA; Remote Based | https://job-boards.greenhouse.io/canonical/jobs/8046372 |
+| 2026-12-29 | Canonical | Visual Designer | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/5326986 |
