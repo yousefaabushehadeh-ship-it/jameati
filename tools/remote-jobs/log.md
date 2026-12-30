@@ -102,3 +102,17 @@
 | 2026-12-29 | Canonical | Accounts Payable Clerk | Home based - EMEA; Office Based - London, UK; Home Based - E | https://job-boards.greenhouse.io/canonical/jobs/7971310 |
 | 2026-12-29 | Canonical | Content Marketing Manager | Home based - EMEA; Remote Based | https://job-boards.greenhouse.io/canonical/jobs/8046372 |
 | 2026-12-29 | Canonical | Visual Designer | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/5326986 |
+| 2026-12-30 | Canonical | Software Developer (Backend SaaS) | Home Based - Americas; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/4647417 |
+| 2026-12-30 | Canonical | Developer Relations Engineer | Home Based - APAC; Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5143011 |
+| 2026-12-30 | Canonical | Marketing Manager | Home Based - Americas; Home based - EMEA; Home Based - World | https://job-boards.greenhouse.io/canonical/jobs/6110691 |
+| 2026-12-30 | Canonical | Senior HR Generalist - EMEA | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/6762650 |
+| 2026-12-30 | Canonical | Software Engineer - Python - Container Images | Home Based - Americas; Home Based - APAC; Home based - EMEA; | https://job-boards.greenhouse.io/canonical/jobs/6222476 |
+| 2026-12-30 | Aptos Labs | Information Security Engineer, Product | Remote Global (US, EU); HQ; Remote - Global | https://job-boards.greenhouse.io/aptoslabs/jobs/4650606005 |
+| 2026-12-30 | Metabase | Engineering Manager | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/5bf3233d-a162-47b2-8d85-d3650b176c6e |
+| 2026-12-30 | Metabase | Technical Product Lead | Global Remote | Global Remote | remote | https://jobs.lever.co/metabase/428505ba-d14f-4675-832f-385af863093e |
+| 2026-12-30 | Ava Labs | Staff Engineer, AvalancheGo | Remote (Global); Brooklyn, NY | https://jobs.ashbyhq.com/ava-labs/ca82ab76-549e-4002-8b3a-d7dc87437651 |
+| 2026-12-30 | Ava Labs | Senior Engineering Manager, Fortary Platform | Remote (Global) | https://jobs.ashbyhq.com/ava-labs/f57707fb-9826-4491-8df6-b8a3f94c5b30 |
+| 2026-12-30 | Ava Labs | Senior Product Manager, Institutional | New York; Brooklyn, NY; Remote (Global); Remote (USA) | https://jobs.ashbyhq.com/ava-labs/4d036cfb-c02c-4b48-a97e-366ce83a9199 |
+| 2026-12-30 | OpenZeppelin | Blockchain Security Researcher | Remote - Worldwide | https://openzeppelin.com/careers/opening/?gh_jid=4254142003 |
+| 2026-12-30 | Stellar Development Foundation | Director, Research | San Francisco; Remote - USA; New York; Remote - Canada; Remo | https://jobs.ashbyhq.com/stellar/4cada7d9-0387-45d4-8965-6783690cf720 |
+| 2026-12-30 | Cambly | CRM Program Manager - UAE (contract - remote) | Riyadh; Dubai | https://jobs.ashbyhq.com/Cambly/7c5667aa-57e4-4312-bc9e-d969a7566259 |
