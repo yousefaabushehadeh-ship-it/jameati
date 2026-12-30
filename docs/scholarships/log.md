@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-30 | soas-salah-al-hejailan-law-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.soas.ac.uk/study/student-life/finance/scholarships/salah-al-hejailan-law-scholarship
+2026-12-30 | glasgow-behavioural-science-msc-2027 | بريطانيا | الجزائر، البحرين، مصر، العراق، الأردن، الكويت، لبنان، ليبيا، موريتانيا، المغرب، عُمان، فلسطين، قطر، السعودية، السودان، سوريا، تونس، الإمارات، اليمن | https://www.gla.ac.uk/scholarships/behaviouralsciencescholarship/
+2026-12-30 | soas-camhra-masters-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/camhra-masters-scholarships
+2026-12-30 | soas-hettie-elgood-asian-art-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/dr-hettie-elgood-scholarship
+2026-12-30 | edinburgh-sibbald-msc-plants-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-47
+2026-12-30 | birmingham-wolfson-humanities-phd-2027 | بريطانيا | ALL | https://www.birmingham.ac.uk/study/scholarships-funding/wolfson-postgraduate-scholarships-in-the-humanities-1
+2026-12-30 | rockefeller-surf-2027 | أمريكا | ALL | https://www.rockefeller.edu/education-and-training/surf/application-information/
+2026-12-30 | newcastle-au-macdonald-development-studies-2027 | أستراليا | ALL | https://www.newcastle.edu.au/scholarships/EXT_382
+2026-12-30 | glasgow-computing-phd-excellence-2027 | بريطانيا | ALL | https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospectivestudents/scholarshipsandfundingopportunities/excellencebursaries
+2026-12-30 | birmingham-125-international-masters-2027 | بريطانيا | مصر، الإمارات | https://www.birmingham.ac.uk/study/campaigns/125-intl-scholarships
+2026-12-30 | kcl-hans-rausing-history-science-phd-2027 | بريطانيا | ALL | https://www.kcl.ac.uk/study/funding/funding-opportunities/hans-rausing-scholarships
+2026-12-30 | sheffield-gems-scholarship-2027 | بريطانيا | الإمارات، قطر، مصر | https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/gems-scholarship-2027
+2026-12-30 | southampton-fah-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/arts-humanities-deans-global
+2026-12-30 | sheffield-ncuk-merit-2027 | بريطانيا | ALL | https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/ncuk-merit-scholarship-2027
+2026-12-30 | southampton-medicine-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/medicine-deans-global
+2026-12-30 | southampton-mba-deans-global-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/southampton-business-school-deans-global-mba
+2026-12-30 | southampton-adult-nursing-global-talent-2027 | بريطانيا | ALL | https://www.southampton.ac.uk/study/fees-funding/scholarships/global-talent-adult-nursing
+2026-12-30 | newcastle-au-international-excellence-2027 | أستراليا | ALL | https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/UNI_053-International-Excellence-Scholarship-2027-T-and-Cs-15122026.pdf
+2026-12-30 | glasgow-pg-sport-excellence-2027 | بريطانيا | ALL | https://www.gla.ac.uk/scholarships/worldchangerspostgraduatesportexcellencescholarship/
+2026-12-30 | glasgow-ug-sport-excellence-2027 | بريطانيا | ALL | https://www.gla.ac.uk/scholarships/worldchangersundergraduatesportexcellencescholarship/
 2026-12-29 | college-of-europe-enp-2027 | بلجيكا / بولندا | الجزائر، مصر، الأردن، لبنان، ليبيا، المغرب، فلسطين، سوريا، تونس | https://www.coleurope.eu/admission/scholarships/scholarships-university-graduates-coming-european-neighbourhood
 2026-12-29 | ksj-mit-academic-year-fellowship-2027 | أمريكا | ALL | https://ksj.mit.edu/fellowships/academic-year-fellowship/
 2026-12-29 | ksj-mit-africa-middle-east-fellowship-2027 | أمريكا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/
