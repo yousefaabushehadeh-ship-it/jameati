@@ -58,6 +58,10 @@
   {"ats": "lever", "board": "metabase", "name": "Metabase", "about": "شركة برمجيات مفتوحة المصدر لتحليل البيانات ولوحات المؤشرات، وفريقها يعمل عن بُعد بالكامل من دول مختلفة."},
   {"ats": "ashby", "board": "livekit", "name": "LiveKit", "about": "منصة مفتوحة المصدر للصوت والفيديو اللحظي ووكلاء الذكاء الاصطناعي الصوتيين، وتوظّف عن بُعد."},
   {"ats": "ashby", "board": "runpod", "name": "Runpod", "about": "منصة سحابية لتشغيل نماذج الذكاء الاصطناعي على معالجات الرسوميات (GPU)، وتوظّف عن بُعد."},
-  {"ats": "ashby", "board": "wundergraph", "name": "WunderGraph", "about": "شركة ألمانية ناشئة تطوّر Cosmo، منصة مفتوحة المصدر لربط واجهات GraphQL، وتوظّف عن بُعد عبر Deel."}
+  {"ats": "ashby", "board": "wundergraph", "name": "WunderGraph", "about": "شركة ألمانية ناشئة تطوّر Cosmo، منصة مفتوحة المصدر لربط واجهات GraphQL، وتوظّف عن بُعد عبر Deel."},
+  {"ats": "ashby", "board": "ava-labs", "name": "Ava Labs", "about": "الشركة الأمريكية اللي بتطوّر شبكة Avalanche للبلوكتشين، وبتوظّف عن بُعد من أي دولة لكثير من وظائفها."},
+  {"ats": "gh", "board": "openzeppelin", "name": "OpenZeppelin", "about": "شركة رائدة بأمن العقود الذكية، مكتباتها مفتوحة المصدر بتستخدمها أكبر مشاريع البلوكتشين، وفريقها موزّع حول العالم."},
+  {"ats": "ashby", "board": "stellar", "name": "Stellar Development Foundation", "about": "مؤسسة غير ربحية بتدعم شبكة Stellar المفتوحة للمدفوعات والتحويلات الرقمية حول العالم."},
+  {"ats": "ashby", "board": "cambly", "name": "Cambly", "about": "منصة عالمية لتعلّم الإنجليزية بالمحادثة مع معلّمين، وبتوظّف عن بُعد لأسواقها ومنها الأسواق العربية."}
  ]
 }
