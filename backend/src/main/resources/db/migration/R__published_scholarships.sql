@@ -18384,3 +18384,1067 @@ select o.id, n.nat from opportunities o
 cross join (select 'ALL' as nat) n
 where o.slug = 'glasgow-ug-sport-excellence-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- knight-bagehot-columbia-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'knight-bagehot-columbia-2027',
+  'زمالة Knight-Bagehot للصحافة الاقتصادية بجامعة كولومبيا بنيويورك (2027-2028)',
+  true,
+  'زمالة سنة كاملة بكولومبيا لصحفيين الاقتصاد والأعمال من كل العالم: رسوم كاملة وراتب 7,800 دولار بالشهر وتأمين صحي. آخر موعد 31 كانون الثاني 2027.',
+  'زمالة Knight-Bagehot من كلية الصحافة بجامعة كولومبيا بنيويورك، لصحفيين بنص مسيرتهم المهنية بيغطّوا الاقتصاد والأعمال والمال. بتختار حوالي 10 زملاء من حول العالم كل سنة، وبيدرسوا بكولومبيا من منتصف آب لمنتصف أيار.
+
+مين بقدر يقدّم؟
+- صحفي متفرّغ أو مستقل من أي دولة.
+- عندك 4 سنين خبرة على الأقل بتغطية الاقتصاد أو الأعمال أو المال.
+- معك بكالوريوس أو ما يعادله، وإنجليزيتك قوية (إذا دراستك ما كانت بالإنجليزي بيطلبوا TOEFL أو IELTS).
+- مستعد تعيش بنيويورك طول فترة الزمالة وما تشتغل خلالها.
+
+شو بتغطي؟
+- رسوم الدراسة كاملة بكولومبيا.
+- راتب معيشة 7,800 دولار بالشهر.
+- تأمين صحي وسكن جامعي مدعوم إذا متوفر.
+
+الأوراق المطلوبة: مقالات، رسائل توصية، نماذج من شغلك، خطة دراسة، وكشف علامات الجامعة.
+
+آخر موعد: 31 كانون الثاني 2027.',
+  'زمالات',
+  'Columbia Journalism School',
+  'أمريكا',
+  'FULLY_FUNDED',
+  '2027-01-31',
+  '31 يناير 2027',
+  false, true, true,
+  'https://journalism.columbia.edu/kb',
+  'https://journalism.columbia.edu/kb-apply',
+  'Columbia Journalism School', 'https://journalism.columbia.edu/kb',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'knight-bagehot-columbia-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'knight-bagehot-columbia-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'knight-bagehot-columbia-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- claude-ake-visiting-chair-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'claude-ake-visiting-chair-2027',
+  'كرسي Claude Ake الزائر لكبار الباحثين الأفارقة بجامعة أوبسالا بالسويد (2027)',
+  true,
+  'إقامة بحثية 3 شهور بأوبسالا للأساتذة بالجامعات الأفريقية (ومنها جامعات شمال أفريقيا) بمجال السلام والنزاعات والديمقراطية والتنمية. آخر موعد 1 شباط 2027.',
+  'كرسي Claude Ake الزائر برنامج مشترك بين معهد الشمال الأفريقي (Nordic Africa Institute) وقسم أبحاث السلام والنزاعات بجامعة أوبسالا بالسويد. بيستضيف باحثين كبار من جامعات أفريقية لمدة 3 شهور.
+
+مين بقدر يقدّم؟
+- أستاذ أو أستاذ مشارك بجامعة أفريقية (بما فيها جامعات مصر والمغرب العربي والسودان وغيرها من الدول العربية الأفريقية).
+- بحثك عن الحرب والسلام وحل النزاعات أو حقوق الإنسان أو الديمقراطية أو التنمية بأفريقيا.
+
+شو بتغطي؟
+- مكافأة إقامة معفاة من الضريبة.
+- دعم للسفر والسكن.
+- فرصة تعطي محاضرات وتنظّم ندوات وتنضم لشبكة بحثية دولية.
+
+كيف تقدّم: عن طريق صفحة البرنامج بموقع معهد الشمال الأفريقي (فيها دليل التقديم ونموذج الطلب).
+
+آخر موعد: 1 شباط 2027.',
+  'زمالات',
+  'Nordic Africa Institute / Uppsala University',
+  'السويد',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://nai.uu.se/opportunities/claudeake.html',
+  'https://nai.uu.se/opportunities/claudeake.html',
+  'Nordic Africa Institute / Uppsala University', 'https://nai.uu.se/opportunities/claudeake.html',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'claude-ake-visiting-chair-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بحث وما بعد الدكتوراه' as lvl) d
+where o.slug = 'claude-ake-visiting-chair-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'مصر' as nat union all select 'ليبيا' union all select 'تونس' union all select 'الجزائر' union all select 'المغرب' union all select 'موريتانيا' union all select 'السودان' union all select 'الصومال' union all select 'جيبوتي' union all select 'جزر القمر') n
+where o.slug = 'claude-ake-visiting-chair-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ieg-mainz-doctoral-fellowship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ieg-mainz-doctoral-fellowship-2027',
+  'زمالة معهد لايبنيتز للتاريخ الأوروبي (IEG) بماينتس لطلاب الدكتوراه (أيلول 2027)',
+  true,
+  'راتب 1,650 يورو بالشهر لمدة 6 لـ 12 شهر بماينتس بألمانيا لطلاب دكتوراه التاريخ والتاريخ الديني اللي بيكتبوا أطروحتهم. آخر موعد 15 شباط 2027.',
+  'معهد لايبنيتز للتاريخ الأوروبي (IEG) بمدينة ماينتس بألمانيا بيقدّم زمالات لطلاب الدكتوراه من كل الجنسيات عشان يكتبوا أطروحتهم بالمعهد. هالدورة بتبلش أيلول 2027.
+
+مين بقدر يقدّم؟
+- طالب دكتوراه بالتاريخ أو التاريخ الديني أو اللاهوت التاريخي أو تخصص تاريخي قريب، ومعك ماجستير أو ما يعادله.
+- صرلك أربع سنين بالكثير شغّال على الأطروحة لحد آخر موعد، ومشروعك ناضج ووصلت لمرحلة متقدمة بالمصادر.
+- إنجليزيتك منيحة (لغات العمل بالمعهد ألماني وإنجليزي).
+
+شو بتغطي؟
+- 1,650 يورو بالشهر، مع إضافات للعائلة (250 يورو للشريك و400 يورو لأول طفل).
+- مدة الزمالة من 6 لـ 12 شهر، ولازم تسكن بماينتس طول الفترة وتشارك بندوات المعهد الأسبوعية.
+
+الأوراق المطلوبة: سيرة ذاتية، فهرس الأطروحة، وصف المشروع (لحد 15,000 حرف)، خطة زمنية، شهادات الجامعة، ورسالتين توصية (وحدة من المشرف) بيبعتوها مباشرة للمعهد. التقديم أونلاين عن طريق بوابة المعهد.
+
+آخر موعد: 15 شباط 2027.',
+  'زمالات',
+  'Leibniz Institute of European History (IEG)',
+  'ألمانيا',
+  'PARTIALLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://www.ieg-mainz.de/en/fellows/fellowships/phd/',
+  'https://www.ieg-mainz.de/en/fellows/fellowships/phd/',
+  'Leibniz Institute of European History (IEG)', 'https://www.ieg-mainz.de/en/fellows/fellowships/phd/',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ieg-mainz-doctoral-fellowship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'ieg-mainz-doctoral-fellowship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ieg-mainz-doctoral-fellowship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imprs-molecular-organ-biology-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imprs-molecular-organ-biology-2027',
+  'وظائف دكتوراه ممولة بمدرسة ماكس بلانك لبيولوجيا الأعضاء الجزيئية (IMPRS-MOB) بألمانيا (2027)',
+  true,
+  'دكتوراه ممولة بالكامل 3 سنين بمعهد ماكس بلانك لأبحاث القلب والرئة بباد ناوهايم، بالإنجليزي. آخر موعد 31 كانون الثاني 2027.',
+  'مدرسة ماكس بلانك الدولية لبيولوجيا الأعضاء الجزيئية (IMPRS-MOB) بمعهد ماكس بلانك لأبحاث القلب والرئة بمدينة باد ناوهايم بألمانيا، بالتعاون مع جامعتي غيسن وفرانكفورت، فاتحة وظائف دكتوراه ممولة بالكامل.
+
+مين بقدر يقدّم؟
+- خلفية قوية بالعلوم البيولوجية أو الكيمياء الحيوية أو الطب أو الصيدلة أو مجال قريب.
+- لازم يكون معك ماجستير ممتاز أو ما يعادله لحد تشرين الأول 2027 (مش شرط يكون معك وقت التقديم).
+- مفتوحة لكل الجنسيات، والبرنامج بالإنجليزي.
+
+شو بتغطي؟
+- وظيفة دكتوراه ممولة بالكامل لمدة 3 سنين، مع محاضرات وورش ودورات بحثية.
+
+كيف تقدّم: أونلاين عن طريق منصة التقديم الخاصة بالبرنامج، والبدء بموعد أقصاه تشرين الأول 2027.
+
+آخر موعد: 31 كانون الثاني 2027.',
+  'منح دراسية',
+  'Max Planck Institute for Heart and Lung Research (IMPRS-MOB)',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-31',
+  '31 يناير 2027',
+  false, false, true,
+  'https://www.mpg.de/27128915/international-phd-program-molecular-organ-biology-fully-funded-phd-positions',
+  'https://imprs-mob.opencampus.com',
+  'Max Planck Institute for Heart and Lung Research (IMPRS-MOB)', 'https://www.mpg.de/27128915/international-phd-program-molecular-organ-biology-fully-funded-phd-positions',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imprs-molecular-organ-biology-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'imprs-molecular-organ-biology-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imprs-molecular-organ-biology-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- imprs-cellular-biophysics-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'imprs-cellular-biophysics-2027',
+  'وظائف دكتوراه ممولة بمدرسة ماكس بلانك للفيزياء الحيوية الخلوية (IMPRS-CBP) بألمانيا (2027)',
+  true,
+  'دكتوراه ممولة بالكامل بمدرسة ماكس بلانك الدولية للفيزياء الحيوية الخلوية. آخر موعد 25 كانون الثاني 2027 (رسائل التوصية لحد 29 كانون الثاني).',
+  'مدرسة ماكس بلانك الدولية للفيزياء الحيوية الخلوية (IMPRS on Cellular Biophysics) بألمانيا فاتحة دورة تقديم جديدة على وظائف دكتوراه ممولة بالكامل.
+
+مين بقدر يقدّم؟
+- خريجين ماجستير بخلفية أكاديمية قوية ومهتمين بالفيزياء الحيوية الخلوية (فيزياء، كيمياء، بيولوجيا، علوم حاسوب ومجالات قريبة).
+- مفتوحة للطلاب الدوليين من كل الجنسيات.
+
+شو بتغطي؟
+- وظيفة دكتوراه ممولة بالكامل مع ظروف عمل ممتازة وتدريب منظّم.
+
+كيف تقدّم: أونلاين عن طريق بوابة التقديم بموقع البرنامج (فتحت 4 كانون الأول 2026)، وبعدها رسائل التوصية.
+
+آخر موعد: 25 كانون الثاني 2027، ورسائل التوصية لحد 29 كانون الثاني 2027.',
+  'منح دراسية',
+  'IMPRS on Cellular Biophysics (Max Planck Society)',
+  'ألمانيا',
+  'FULLY_FUNDED',
+  '2027-01-25',
+  '25 يناير 2027',
+  false, false, true,
+  'https://imprs-cbp.mpg.de/call-for-applications',
+  'https://imprs-cbp.mpg.de/call-for-applications',
+  'IMPRS on Cellular Biophysics (Max Planck Society)', 'https://imprs-cbp.mpg.de/call-for-applications',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'imprs-cellular-biophysics-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'imprs-cellular-biophysics-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'imprs-cellular-biophysics-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- dut-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dut-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية للدراسات العليا بجامعة داليان للتكنولوجيا (أيلول 2027)',
+  true,
+  'ماجستير ودكتوراه بجامعة داليان للتكنولوجيا: إعفاء من الرسوم وسكن مجاني وراتب 3,000 لـ 3,500 يوان بالشهر وتأمين صحي. آخر موعد 15 شباط 2027.',
+  'جامعة داليان للتكنولوجيا (DUT) بالصين بتستقبل طلبات منحة الحكومة الصينية (برنامج الدراسات العليا عالي المستوى وبرنامج طريق الحرير) للدفعة اللي بتبلش أيلول 2027.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني وصحتك منيحة.
+- للماجستير: معك بكالوريوس وعمرك أقل من 35 سنة. للدكتوراه: معك ماجستير وعمرك أقل من 40 سنة.
+- اللغة: HSK حسب التخصص للبرامج بالصيني، أو TOEFL 80 أو IELTS 5.5 أو Duolingo 100 للبرامج بالإنجليزي.
+
+شو بتغطي؟
+- إعفاء من رسوم الدراسة وسكن مجاني بالجامعة.
+- راتب شهري 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي. (تذكرة السفر الدولية على حسابك.)
+
+كيف تقدّم:
+1. قدّم على نظام CSC بموقع campuschina.org واختار رقم الوكالة 10141.
+2. قدّم كمان على نظام الجامعة iso.dlut.edu.cn واختار مشروع المنحة.
+3. ارفع الأوراق: الشهادات والعلامات المصدّقة، خطة دراسة، رسالتين توصية، الفحص الطبي.
+
+آخر موعد: 15 شباط 2027.',
+  'منح دراسية',
+  'Dalian University of Technology',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm',
+  'https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm',
+  'Dalian University of Technology', 'https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dut-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'dut-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dut-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- swu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'swu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية للدراسات العليا بجامعة الجنوب الغربي (SWU) بتشونغتشينغ (أيلول 2027)',
+  true,
+  'ماجستير ودكتوراه بجامعة الجنوب الغربي بالصين: إعفاء من الرسوم وسكن وراتب 3,000 لـ 3,500 يوان بالشهر وتأمين. آخر موعد 15 شباط 2027.',
+  'جامعة الجنوب الغربي (Southwest University) بمدينة تشونغتشينغ بالصين بتستقبل طلبات منحة الحكومة الصينية - برنامج الدراسات العليا عالي المستوى، للدفعة اللي بتبلش أيلول 2027.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني وصحتك منيحة.
+- للماجستير: معك بكالوريوس 4 سنين وعمرك أقل من 35 سنة بـ 1 أيلول 2027. للدكتوراه: معك ماجستير وعمرك أقل من 40 سنة.
+- معدلك التراكمي 3.3 من 4 على الأقل (حوالي 83 من 100).
+- اللغة: HSK 5 (180 علامة) للبرامج بالصيني، أو للبرامج بالإنجليزي TOEFL 80 أو IELTS 6.0 للماجستير وTOEFL 85 أو IELTS 6.5 للدكتوراه.
+
+شو بتغطي؟
+- إعفاء من الرسوم وسكن مجاني بالحرم الجامعي.
+- راتب شهري 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي للطلاب الدوليين.
+
+آخر موعد: 15 شباط 2027.',
+  'منح دراسية',
+  'Southwest University',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://gjxy.swu.edu.cn/info/1036/1363.htm',
+  'https://gjxy.swu.edu.cn/info/1036/1363.htm',
+  'Southwest University', 'https://gjxy.swu.edu.cn/info/1036/1363.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'swu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'swu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'swu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- zjnu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'zjnu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية للدراسات العليا بجامعة تشجيانغ للمعلمين (ZJNU) (2027)',
+  true,
+  'منحة الحكومة الصينية (النوع B) للماجستير والدكتوراه بجامعة تشجيانغ للمعلمين. آخر موعد 20 شباط 2027.',
+  'جامعة تشجيانغ للمعلمين (Zhejiang Normal University) بالصين بتستقبل طلبات منحة الحكومة الصينية - برنامج الدراسات العليا عالي المستوى (النوع B) للماجستير والدكتوراه.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني ومعك جواز سفر ساري، وصحتك منيحة وما عليك سوابق.
+- للماجستير: معك بكالوريوس وعمرك 35 أو أقل. للدكتوراه: معك ماجستير وعمرك 40 أو أقل.
+- علاماتك ممتازة وبتحقق شروط اللغة للبرنامج.
+
+شو بتغطي؟
+- منحة الحكومة الصينية حسب قواعد CSC للبرنامج.
+
+كيف تقدّم: قدّم على موقع campuschina.org تحت النوع B واكتب رقم الوكالة الخاص بالجامعة 10345، وكمل باقي الخطوات حسب صفحة الجامعة.
+
+آخر موعد: 20 شباط 2027.',
+  'منح دراسية',
+  'Zhejiang Normal University',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-20',
+  '20 فبراير 2027',
+  false, false, true,
+  'https://iso.zjnu.edu.cn/2018/0518/c19187a517278/page.htm',
+  'https://iso.zjnu.edu.cn/2018/0518/c19187a517278/page.htm',
+  'Zhejiang Normal University', 'https://iso.zjnu.edu.cn/2018/0518/c19187a517278/page.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'zjnu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'zjnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'zjnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nenu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nenu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية للدراسات العليا بجامعة الشمال الشرقي للمعلمين (NENU) (2027-2028)',
+  true,
+  'ماجستير ودكتوراه بجامعة الشمال الشرقي للمعلمين بالصين: إعفاء من الرسوم والسكن وراتب 3,000 لـ 3,500 يوان بالشهر وتأمين. آخر موعد 28 شباط 2027.',
+  'جامعة الشمال الشرقي للمعلمين (Northeast Normal University) بمدينة تشانغتشون بالصين بتستقبل طلبات منحة الحكومة الصينية - برنامج الخريجين عالي المستوى (النوع B) للسنة الدراسية 2027-2028.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني، صحتك منيحة وسجلك الأكاديمي قوي، وما معك منحة صينية ثانية بنفس الوقت.
+- للماجستير: بكالوريوس وعمرك 35 أو أقل. للدكتوراه: ماجستير وعمرك 40 أو أقل.
+- اللغة: HSK 5 (180 علامة) للبرامج بالصيني، أو TOEFL 80 أو IELTS 6.0 للبرامج بالإنجليزي (أو لغتك الأم إنجليزي أو شهادتك بالإنجليزي).
+
+شو بتغطي؟
+- إعفاء من الرسوم والسكن بالحرم الجامعي.
+- راتب شهري 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+كيف تقدّم:
+1. قدّم على نظام منحة الحكومة الصينية (النوع B) برقم الوكالة 10200.
+2. قدّم على نظام الطلاب الدوليين بالجامعة (التقديم مباشر، والطلبات عن طريق الوكلاء بتنرفض).
+3. الجامعة بتختار ناس لمقابلة أونلاين، وبتبعت القبول المبدئي لحد منتصف آذار 2027.
+
+آخر موعد: 28 شباط 2027.',
+  'منح دراسية',
+  'Northeast Normal University',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://iso.nenu.edu.cn/info/1038/3116.htm',
+  'https://iso.nenu.edu.cn/info/1038/3116.htm',
+  'Northeast Normal University', 'https://iso.nenu.edu.cn/info/1038/3116.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nenu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'nenu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nenu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ustb-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ustb-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية للدراسات العليا بجامعة بكين للعلوم والتكنولوجيا (USTB) (2027)',
+  true,
+  'ماجستير ودكتوراه ببكين: رسوم وسكن وتأمين وراتب 3,000 لـ 3,500 يوان بالشهر. آخر موعد 10 آذار 2027.',
+  'جامعة بكين للعلوم والتكنولوجيا (USTB) بتستقبل طلبات منحة الحكومة الصينية - برنامج الدراسات العليا عالي المستوى (النوع B) للدفعة 2027.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني وصحتك منيحة.
+- للماجستير: بكالوريوس وعمرك أقل من 35. للدكتوراه: ماجستير وعمرك أقل من 40.
+- اللغة: HSK 4 على الأقل للبرامج بالصيني (وفي سنة لغة صينية لمين معه HSK 4 بس)، أو IELTS 6.0 أو TOEFL 80 للبرامج بالإنجليزي.
+
+شو بتغطي؟
+- رسوم الدراسة والسكن والتأمين الصحي.
+- راتب شهري 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- المدة: ماجستير سنتين أو 3، دكتوراه 4 سنين.
+
+كيف تقدّم: على موقع campuschina.org (النوع B) برمز الجامعة 10008، وعلى نظام التقديم بالجامعة.
+
+آخر موعد: 10 آذار 2027 (فتح التقديم 1 تشرين الثاني 2026).',
+  'منح دراسية',
+  'University of Science and Technology Beijing',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-03-10',
+  '10 مارس 2027',
+  false, false, true,
+  'https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm',
+  'https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm',
+  'University of Science and Technology Beijing', 'https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ustb-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ustb-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ustb-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ustb-dingxin-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ustb-dingxin-scholarship-2027',
+  'منحة Dingxin (منحة رئيس الجامعة) بجامعة بكين للعلوم والتكنولوجيا للطلاب الدوليين (2027)',
+  true,
+  'منحة كاملة أو جزئية للبكالوريوس والماجستير والدكتوراه بجامعة USTB ببكين. آخر موعد 30 نيسان 2027.',
+  'جامعة بكين للعلوم والتكنولوجيا (USTB) بتقدّم منحة Dingxin للطلاب الدوليين الجدد (اسمها كمان منحة رئيس الجامعة) للدفعة 2027.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني وصحتك منيحة.
+- بكالوريوس: معك ثانوية وعمرك أقل من 30. ماجستير: بكالوريوس وعمرك أقل من 40. دكتوراه: ماجستير وعمرك أقل من 45.
+
+شو بتغطي؟
+- المنحة الكاملة: رسوم الدراسة وسكن بالحرم الجامعي وراتب معيشة وتأمين صحي شامل.
+- المنحة الجزئية: جزء من هالبنود.
+- المدة: 4 سنين للبكالوريوس، سنتين أو 3 للماجستير، و4 للدكتوراه، مع تقييم سنوي.
+
+كيف تقدّم: على نظام التقديم الأونلاين بالجامعة واختار "Dingxin Scholarship"، ارفع الأوراق وادفع رسوم الطلب (ما بترجع). لطلاب الماجستير والدكتوراه الجامعة بتنصح يقدموا أول على منحة الحكومة الصينية. النتائج آخر حزيران 2027.
+
+آخر موعد: 30 نيسان 2027.',
+  'منح دراسية',
+  'University of Science and Technology Beijing',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  '30 أبريل 2027',
+  false, false, true,
+  'https://iscen.ustb.edu.cn/Scholarships/8e548298098940dd95cad29151025e8e.htm',
+  'https://iscen.ustb.edu.cn/Scholarships/8e548298098940dd95cad29151025e8e.htm',
+  'University of Science and Technology Beijing', 'https://iscen.ustb.edu.cn/Scholarships/8e548298098940dd95cad29151025e8e.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ustb-dingxin-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'ustb-dingxin-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ustb-dingxin-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ustb-beijing-government-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ustb-beijing-government-scholarship-2027',
+  'منحة حكومة بكين للطلاب الدوليين بجامعة بكين للعلوم والتكنولوجيا (2027)',
+  true,
+  'إعفاء من رسوم الدراسة والسكن للطلاب الدوليين الجدد بجامعة USTB (بكالوريوس وماجستير ودكتوراه). آخر موعد 15 حزيران 2027.',
+  'منحة حكومة بكين (Beijing Government Scholarship) للطلاب الدوليين بجامعة بكين للعلوم والتكنولوجيا (USTB)، للطلاب الجدد بسنة 2027.
+
+مين بقدر يقدّم؟
+- مش مواطن صيني، صحتك منيحة وسلوكك جيد، وما معك منحة صينية ثانية.
+- العمر وقت التسجيل: أقل من 25 للبكالوريوس، أقل من 35 للماجستير، وأقل من 40 للدكتوراه.
+- اللغة: HSK 4 للبكالوريوس بالصيني وHSK 5 للماجستير والدكتوراه بالصيني، أو إثبات إنجليزي للبرامج بالإنجليزي.
+- معدل 80 أو 3.0 على الأقل (والفئة A بدها معدل أعلى وجامعة من أفضل 500).
+
+شو بتغطي؟
+- إعفاء من رسوم الدراسة.
+- إعفاء من رسوم السكن.
+
+كيف تقدّم: وانت عم تقدّم على القبول بنظام الجامعة اختار منحة حكومة بكين وكمّل الطلب، وارفع الشهادات والعلامات وشهادة اللغة.
+
+آخر موعد: 15 حزيران 2027 (فتح التقديم 1 تشرين الثاني 2026).',
+  'منح دراسية',
+  'University of Science and Technology Beijing',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-06-15',
+  '15 يونيو 2027',
+  false, false, true,
+  'https://iscen.ustb.edu.cn/Scholarships/a0fb629a65364d9c8e59c87a5df59ce1.htm',
+  'https://iscen.ustb.edu.cn/Scholarships/a0fb629a65364d9c8e59c87a5df59ce1.htm',
+  'University of Science and Technology Beijing', 'https://iscen.ustb.edu.cn/Scholarships/a0fb629a65364d9c8e59c87a5df59ce1.htm',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ustb-beijing-government-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'ustb-beijing-government-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ustb-beijing-government-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- birmingham-arts-humanities-intl-ug-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'birmingham-arts-humanities-intl-ug-2027',
+  'منحة الآداب والعلوم الإنسانية للطلاب الدوليين بجامعة برمنغهام (بكالوريوس أيلول 2027)',
+  true,
+  'خصم 3,000 جنيه من رسوم سنة أولى بكالوريوس بتخصصات الآداب والإنسانيات بجامعة برمنغهام. آخر موعد 22 نيسان 2027.',
+  'جامعة برمنغهام ببريطانيا بتقدّم منحة Arts and Humanities International Scholarship للطلاب الدوليين اللي رح يبلشوا بكالوريوس بتخصصات الآداب والعلوم الإنسانية بأيلول 2027.
+
+مين بقدر يقدّم؟
+- بتدفع رسوم الطلاب الدوليين (overseas) وبتموّل حالك.
+- معك عرض قبول عن طريق UCAS ومختار برمنغهام كخيارك الأول (firm).
+- تخصصك دوام كامل بمدارس: الإنجليزي والدراما والكتابة الإبداعية، التاريخ والثقافات، اللغات والفنون والموسيقى، الآداب الحرة، الفلسفة واللاهوت والأديان (القانون مش مشمول).
+
+شو بتغطي؟
+- خصم 3,000 جنيه من رسوم السنة الأولى.
+
+كيف تقدّم: عبّي نموذج المنحة الأونلاين الموجود بصفحة المنح، واقبل عرض القبول لحد 30 حزيران 2027.
+
+آخر موعد: 22 نيسان 2027.',
+  'منح دراسية',
+  'University of Birmingham',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-22',
+  '22 أبريل 2027',
+  false, false, true,
+  'https://www.birmingham.ac.uk/study/scholarships-funding/college-of-arts-and-law-scholarships',
+  'https://www.birmingham.ac.uk/study/scholarships-funding/college-of-arts-and-law-scholarships',
+  'University of Birmingham', 'https://www.birmingham.ac.uk/study/scholarships-funding/college-of-arts-and-law-scholarships',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'birmingham-arts-humanities-intl-ug-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'birmingham-arts-humanities-intl-ug-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'birmingham-arts-humanities-intl-ug-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- birmingham-law-centenary-scholars-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'birmingham-law-centenary-scholars-2027',
+  'منحة مئوية كلية الحقوق (Centenary Scholars Award) بجامعة برمنغهام لطلاب LLB الدوليين (أيلول 2027)',
+  true,
+  '5,000 جنيه من رسوم السنة الأولى لطلاب بكالوريوس القانون (LLB) الدوليين بجامعة برمنغهام. آخر موعد 23 نيسان 2027.',
+  'كلية الحقوق بجامعة برمنغهام ببريطانيا بتقدّم منحة Centenary Scholars Award للطلاب الدوليين اللي رح يبلشوا بكالوريوس القانون (LLB) بأيلول 2027.
+
+مين بقدر يقدّم؟
+- بتدفع رسوم الطلاب الدوليين (مفتوحة لكل الدول ما عدا كندا، إلها منحة لحالها).
+- قدّمت على LLB دوام كامل بحرم إدجباستون، ومعك عرض قبول ومختار برمنغهام كخيارك الأول بـ UCAS.
+- بتموّل حالك ومعك مصاري للمعيشة والفيزا والسفر.
+
+شو بتغطي؟
+- 5,000 جنيه مرة وحدة من رسوم السنة الأولى.
+
+كيف تقدّم: عبّي نموذج المنحة الأونلاين بصفحة منح LLB، واقبل عرض القبول لحد 30 حزيران 2027. النتائج آخر تموز.
+
+آخر موعد: 23 نيسان 2027.',
+  'منح دراسية',
+  'University of Birmingham',
+  'بريطانيا',
+  'PARTIALLY_FUNDED',
+  '2027-04-23',
+  '23 أبريل 2027',
+  false, false, true,
+  'https://www.birmingham.ac.uk/study/scholarships-funding/llb-and-llb-for-graduates-scholarships',
+  'https://www.birmingham.ac.uk/study/scholarships-funding/llb-and-llb-for-graduates-scholarships',
+  'University of Birmingham', 'https://www.birmingham.ac.uk/study/scholarships-funding/llb-and-llb-for-graduates-scholarships',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'birmingham-law-centenary-scholars-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'birmingham-law-centenary-scholars-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'birmingham-law-centenary-scholars-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- uq-graduate-school-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'uq-graduate-school-scholarship-2027',
+  'منحة كلية الدراسات العليا بجامعة كوينزلاند (UQGSS) للدكتوراه والماجستير البحثي (2027)',
+  true,
+  'راتب 40,600 دولار أسترالي بالسنة معفى من الضريبة وتأمين صحي لمدة 3.5 سنين، للطلاب المحليين والدوليين. الجولة الجاية بتسكّر 25 كانون الثاني 2027 والي بعدها 31 أيار 2027.',
+  'جامعة كوينزلاند (UQ) بأستراليا بتقدّم منح Graduate School Scholarships (وبتشمل برنامج RTP الحكومي) لطلاب الدكتوراه والماجستير البحثي (MPhil)، ومفتوحة للطلاب الدوليين.
+
+مين بقدر يقدّم؟
+- طالب محلي أو دولي بيقدّم على دكتوراه أو MPhil بـ UQ.
+- لازم ترشحك مدرسة أو معهد بالجامعة، وتحقق شروط القبول.
+
+شو بتغطي؟
+- راتب معيشة 40,600 دولار أسترالي بالسنة معفى من الضريبة (سعر 2027) وبيزيد كل سنة.
+- تأمين صحي للطلاب الدوليين (OSHC).
+- المدة 3.5 سنين مع إمكانية تمديد.
+
+كيف تقدّم:
+1. لاقي مشرف بـ UQ مناسب لمشروعك.
+2. قدّم طلب اهتمام (EOI) على بوابة UQ، وبعد موافقة المشرف كمّل الطلب الكامل. ما في طلب منحة منفصل.
+
+المواعيد: الجولة 1 بتسكّر 25 كانون الثاني 2027 والجولة 2 بتسكّر 31 أيار 2027 (الجامعة بتنصح تقدّم قبل أسبوعين على الأقل).',
+  'منح دراسية',
+  'The University of Queensland',
+  'أستراليا',
+  'FULLY_FUNDED',
+  '2027-01-25',
+  '25 يناير 2027 (الجولة 1) / 31 مايو 2027 (الجولة 2)',
+  false, true, true,
+  'https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp',
+  'https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp',
+  'The University of Queensland', 'https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'uq-graduate-school-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'uq-graduate-school-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'uq-graduate-school-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- anu-rtp-stipend-international-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'anu-rtp-stipend-international-2027',
+  'منحة RTP للدراسات العليا البحثية بالجامعة الوطنية الأسترالية (ANU) - الجولة الثانية 2027',
+  true,
+  'راتب 40,475 دولار أسترالي بالسنة لمدة 3.5 سنين للطلاب الدوليين بالدكتوراه والماجستير البحثي بـ ANU. آخر موعد للجولة الثانية 15 نيسان 2027.',
+  'الجامعة الوطنية الأسترالية (ANU) بكانبرا بتقدّم منح Australian Government Research Training Program (RTP) Stipend لطلاب الدراسات العليا البحثية، ومفتوحة للطلاب الدوليين.
+
+مين بقدر يقدّم؟
+- طالب دولي أو محلي بيقدّم على دكتوراه أو ماجستير بحثي بـ ANU.
+- الاختيار حسب التميّز الأكاديمي، ووجود مشرف ومكان متاح.
+
+شو بتغطي؟
+- راتب 40,475 دولار أسترالي بالسنة (سعر 2027)، لمدة 3.5 سنين مع إمكانية تمديد 6 شهور.
+- الطلاب الدوليين بيقدروا يسترجعوا تكلفة التأمين الصحي OSHC ضمن ميزة إعفاء الرسوم.
+
+كيف تقدّم: ما في طلب منفصل. وانت عم تقدّم على القبول، اختار "Australia: ANU - Other Scholarship" عشان تنحسب على كل المنح. لازم الطلب يكون كامل مع رسائل التوصية قبل الموعد.
+
+آخر موعد: الجولة الثانية 15 نيسان 2027 (جولة أصغر، والبدء لحد آخر آب 2027). الجولة الرئيسية للدوليين بتسكّر 31 آب كل سنة.',
+  'منح دراسية',
+  'Australian National University',
+  'أستراليا',
+  'FULLY_FUNDED',
+  '2027-04-15',
+  '15 أبريل 2027',
+  false, false, true,
+  'https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend',
+  'https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend',
+  'Australian National University', 'https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'anu-rtp-stipend-international-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'anu-rtp-stipend-international-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'anu-rtp-stipend-international-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- monash-graduate-scholarship-intl-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'monash-graduate-scholarship-intl-2027',
+  'منحة موناش للدراسات العليا (Monash Graduate Scholarship) للطلاب الدوليين (2027)',
+  true,
+  'راتب معيشة 41,100 دولار أسترالي بالسنة لطلاب الدكتوراه والماجستير البحثي بجامعة موناش. الجولة الدولية الأولى بتسكّر 28 شباط 2027.',
+  'جامعة موناش بأستراليا بتقدّم منحة Monash Graduate Scholarship (MGS) لطلاب الدكتوراه والماجستير البحثي بحرمها بأستراليا، ومفتوحة للطلاب الدوليين.
+
+مين بقدر يقدّم؟
+- طالب دولي بيقدّم على دكتوراه أو ماجستير بحثي بموناش، وبيحقق شروط الاختيار التنافسية وشروط الإنجليزي.
+
+شو بتغطي؟
+- راتب معيشة 41,100 دولار أسترالي بالسنة (سعر 2027).
+
+كيف تقدّم: قدّم على بوابة myApp مع طلب القبول. ما بتختار المنح بنفسك، كل المؤهلين بينحسبوا تلقائيًا.
+
+المواعيد للدوليين: الجولة 1 بتسكّر 28 شباط 2027، والجولة 3 بتسكّر 31 آب 2027.',
+  'منح دراسية',
+  'Monash University',
+  'أستراليا',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs',
+  'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs',
+  'Monash University', 'https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'monash-graduate-scholarship-intl-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'monash-graduate-scholarship-intl-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'monash-graduate-scholarship-intl-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- uow-hdr-international-main-round-2028
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'uow-hdr-international-main-round-2028',
+  'منح الدراسات العليا البحثية بجامعة ولونغونغ (AGRTP وUPA) للطلاب الدوليين - جولة 2028',
+  true,
+  'منح دكتوراه وماجستير بحثي بجامعة ولونغونغ بأستراليا (راتب ورسوم) للبدء بخريف 2028. آخر موعد للدوليين 23 أيار 2027.',
+  'جامعة ولونغونغ (UOW) بأستراليا فاتحة الجولة الرئيسية لمنح الدراسات العليا البحثية للبدء بفصل الخريف 2028، وبتشمل منحة الحكومة الأسترالية AGRTP ومنحة الجامعة University Postgraduate Award (UPA).
+
+مين بقدر يقدّم؟
+- طالب دولي بيقدّم على دكتوراه أو ماجستير بحثي بـ UOW للبدء بخريف 2028.
+
+شو بتغطي؟
+- راتب سنوي (الحد الأساسي بـ UOW لسنة 2027 هو 38,420 دولار أسترالي) ومخصصات معيشة.
+- رسوم الدراسة.
+
+كيف تقدّم: حسب صفحة منح الدراسات العليا بالجامعة وصفحة كل منحة. النتائج متوقعة منتصف آب 2027.
+
+آخر موعد للطلاب الدوليين: 23 أيار 2027.',
+  'منح دراسية',
+  'University of Wollongong',
+  'أستراليا',
+  'FULLY_FUNDED',
+  '2027-05-23',
+  '23 مايو 2027',
+  false, false, true,
+  'https://www.uow.edu.au/research/grs/scholarships/index.html',
+  'https://www.uow.edu.au/research/grs/scholarships/index.html',
+  'University of Wollongong', 'https://www.uow.edu.au/research/grs/scholarships/index.html',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'uow-hdr-international-main-round-2028');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'uow-hdr-international-main-round-2028'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'uow-hdr-international-main-round-2028'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- edinburgh-burdett-fellows-mscr-nursing-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'edinburgh-burdett-fellows-mscr-nursing-2027',
+  'منحة Burdett Fellows لماجستير البحث بالتمريض بجامعة إدنبرة (أيلول 2027)',
+  true,
+  'سنة ماجستير بحثي بالتمريض بإدنبرة مع الرسوم وراتب معيشة، ومقعد مخصص لطالب دولي. آخر موعد 19 نيسان 2027.',
+  'جامعة إدنبرة ببريطانيا بتقدّم منحة Burdett Fellows Studentship لماجستير البحث بالتمريض (MSc by Research Nursing) اللي بيبلش أيلول 2027، وفي مقعد واحد للطلاب الدوليين ومقعد للطلاب البريطانيين.
+
+مين بقدر يقدّم؟
+- ممرض أو ممرضة مسجّلين، ومعك بكالوريوس تمريض بتقدير ممتاز أو جيد جدًا مرتفع (أو ما يعادله).
+- قدّمت أو رح تقدّم على ماجستير البحث بالتمريض بإدنبرة.
+- الطلاب الدوليين بيحتاجوا رسالة دعم من أكاديمي أو اثنين بجامعتهم أو مؤسستهم الصحية.
+
+شو بتغطي؟
+- رسوم الجامعة لسنة كاملة.
+- راتب معيشة (المبلغ رح ينعلن لاحقًا).
+
+كيف تقدّم:
+1. قدّم على البرنامج عن طريق Degree Finder بموقع الجامعة.
+2. بعدها قدّم طلب المنحة على نظام EUCLID مع سيرة ذاتية، مقترح بحث (2-3 صفحات)، رسالة شخصية 500 كلمة، ورسالة تغطية.
+3. المرشحين بيعملوا مقابلة حوالي 30 دقيقة فيها عرض لفكرة البحث.
+
+آخر موعد: 19 نيسان 2027.',
+  'منح دراسية',
+  'University of Edinburgh',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-04-19',
+  '19 أبريل 2027',
+  false, false, true,
+  'https://health.ed.ac.uk/study/scholarships-and-funding-opportunities/the-burdett-fellows-studentship',
+  'https://health.ed.ac.uk/study/scholarships-and-funding-opportunities/the-burdett-fellows-studentship',
+  'University of Edinburgh', 'https://health.ed.ac.uk/study/scholarships-and-funding-opportunities/the-burdett-fellows-studentship',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'edinburgh-burdett-fellows-mscr-nursing-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'edinburgh-burdett-fellows-mscr-nursing-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'edinburgh-burdett-fellows-mscr-nursing-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- kcl-burdett-fellows-nursing-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'kcl-burdett-fellows-nursing-2027',
+  'منحة Burdett Fellows للممرضين والقابلات بكينغز كوليدج لندن (2027-2028)',
+  true,
+  'الرسوم وراتب 19,234 جنيه للطالب الدولي لماجستير سنة بالتمريض أو الرعاية التلطيفية أو البحث السريري بكينغز. آخر موعد 23 أيار 2027.',
+  'كينغز كوليدج لندن (KCL) بتقدّم منحة Burdett Fellows Scholarship للممرضين والقابلات للسنة الدراسية 2027-2028، فيها منحة لطالب دولي ومنحة لطالب بريطاني.
+
+مين بقدر يقدّم؟
+- ممرض أو قابلة، بتقدّم دوام كامل على واحد من هالبرامج (سنة وحدة): MRes Clinical Research أو MSc Palliative Care أو MSc Clinical Nursing.
+- مفتوحة للطلاب من بريطانيا وأوروبا ومن برّا (overseas)، ولازم تكون بلندن خلال السنة.
+
+شو بتغطي؟
+- رسوم الدراسة.
+- راتب معيشة 19,234 جنيه بالسنة للطالب الدولي.
+
+الأوراق المطلوبة: طلب القبول بالماجستير، سيرة ذاتية مع إثبات تسجيلك كممرض، رسالتين توصية، رسالة شخصية بتذكر فيها المنحة وأثرها عليك وعلى مجتمعك، وملخص لاهتماماتك البحثية. المرشحين بيعملوا مقابلة أونلاين بحزيران 2027.
+
+آخر موعد: 23 أيار 2027.',
+  'منح دراسية',
+  'King''s College London',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-05-23',
+  '23 مايو 2027',
+  false, false, true,
+  'https://www.kcl.ac.uk/study/funding/funding-opportunities/burdett-fellows-scholarship-2027-28',
+  'https://www.kcl.ac.uk/study/funding/funding-opportunities/burdett-fellows-scholarship-2027-28',
+  'King''s College London', 'https://www.kcl.ac.uk/study/funding/funding-opportunities/burdett-fellows-scholarship-2027-28',
+  '2026-12-31 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'kcl-burdett-fellows-nursing-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'kcl-burdett-fellows-nursing-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'kcl-burdett-fellows-nursing-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
