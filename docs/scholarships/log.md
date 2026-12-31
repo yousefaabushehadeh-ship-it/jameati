@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2026-12-31 | knight-bagehot-columbia-2027 | أمريكا | ALL | https://journalism.columbia.edu/kb
+2026-12-31 | claude-ake-visiting-chair-2027 | السويد | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://nai.uu.se/opportunities/claudeake.html
+2026-12-31 | ieg-mainz-doctoral-fellowship-2027 | ألمانيا | ALL | https://www.ieg-mainz.de/en/fellows/fellowships/phd/
+2026-12-31 | imprs-molecular-organ-biology-2027 | ألمانيا | ALL | https://www.mpg.de/27128915/international-phd-program-molecular-organ-biology-fully-funded-phd-positions
+2026-12-31 | imprs-cellular-biophysics-2027 | ألمانيا | ALL | https://imprs-cbp.mpg.de/call-for-applications
+2026-12-31 | dut-csc-high-level-postgraduate-2027 | الصين | ALL | https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm
+2026-12-31 | swu-csc-high-level-postgraduate-2027 | الصين | ALL | https://gjxy.swu.edu.cn/info/1036/1363.htm
+2026-12-31 | zjnu-csc-high-level-postgraduate-2027 | الصين | ALL | https://iso.zjnu.edu.cn/2018/0518/c19187a517278/page.htm
+2026-12-31 | nenu-csc-high-level-postgraduate-2027 | الصين | ALL | https://iso.nenu.edu.cn/info/1038/3116.htm
+2026-12-31 | ustb-csc-high-level-postgraduate-2027 | الصين | ALL | https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm
+2026-12-31 | ustb-dingxin-scholarship-2027 | الصين | ALL | https://iscen.ustb.edu.cn/Scholarships/8e548298098940dd95cad29151025e8e.htm
+2026-12-31 | ustb-beijing-government-scholarship-2027 | الصين | ALL | https://iscen.ustb.edu.cn/Scholarships/a0fb629a65364d9c8e59c87a5df59ce1.htm
+2026-12-31 | birmingham-arts-humanities-intl-ug-2027 | بريطانيا | ALL | https://www.birmingham.ac.uk/study/scholarships-funding/college-of-arts-and-law-scholarships
+2026-12-31 | birmingham-law-centenary-scholars-2027 | بريطانيا | ALL | https://www.birmingham.ac.uk/study/scholarships-funding/llb-and-llb-for-graduates-scholarships
+2026-12-31 | uq-graduate-school-scholarship-2027 | أستراليا | ALL | https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp
+2026-12-31 | anu-rtp-stipend-international-2027 | أستراليا | ALL | https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend
+2026-12-31 | monash-graduate-scholarship-intl-2027 | أستراليا | ALL | https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs
+2026-12-31 | uow-hdr-international-main-round-2028 | أستراليا | ALL | https://www.uow.edu.au/research/grs/scholarships/index.html
+2026-12-31 | edinburgh-burdett-fellows-mscr-nursing-2027 | بريطانيا | ALL | https://health.ed.ac.uk/study/scholarships-and-funding-opportunities/the-burdett-fellows-studentship
+2026-12-31 | kcl-burdett-fellows-nursing-2027 | بريطانيا | ALL | https://www.kcl.ac.uk/study/funding/funding-opportunities/burdett-fellows-scholarship-2027-28
 2026-12-30 | soas-salah-al-hejailan-law-2027 | بريطانيا | الأردن، فلسطين، سوريا، لبنان، العراق، مصر، السعودية، الإمارات، الكويت، قطر، البحرين، عُمان، اليمن، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://www.soas.ac.uk/study/student-life/finance/scholarships/salah-al-hejailan-law-scholarship
 2026-12-30 | glasgow-behavioural-science-msc-2027 | بريطانيا | الجزائر، البحرين، مصر، العراق، الأردن، الكويت، لبنان، ليبيا، موريتانيا، المغرب، عُمان، فلسطين، قطر، السعودية، السودان، سوريا، تونس، الإمارات، اليمن | https://www.gla.ac.uk/scholarships/behaviouralsciencescholarship/
 2026-12-30 | soas-camhra-masters-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/camhra-masters-scholarships
