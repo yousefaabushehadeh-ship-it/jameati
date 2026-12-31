@@ -18,6 +18,7 @@ GLOBAL = re.compile(r"world\s*wide|\bglobal\b|anywhere|home based - worldwide", 
 MIDEAST = re.compile(r"saudi|\bksa\b|riyadh|jeddah|middle east|\bmena\b|\bgcc\b", re.I)
 EMEA = re.compile(r"\bemea\b", re.I)
 REMOTE = re.compile(r"remote|home based|anywhere|distributed", re.I)
+PLAIN_REMOTE = re.compile(r"^\W*(fully )?remote\W*$", re.I)  # مكتوب "Remote" بس بدون دولة
 FLAGS = re.compile(
     r"(authori[sz]ed to work in[^.]{0,60}|work authori[sz]ation[^.]{0,60}|must (?:be )?(?:reside|live|located|based)[^.]{0,60}"
     r"|(?:located|based|residing) in (?:the )?(?:us|u\.s\.|united states|uk|united kingdom|canada|europe|eu|india|latam|apac)\b[^.]{0,40}"
@@ -89,6 +90,9 @@ def eligible(j):
         return "mideast"
     if EMEA.search(loc):
         return "emea"  # السعودية من ضمن EMEA، بس تأكد من الوصف إنه ما في دول محددة
+    parts = [x for x in re.split(r"[;|]", loc) if x.strip()]
+    if parts and all(PLAIN_REMOTE.search(x) for x in parts):
+        return "remote"  # "Remote" بدون دولة: كثير منها أمريكا بس، لازم تقرأ الوصف كامل قبل ما تختار
     return None
 
 
