@@ -116,3 +116,23 @@
 | 2026-12-30 | OpenZeppelin | Blockchain Security Researcher | Remote - Worldwide | https://openzeppelin.com/careers/opening/?gh_jid=4254142003 |
 | 2026-12-30 | Stellar Development Foundation | Director, Research | San Francisco; Remote - USA; New York; Remote - Canada; Remo | https://jobs.ashbyhq.com/stellar/4cada7d9-0387-45d4-8965-6783690cf720 |
 | 2026-12-30 | Cambly | CRM Program Manager - UAE (contract - remote) | Riyadh; Dubai | https://jobs.ashbyhq.com/Cambly/7c5667aa-57e4-4312-bc9e-d969a7566259 |
+| 2026-12-31 | Percona | PostgreSQL Database Support Engineer - EMEA (Remote) | EMEA; Bucharest; Dublin; UK; Warsaw; Lisbon; Frankfurt; Pari | https://jobs.ashbyhq.com/percona/99ee2a07-7925-4b8e-9b3c-fb5e43cacc50 |
+| 2026-12-31 | Percona | Agile Facilitator (Remote) | EMEA | https://jobs.ashbyhq.com/percona/f5b2c0df-b73f-491e-bcda-3bc1acd25ab6 |
+| 2026-12-31 | Percona | Product Marketing Manager, Percona Monitoring/Observability (Remote) | EMEA; Madrid; Dublin; Bulgaria; Rome; Zagreb; Warsaw; Lisbon | https://jobs.ashbyhq.com/percona/8ce13995-833b-4cec-a56b-f859ad8c19d5 |
+| 2026-12-31 | Percona | Senior Backend Engineer (Go) | EMEA | https://jobs.ashbyhq.com/percona/94c8439d-9db3-4238-a073-9c21a0409e90 |
+| 2026-12-31 | Percona | Practice Lead: AWS (Remote) | Worldwide; Chicago; New York; Charlotte; Vancouver; Buchares | https://jobs.ashbyhq.com/percona/6ea107a9-92a2-479f-8cde-89723bb5c594 |
+| 2026-12-31 | Canonical | HR Generalist | Home Based - Americas; Home based - EMEA; Home Based - Ameri | https://job-boards.greenhouse.io/canonical/jobs/7055576 |
+| 2026-12-31 | Canonical | Sales Development Representative | Home Based - Americas; Home Based - Americas; Home Based - A | https://job-boards.greenhouse.io/canonical/jobs/5912833 |
+| 2026-12-31 | Canonical | UX Designer - Design systems | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/7043028 |
+| 2026-12-31 | Canonical | Senior communications specialist - social media | Home based - EMEA; Remote Based | https://job-boards.greenhouse.io/canonical/jobs/7771226 |
+| 2026-12-31 | Canonical | Python Software Engineer, Commercial Systems | Home based - EMEA; Home Based - EMEA | https://job-boards.greenhouse.io/canonical/jobs/6401160 |
+| 2026-12-31 | OpenZeppelin | IT & Security Support Analyst | Remote; Remote | https://openzeppelin.com/careers/opening/?gh_jid=8199598003 |
+| 2026-12-31 | OpenZeppelin | Solutions Architect Lead, Open Source | Remote; Remote | https://openzeppelin.com/careers/opening/?gh_jid=8237267003 |
+| 2026-12-31 | OpenZeppelin | Solutions Architect Lead, Tokenization | Remote; Remote | https://openzeppelin.com/careers/opening/?gh_jid=8228529003 |
+| 2026-12-31 | OpenZeppelin | Technical Sales Lead, Ecosystems | Remote; Remote | https://openzeppelin.com/careers/opening/?gh_jid=7826440003 |
+| 2026-12-31 | Buffer | Lead Security Engineer | Remote | https://jobs.ashbyhq.com/buffer/9eed68be-5967-43e6-bb17-3dad6d966747 |
+| 2026-12-31 | Buffer | Engineering Manager, Growth | Remote | https://jobs.ashbyhq.com/buffer/7085c73e-c2a7-4b2f-9a36-49d780e03c2a |
+| 2026-12-31 | Brave | Web3 Core Engineer | Remote | https://job-boards.greenhouse.io/brave/jobs/8374405 |
+| 2026-12-31 | RWS | AI Data Specialist - Pashto | UAE | UAE,Riyadh,San Francisco, California,London,Hamburg,To | https://jobs.lever.co/rws/aa425f9b-47b9-4b2e-8ea7-b969ba7d161a |
+| 2026-12-31 | Nethermind | Senior Institutional Business Development | Remote | https://jobs.ashbyhq.com/nethermind/102bf538-bc61-49e3-a80a-055492d21a1d |
+| 2026-12-31 | Baseten | Solutions Architect, EMEA | Remote; EMEA | https://jobs.ashbyhq.com/baseten/5a1a7b6c-646b-495c-911a-8fa435c78b6f |
