@@ -136,3 +136,16 @@
 | 2026-12-31 | RWS | AI Data Specialist - Pashto | UAE | UAE,Riyadh,San Francisco, California,London,Hamburg,To | https://jobs.lever.co/rws/aa425f9b-47b9-4b2e-8ea7-b969ba7d161a |
 | 2026-12-31 | Nethermind | Senior Institutional Business Development | Remote | https://jobs.ashbyhq.com/nethermind/102bf538-bc61-49e3-a80a-055492d21a1d |
 | 2026-12-31 | Baseten | Solutions Architect, EMEA | Remote; EMEA | https://jobs.ashbyhq.com/baseten/5a1a7b6c-646b-495c-911a-8fa435c78b6f |
+| 2027-01-01 | Bybit | Executive Assistant | Abu Dhabi, UAE; Middle East - Remote; Abu Dhabi | https://job-boards.eu.greenhouse.io/bybit/jobs/5085155101 |
+| 2027-01-01 | Blockstream | QA Engineer | Remote | https://jobs.ashbyhq.com/blockstream/5c28d417-ea14-40b5-a615-5d51c4f0d3a3 |
+| 2027-01-01 | Blockstream | Rust-Simplicity Maintainer | Remote | https://jobs.ashbyhq.com/blockstream/6d5c33ed-e473-4e1f-a19e-cde337d66eaa |
+| 2027-01-01 | Blockstream | Security Architect | Remote | https://jobs.ashbyhq.com/blockstream/5944eb5a-4d26-459d-9de9-d8ba5f12cd62 |
+| 2027-01-01 | Blockstream | Marketing Content Manager | Remote | https://jobs.ashbyhq.com/blockstream/680e9db3-5516-4dc2-993b-0909f32596b3 |
+| 2027-01-01 | Blockstream | Business Development Representative | Remote | https://jobs.ashbyhq.com/blockstream/8237b5c4-d59f-42bc-a016-4ac2b81c6ca5 |
+| 2027-01-01 | Percona | Product Marketing Manager - PostgreSQL(Remote) | EMEA; Chicago; New York; AMER / Montana; Phoenix, AZ; Buchar | https://jobs.ashbyhq.com/percona/48302451-9369-4824-a6fa-70ce79b060d6 |
+| 2027-01-01 | Nethermind | General Application- Remote, Worldwide | Remote | https://jobs.ashbyhq.com/nethermind/9ba4666e-a24c-489c-88be-ed1fc0512d75 |
+| 2027-01-01 | Canonical | Software Engineer - App Stores | Home based - Worldwide; Home Based - Americas; Home Based -  | https://job-boards.greenhouse.io/canonical/jobs/3159992 |
+| 2027-01-01 | Canonical | Senior Product Marketing Manager | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/7601064 |
+| 2027-01-01 | Canonical | Senior Organisational Development Practitioner | Home Based - Americas; Home based - EMEA; Home Based - World | https://job-boards.greenhouse.io/canonical/jobs/8090587 |
+| 2027-01-01 | Canonical | Threat Intelligence Lead | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5144666 |
+| 2027-01-01 | Canonical | Sustaining Operations Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/3737190 |
