@@ -65,6 +65,7 @@
   {"ats": "ashby", "board": "cambly", "name": "Cambly", "about": "منصة عالمية لتعلّم الإنجليزية بالمحادثة مع معلّمين، وبتوظّف عن بُعد لأسواقها ومنها الأسواق العربية."},
   {"ats": "ashby", "board": "percona", "name": "Percona", "about": "شركة عالمية لقواعد البيانات مفتوحة المصدر (MySQL وPostgreSQL وMongoDB)، فريقها كله عن بُعد بأكتر من 50 دولة."},
   {"ats": "ashby", "board": "baseten", "name": "Baseten", "about": "منصة أمريكية لتشغيل نماذج الذكاء الاصطناعي في الإنتاج، بيستخدمها Canva وCoinbase وغيرهم."},
-  {"ats": "ashby", "board": "nethermind", "name": "Nethermind", "about": "شركة أبحاث وتطوير بتقنيات البلوك تشين وإيثيريوم، فريقها موزّع عن بُعد حول العالم."}
+  {"ats": "ashby", "board": "nethermind", "name": "Nethermind", "about": "شركة أبحاث وتطوير بتقنيات البلوك تشين وإيثيريوم، فريقها موزّع عن بُعد حول العالم."},
+  {"ats": "ashby", "board": "blockstream", "name": "Blockstream", "about": "شركة بنية تحتية لعملة البيتكوين (شبكة Liquid ومحفظة Jade)، فريقها موزّع عن بُعد حول العالم."}
  ]
 }
