@@ -8,6 +8,7 @@ import AiChat from '../components/AiChat';
 import { useSeo } from '../lib/seo';
 import Icon from '../components/Icon';
 import { jobMessage, waLink } from '../lib/remoteWork';
+import { jobCover } from '../lib/covers';
 
 // مفاتيح داخلية ما بنعرضها للزائر
 const HIDDEN_ATTRS = new Set(['recordKind', 'remote', 'remoteSaudi', 'publicSourceLink', 'listingsCopied', 'attributionRequired', 'language']);
@@ -38,7 +39,7 @@ export default function CatalogDetail({ type }) {
   return (
     <div className="container section detail">
       <Link to={CATALOG[type].path} className="back-link">→ رجوع لـ{CATALOG[type].nav}</Link>
-      {it.image && <img className="detail-cover" src={it.image} alt="" />}
+      {(it.image || type === 'JOB') && <img className="detail-cover" src={type === 'JOB' ? jobCover(it) : it.image} alt="" />}
       <div className="row-wrap">
         <Badge tone="sky">{CATALOG[type].single}</Badge>
         {it.category && <Badge>{it.category}</Badge>}
