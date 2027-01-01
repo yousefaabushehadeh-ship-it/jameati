@@ -19448,3 +19448,1108 @@ select o.id, n.nat from opportunities o
 cross join (select 'ALL' as nat) n
 where o.slug = 'kcl-burdett-fellows-nursing-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- hit-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hit-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في معهد هاربين للتكنولوجيا (HIT) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـمعهد هاربين للتكنولوجيا (HIT) في هاربين: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 20 شباط 2027.',
+  'معهد هاربين للتكنولوجيا (HIT) (Harbin Institute of Technology) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- جواز سفر صالح لبعد أيلول 2027، وIELTS 6.0 أو TOEFL 80 للبرامج بالإنجليزي أو HSK4 (210+) للبرامج بالصيني.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 20 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Harbin Institute of Technology / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-20',
+  '20 فبراير 2027',
+  false, false, true,
+  'https://studyathit.hit.edu.cn/18366/list.htm',
+  'https://studyathit.hit.edu.cn/18366/list.htm',
+  'Harbin Institute of Technology', 'https://studyathit.hit.edu.cn/18366/list.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hit-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'hit-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hit-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- xjtu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'xjtu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شيآن جياوتونغ (XJTU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شيآن جياوتونغ (XJTU) في شيآن: رسوم وسكن وتأمين صحي وراتب شهري (راتب شهري). آخر موعد 28 شباط 2027.',
+  'جامعة شيآن جياوتونغ (XJTU) (Xi''an Jiaotong University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- لازم تستوفي شروط برنامج الدراسات العليا اللي بدك إياه (دليل XJTU International Postgraduate Programs 2027).
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معايير CSC الرسمية.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 28 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Xi''an Jiaotong University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://sie.xjtu.edu.cn/en/info/1020/3291.htm',
+  'https://sie.xjtu.edu.cn/en/info/1020/3291.htm',
+  'Xi''an Jiaotong University', 'https://sie.xjtu.edu.cn/en/info/1020/3291.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'xjtu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'xjtu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'xjtu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- xmu-csc-high-level-silk-road-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'xmu-csc-high-level-silk-road-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شيامن (XMU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شيامن (XMU) في شيامن: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 20 شباط 2027. فيها كمان برنامج طريق الحرير بالاقتصاد والمالية.',
+  'جامعة شيامن (XMU) (Xiamen University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+كمان في برنامج "طريق الحرير" (Silk Road) ضمن نفس الدليل: ماجستير ودكتوراه بالإنجليزي بالاقتصاد التطبيقي والنظري والمالية، وبكالوريوس بالصيني بالمالية والتجارة الدولية (راتب 2,500 يوان للبكالوريوس وعمر أقل من 25).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 20 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Xiamen University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-20',
+  '20 فبراير 2027',
+  false, false, true,
+  'https://admissions.xmu.edu.cn/info/1038/1863.htm',
+  'https://admissions.xmu.edu.cn/info/1038/1863.htm',
+  'Xiamen University', 'https://admissions.xmu.edu.cn/info/1038/1863.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'xmu-csc-high-level-silk-road-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'xmu-csc-high-level-silk-road-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'xmu-csc-high-level-silk-road-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nankai-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nankai-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة نانكاي 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة نانكاي في تيانجين: رسوم وسكن وتأمين صحي وراتب شهري (راتب شهري). آخر موعد 20 آذار 2027.',
+  'جامعة نانكاي (Nankai University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- جواز سفر صالح لبعد أيلول 2027، وHSK4 للبرامج بالصيني أو IELTS/TOEFL للبرامج بالإنجليزي.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب معيشة شهري حسب معايير CSC.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين، كشوف علامات، خطة دراسة أكثر من 1,000 كلمة (حرف صيني)، رسالتين توصية من أساتذة، فحص طبي، وشهادة عدم محكومية صادرة خلال آخر 6 شهور.
+
+آخر موعد: 20 آذار 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Nankai University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-03-20',
+  '20 مارس 2027',
+  false, false, true,
+  'https://sie.nankai.edu.cn/info/1046/1906.htm',
+  'https://sie.nankai.edu.cn/info/1046/1906.htm',
+  'Nankai University', 'https://sie.nankai.edu.cn/info/1046/1906.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nankai-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'nankai-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nankai-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- csu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'csu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة الجنوب المركزية (CSU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة الجنوب المركزية (CSU) في تشانغشا: رسوم وسكن وتأمين صحي وراتب شهري (راتب شهري). آخر موعد 15 شباط 2027.',
+  'جامعة الجنوب المركزية (CSU) (Central South University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- سجل أكاديمي جيد وبدون سوابق جنائية.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معايير CSC.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 15 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Central South University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, false, true,
+  'https://intl.csu.edu.cn/info/1143/4044.htm',
+  'https://intl.csu.edu.cn/info/1143/4044.htm',
+  'Central South University', 'https://intl.csu.edu.cn/info/1143/4044.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'csu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'csu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'csu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ecnu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ecnu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شرق الصين للمعلمين (ECNU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شرق الصين للمعلمين (ECNU) في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 1 آذار 2027.',
+  'جامعة شرق الصين للمعلمين (ECNU) (East China Normal University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 80. للبرامج بالصيني: HSK5.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 1 آذار 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'East China Normal University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://lxs.ecnu.edu.cn/ru_scholarship_graduate_chinese_government_scholarship_type_b/list.htm',
+  'https://lxs.ecnu.edu.cn/ru_scholarship_graduate_chinese_government_scholarship_type_b/list.htm',
+  'East China Normal University', 'https://lxs.ecnu.edu.cn/ru_scholarship_graduate_chinese_government_scholarship_type_b/list.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ecnu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ecnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ecnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- jlu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'jlu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة جيلين (JLU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة جيلين (JLU) في تشانغتشون: رسوم وسكن وتأمين صحي وراتب شهري (راتب شهري). آخر موعد 1 آذار 2027.',
+  'جامعة جيلين (JLU) (Jilin University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- HSK4 للبرامج بالصيني، أو شروط اللغة الإنجليزية للبرامج بالإنجليزي.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب معيشة شهري، وبدل سكن 700 يوان شهريًا للماجستير و1,000 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 1 آذار 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Jilin University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-03-01',
+  '1 مارس 2027',
+  false, false, true,
+  'https://cie.jlu.edu.cn/info/1060/3833.htm',
+  'https://cie.jlu.edu.cn/info/1060/3833.htm',
+  'Jilin University', 'https://cie.jlu.edu.cn/info/1060/3833.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'jlu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'jlu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'jlu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ccnu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ccnu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة وسط الصين للمعلمين (CCNU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة وسط الصين للمعلمين (CCNU) في ووهان: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 20 شباط 2027.',
+  'جامعة وسط الصين للمعلمين (CCNU) (Central China Normal University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- HSK5 للبرامج بالصيني، أو TOEFL 85 / IELTS 6.0 للبرامج بالإنجليزي.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 20 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Central China Normal University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-20',
+  '20 فبراير 2027',
+  false, false, true,
+  'https://dge.ccnu.edu.cn/info/1381/32451.htm',
+  'https://dge.ccnu.edu.cn/info/1381/32451.htm',
+  'Central China Normal University', 'https://dge.ccnu.edu.cn/info/1381/32451.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ccnu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ccnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ccnu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- sufe-csc-university-program-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'sufe-csc-university-program-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شنغهاي للمالية والاقتصاد (SUFE) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شنغهاي للمالية والاقتصاد (SUFE) في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 28 شباط 2027.',
+  'جامعة شنغهاي للمالية والاقتصاد (SUFE) (Shanghai University of Finance and Economics) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- TOEFL 80 أو IELTS 6.5 أو Duolingo 110 للبرامج بالإنجليزي، أو HSK5 (180+) للبرامج بالصيني.
+- لازم تاخد قبول مشروط من الجامعة أول.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 28 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Shanghai University of Finance and Economics / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm',
+  'https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm',
+  'Shanghai University of Finance and Economics', 'https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'sufe-csc-university-program-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'sufe-csc-university-program-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'sufe-csc-university-program-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- jiangnan-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'jiangnan-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة جيانغنان 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة جيانغنان في ووشي: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 14 شباط 2027.',
+  'جامعة جيانغنان (Jiangnan University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- البرامج بالإنجليزي بس: IELTS 6.0 أو TOEFL 80 (معفى إذا دراستك السابقة كانت بالإنجليزي).
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 14 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Jiangnan University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-14',
+  '14 فبراير 2027',
+  false, false, true,
+  'https://studyabroad.jiangnan.edu.cn/en/Scholarship/CSC_Scholarship_High_level_Postgraduate_Program_.htm',
+  'https://studyabroad.jiangnan.edu.cn/en/Scholarship/CSC_Scholarship_High_level_Postgraduate_Program_.htm',
+  'Jiangnan University', 'https://studyabroad.jiangnan.edu.cn/en/Scholarship/CSC_Scholarship_High_level_Postgraduate_Program_.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'jiangnan-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'jiangnan-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'jiangnan-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- cug-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'cug-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة الصين للعلوم الجيولوجية (ووهان) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة الصين للعلوم الجيولوجية (ووهان) في ووهان: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 28 شباط 2027.',
+  'جامعة الصين للعلوم الجيولوجية (ووهان) (China University of Geosciences (Wuhan)) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- معدل أعلى من 3.5 من 4 (حوالي 85%)، وبدون سوابق جنائية.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 28 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'China University of Geosciences (Wuhan) / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm',
+  'https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm',
+  'China University of Geosciences (Wuhan)', 'https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'cug-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'cug-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'cug-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bit-csc-university-program-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bit-csc-university-program-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في معهد بكين للتكنولوجيا (BIT) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـمعهد بكين للتكنولوجيا (BIT) في بكين: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 15 نيسان 2027. (الجولة الأولى لحد 15 شباط).',
+  'معهد بكين للتكنولوجيا (BIT) (Beijing Institute of Technology) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+في جولتين: الأولى لحد 15 شباط 2027، والثانية من 16 شباط لحد 15 نيسان 2027.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 15 نيسان 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'Beijing Institute of Technology / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-04-15',
+  '15 أبريل 2027',
+  false, false, true,
+  'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  'Beijing Institute of Technology', 'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bit-csc-university-program-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'bit-csc-university-program-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bit-csc-university-program-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ucas-csc-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ucas-csc-scholarship-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة الأكاديمية الصينية للعلوم (UCAS) 2027',
+  true,
+  'منحة CSC كاملة بجامعة الأكاديمية الصينية للعلوم ببكين: رسوم وسكن وتأمين وراتب 3,500 يوان للماجستير و5,000 للدكتوراه. آخر موعد 28 شباط 2027.',
+  'جامعة الأكاديمية الصينية للعلوم (UCAS) (University of Chinese Academy of Sciences) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير أو دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- ما تكون مسجل حاليًا ببرنامج ماجستير أو دكتوراه بالصين، وما يكون عندك تمويل ثاني.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري 3,500 يوان للماجستير و5,000 يوان للدكتوراه (جزء منه من المشرف أو المعهد).
+- إعفاء من رسوم التقديم (600 يوان).
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة (IELTS/TOEFL للبرامج بالإنجليزي أو HSK للبرامج بالصيني).
+
+آخر موعد: 28 شباط 2027. الأماكن محدودة، فقدّم بكير.',
+  'منح دراسية',
+  'University of Chinese Academy of Sciences / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, true, true,
+  'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6824-call-for-2027-chinese-government-scholarship-for-international-students-to-study-at-ucas',
+  'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6824-call-for-2027-chinese-government-scholarship-for-international-students-to-study-at-ucas',
+  'University of Chinese Academy of Sciences', 'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6824-call-for-2027-chinese-government-scholarship-for-international-students-to-study-at-ucas',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ucas-csc-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ucas-csc-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ucas-csc-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- xmu-new-international-students-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'xmu-new-international-students-scholarship-2027',
+  'منحة جامعة شيامن للطلاب الدوليين الجدد 2027 (بكالوريوس وماجستير ودكتوراه)',
+  true,
+  'جامعة شيامن بالصين بتعطي الطلاب الدوليين المقبولين منح من 50% من الرسوم لحد رسوم كاملة وراتب شهري. التقديم لحد 30 نيسان 2027.',
+  'جامعة شيامن (Xiamen University) بالصين بتقدّم منحة الطلاب الدوليين الجدد لسنة 2027، لكل المراحل.
+
+مين بقدر يقدّم؟
+- طلاب دوليين انقبلوا بجامعة شيامن (المنحة بتنفحص بس بعد القبول).
+- بكالوريوس: ثانوية عامة وعمر أقل من 25.
+- ماجستير: بكالوريوس وعمر أقل من 40.
+- دكتوراه: ماجستير وعمر أقل من 45.
+
+شو بتغطي؟ (3 درجات)
+- الدرجة الأولى: رسوم كاملة وراتب شهري (2,500 يوان للبكالوريوس، 3,000 للماجستير، 3,500 للدكتوراه). عددها قليل (5 لكل مرحلة).
+- الدرجة الثانية: رسوم كاملة.
+- الدرجة الثالثة: 50% من الرسوم.
+
+الأوراق المطلوبة: طلب القبول بالجامعة مع شهاداتك وكشوف علاماتك، وبعدين طلب المنحة.
+
+آخر موعد: 30 نيسان 2027 (التقديم بلّش 1 كانون الأول 2026).',
+  'منح دراسية',
+  'Xiamen University',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-04-30',
+  '30 أبريل 2027',
+  false, false, true,
+  'https://admissions.xmu.edu.cn/info/1061/3880.htm',
+  'https://admissions.xmu.edu.cn/info/1061/3880.htm',
+  'Xiamen University', 'https://admissions.xmu.edu.cn/info/1061/3880.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'xmu-new-international-students-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير' union all select 'دكتوراه') d
+where o.slug = 'xmu-new-international-students-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'xmu-new-international-students-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bit-international-student-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bit-international-student-scholarship-2027',
+  'منحة معهد بكين للتكنولوجيا (BIT) للطلاب الدوليين 2027 للماجستير والدكتوراه',
+  true,
+  'منحة من جامعة BIT ببكين بثلاث درجات: من إعفاء الرسوم لحد رسوم وسكن وراتب وتأمين. آخر موعد 1 أيار 2027.',
+  'معهد بكين للتكنولوجيا (Beijing Institute of Technology) عنده منحة خاصة فيه للطلاب الدوليين بالماجستير والدكتوراه لسنة 2027، غير منحة الحكومة الصينية.
+
+مين بقدر يقدّم؟
+- طلاب دوليين بيقدّموا على ماجستير (سنتين) أو دكتوراه (4 سنين) بـBIT.
+- اللي بياخدها لكامل مدة الدراسة لازم ينجح بالتقييم السنوي عشان تستمر.
+
+شو بتغطي؟
+- الدرجة الأولى: رسوم وسكن وراتب شهري وتأمين صحي.
+- الدرجة الثانية: رسوم وسكن.
+- الدرجة الثالثة: الرسوم.
+
+كمان بالجامعة منحة حكومة بكين (لحرم بكين) ومنحة حكومة قوانغدونغ (لحرم تشوهاي، 20,000 يوان للماجستير و30,000 للدكتوراه)، وآخر موعدهم كمان 1 أيار 2027.
+
+الأوراق المطلوبة: طلب القبول أونلاين على نظام BIT مع اختيار المنحة.
+
+آخر موعد: 1 أيار 2027.',
+  'منح دراسية',
+  'Beijing Institute of Technology',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-05-01',
+  '1 مايو 2027',
+  false, false, true,
+  'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  'Beijing Institute of Technology', 'https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bit-international-student-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'bit-international-student-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bit-international-student-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- ucas-international-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'ucas-international-scholarship-2027',
+  'منحة جامعة الأكاديمية الصينية للعلوم (UCAS) للطلاب الدوليين 2027',
+  true,
+  'منحة UCAS ببكين للماجستير والدكتوراه: كاملة (رسوم وسكن وتأمين وراتب) أو جزئية (رسوم وتأمين). آخر موعد 28 شباط 2027.',
+  'جامعة الأكاديمية الصينية للعلوم (UCAS) ببكين فتحت منحتها الخاصة للطلاب الدوليين لسنة 2027، وهي غير منحة الحكومة الصينية وغير منحة ANSO.
+
+مين بقدر يقدّم؟
+- مش صيني الجنسية وعندك جواز ساري.
+- دكتوراه: مولود بـ 1 كانون الثاني 1992 أو بعده.
+- ماجستير: مولود بـ 1 كانون الثاني 1997 أو بعده.
+- في كمان فرص للطلاب الزائرين (visiting students).
+
+شو بتغطي؟
+- المنحة الكاملة: إعفاء من الرسوم (40,000 يوان بالسنة للدكتوراه و30,000 للماجستير)، راتب شهري من الجامعة (2,500 يوان للدكتوراه و2,000 للماجستير)، ومع مساهمة المشرف بيصير المجموع 3,500 يوان على الأقل للدكتوراه و3,000 للماجستير، وسكن وتأمين صحي وإعفاء من رسوم التقديم. لحد 36 شهر.
+- المنحة الجزئية: الرسوم والتأمين ورسوم التقديم بدون راتب.
+
+الأوراق المطلوبة: طلب القبول أونلاين بـUCAS مع شهاداتك وخطة بحث ورسائل توصية، وموافقة مشرف من معاهد الأكاديمية بتقوّي طلبك.
+
+آخر موعد: 28 شباط 2027 (بتوقيت بكين).',
+  'منح دراسية',
+  'University of Chinese Academy of Sciences',
+  'الصين',
+  'PARTIALLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications',
+  'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications',
+  'University of Chinese Academy of Sciences', 'https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'ucas-international-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'ucas-international-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'ucas-international-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- oregon-intl-crisis-response-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'oregon-intl-crisis-response-2027',
+  'منحة الاستجابة للأزمات بجامعة أوريغون للطلاب الدوليين المتأثرين بالحروب والكوارث 2027',
+  true,
+  'جامعة أوريغون الأمريكية بتدعم طلاب دوليين تأثروا بأزمة إنسانية أو حرب أو كارثة ببلدهم. آخر موعد 1 شباط 2027.',
+  'جامعة أوريغون (University of Oregon) بأمريكا عندها منحة International Crisis Response Scholarship للطلاب الدوليين اللي تأثروا بأزمة إنسانية أو كارثة طبيعية أو نزاع ببلدهم أو منطقتهم. مناسبة مثلًا لطلاب من سوريا أو السودان أو اليمن أو فلسطين.
+
+مين بقدر يقدّم؟
+- طالب دولي جديد أو مسجّل حاليًا بجامعة أوريغون.
+- الأولوية للي دراستهم انقطعت بسبب الأزمة، وناويين يستخدموا تعليمهم عشان يساعدوا ببناء بلدهم.
+
+شو بتغطي؟
+- دعم مالي للدراسة، بس الجامعة ما بتذكر المبلغ، وعدد المنح قليل (1 لـ 2 بالسنة حسب التمويل).
+- ما بتنجمع عادةً مع منح ثانية من نفس المكتب.
+
+الأوراق المطلوبة: قدّم على القبول بالجامعة أول، وبعدين عبّي Profile وطلب ISSS Endowed Scholarships على UO Scholarship Dashboard.
+
+آخر موعد: 1 شباط 2027، الساعة 4 العصر بتوقيت المحيط الهادي.',
+  'منح دراسية',
+  'University of Oregon',
+  'أمريكا',
+  'PARTIALLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://isss.uoregon.edu/international-crisis-response-scholarship',
+  'https://isss.uoregon.edu/international-crisis-response-scholarship',
+  'University of Oregon', 'https://isss.uoregon.edu/international-crisis-response-scholarship',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'oregon-intl-crisis-response-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'oregon-intl-crisis-response-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'oregon-intl-crisis-response-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- oregon-icsp-scholarship-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'oregon-icsp-scholarship-2027',
+  'منحة برنامج الخدمة الثقافية الدولية (ICSP) بجامعة أوريغون 2027',
+  true,
+  'حوالي نص رسوم الدراسة بجامعة أوريغون مقابل 66 لـ 80 ساعة خدمة ثقافية بالسنة. للطلاب الدوليين الجدد والحاليين. آخر موعد 1 شباط 2027.',
+  'جامعة أوريغون (University of Oregon) بأمريكا بتقدّم منحة International Cultural Service Program (ICSP)، وفكرتها إنك بتعرّف الناس على ثقافة بلدك مقابل تخفيض كبير بالرسوم.
+
+مين بقدر يقدّم؟
+- طلاب دوليين جدد أو مسجّلين حاليًا بجامعة أوريغون.
+- مستعد تقدّم 66 لـ 80 ساعة خدمة ثقافية بالسنة (محاضرات وفعاليات بالمدارس والمجتمع عن بلدك وثقافتك).
+
+شو بتغطي؟
+- إعفاء جزئي من الرسوم، بغطي تقريبًا نص رسوم الدراسة، وبتتجدد.
+
+الأوراق المطلوبة: قدّم على القبول، وخلال 3 أيام بتاخد رقمك الجامعي، وبعدين عبّي Profile وطلب ISSS Scholarships على UO Scholarship Dashboard (طلب واحد لكل منح المكتب).
+
+آخر موعد: 1 شباط 2027، الساعة 4 العصر بتوقيت المحيط الهادي.',
+  'منح دراسية',
+  'University of Oregon',
+  'أمريكا',
+  'PARTIALLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://isss.uoregon.edu/icsp',
+  'https://isss.uoregon.edu/icsp',
+  'University of Oregon', 'https://isss.uoregon.edu/icsp',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'oregon-icsp-scholarship-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl union all select 'ماجستير') d
+where o.slug = 'oregon-icsp-scholarship-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'oregon-icsp-scholarship-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- oregon-al-rafeef-saudi-global-health-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'oregon-al-rafeef-saudi-global-health-2027',
+  'منحة مؤسسة الرفيف التعليمية للطلاب السعوديين بجامعة أوريغون (الصحة العالمية)',
+  true,
+  'منحة بتغطي الرسوم لطلاب سعوديين بيدرسوا بكالوريوس بجامعة أوريغون الأمريكية ومهتمين بالصحة العالمية. آخر موعد لقبول الخريف 1 نيسان.',
+  'جامعة أوريغون (University of Oregon) بأمريكا، بالتعاون مع مؤسسة الرفيف التعليمية (Al Rafeef Educational Foundation)، بتقدّم منحة تنافسية لطلاب من السعودية عشان يكمّلوا البكالوريوس بالجامعة.
+
+مين بقدر يقدّم؟
+- طالب من السعودية مهتم بالصحة العالمية (Global Health).
+- TOEFL 88 على الأقل، ومعدل 3.0 من 4 (أو ما يعادله).
+- لازم تحافظ على وضع أكاديمي جيد عشان تستمر المنحة.
+
+شو بتغطي؟
+- رسوم الدراسة والرسوم الجامعية بجامعة أوريغون (الصفحة ما بتذكر سكن أو راتب).
+
+الأوراق المطلوبة: طلب منحة GSI على Smartsheet، وطلب القبول الدولي للبكالوريوس (رسوم 75 دولار)، إثبات اللغة الإنجليزية، كشوف علامات رسمية، ورسالة شخصية لحد 500 كلمة.
+
+آخر موعد: 1 نيسان للقبول بفصل الخريف (أيلول 2027)، و1 تموز لفصل الشتاء. المواعيد سنوية حسب صفحة الجامعة.',
+  'منح دراسية',
+  'University of Oregon / Al Rafeef Educational Foundation',
+  'أمريكا',
+  'PARTIALLY_FUNDED',
+  '2027-04-01',
+  '1 أبريل 2027',
+  false, false, true,
+  'https://gsi.uoregon.edu/alrafeef-scholarship',
+  'https://gsi.uoregon.edu/alrafeef-scholarship',
+  'University of Oregon', 'https://gsi.uoregon.edu/alrafeef-scholarship',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'oregon-al-rafeef-saudi-global-health-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'بكالوريوس' as lvl) d
+where o.slug = 'oregon-al-rafeef-saudi-global-health-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'السعودية' as nat) n
+where o.slug = 'oregon-al-rafeef-saudi-global-health-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- soas-shapoorji-pallonji-ma-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'soas-shapoorji-pallonji-ma-2027',
+  'منحة شابورجي بالونجي الكاملة لماجستير دراسات الشرق الأوسط وإيران بجامعة SOAS لندن (2027-2028)',
+  true,
+  'رسوم كاملة وراتب معيشة بلندن (حوالي 23,805 جنيه) لماجستير سنة بـSOAS، منها الماجستير بدراسات الشرق الأوسط. مفتوحة لكل الجنسيات. آخر موعد 19 شباط 2027.',
+  'جامعة SOAS بلندن بتقدّم منح Shapoorji Pallonji Scholarships للسنة الدراسية 2027-2028، ضمن دراسات الزرادشتية، لماجستير سنة دوام كامل.
+
+مين بقدر يقدّم؟
+- طلاب بريطانيين ودوليين (Home وOverseas).
+- شهادة بكالوريوس بدرجة أولى (First-class) أو ما يعادلها، واللي معه 2:1 بقدر يقدّم بس بدون أفضلية.
+- لازم تكون قدّمت على واحد من هالبرامج: MA Middle Eastern Studies، أو MA Iranian Studies، أو MA Religion, Politics and Society، أو MA South Asian Area Studies، وتاخد قبول غير مشروط قبل اجتماع اللجنة.
+
+شو بتغطي؟
+- رسوم الدراسة كاملة لسنة.
+- راتب معيشة حسب معدل UKRI بلندن (23,805 جنيه بـ 2026/27).
+- ما بتغطي دورات اللغة التحضيرية.
+
+الأوراق المطلوبة: قدّم على الماجستير أول، وبعدين قدّم على المنحة من بوابة القبول بـSOAS.
+
+آخر موعد: 19 شباط 2027، الساعة 11:59 الصبح بتوقيت بريطانيا.',
+  'منح دراسية',
+  'SOAS University of London',
+  'بريطانيا',
+  'FULLY_FUNDED',
+  '2027-02-19',
+  '19 فبراير 2027',
+  false, true, true,
+  'https://www.soas.ac.uk/study/student-life/finance/scholarships/shapoorji-pallonji-scholarships',
+  'https://www.soas.ac.uk/study/student-life/finance/scholarships/shapoorji-pallonji-scholarships',
+  'SOAS University of London', 'https://www.soas.ac.uk/study/student-life/finance/scholarships/shapoorji-pallonji-scholarships',
+  '2027-01-01 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'soas-shapoorji-pallonji-ma-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'soas-shapoorji-pallonji-ma-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'soas-shapoorji-pallonji-ma-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);

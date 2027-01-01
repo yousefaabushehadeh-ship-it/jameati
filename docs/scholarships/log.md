@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2027-01-01 | hit-csc-high-level-postgraduate-2027 | الصين | ALL | https://studyathit.hit.edu.cn/18366/list.htm
+2027-01-01 | xjtu-csc-high-level-graduate-2027 | الصين | ALL | https://sie.xjtu.edu.cn/en/info/1020/3291.htm
+2027-01-01 | xmu-csc-high-level-silk-road-2027 | الصين | ALL | https://admissions.xmu.edu.cn/info/1038/1863.htm
+2027-01-01 | nankai-csc-high-level-postgraduate-2027 | الصين | ALL | https://sie.nankai.edu.cn/info/1046/1906.htm
+2027-01-01 | csu-csc-high-level-graduate-2027 | الصين | ALL | https://intl.csu.edu.cn/info/1143/4044.htm
+2027-01-01 | ecnu-csc-high-level-postgraduate-2027 | الصين | ALL | https://lxs.ecnu.edu.cn/ru_scholarship_graduate_chinese_government_scholarship_type_b/list.htm
+2027-01-01 | jlu-csc-high-level-graduate-2027 | الصين | ALL | https://cie.jlu.edu.cn/info/1060/3833.htm
+2027-01-01 | ccnu-csc-high-level-postgraduate-2027 | الصين | ALL | https://dge.ccnu.edu.cn/info/1381/32451.htm
+2027-01-01 | sufe-csc-university-program-2027 | الصين | ALL | https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm
+2027-01-01 | jiangnan-csc-high-level-postgraduate-2027 | الصين | ALL | https://studyabroad.jiangnan.edu.cn/en/Scholarship/CSC_Scholarship_High_level_Postgraduate_Program_.htm
+2027-01-01 | cug-csc-high-level-postgraduate-2027 | الصين | ALL | https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm
+2027-01-01 | bit-csc-university-program-2027 | الصين | ALL | https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm
+2027-01-01 | ucas-csc-scholarship-2027 | الصين | ALL | https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6824-call-for-2027-chinese-government-scholarship-for-international-students-to-study-at-ucas
+2027-01-01 | xmu-new-international-students-scholarship-2027 | الصين | ALL | https://admissions.xmu.edu.cn/info/1061/3880.htm
+2027-01-01 | bit-international-student-scholarship-2027 | الصين | ALL | https://isc.bit.edu.cn/aboutbit/faq/3714638c555d436b815ec089176975e4.htm
+2027-01-01 | ucas-international-scholarship-2027 | الصين | ALL | https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications
+2027-01-01 | oregon-intl-crisis-response-2027 | أمريكا | ALL | https://isss.uoregon.edu/international-crisis-response-scholarship
+2027-01-01 | oregon-icsp-scholarship-2027 | أمريكا | ALL | https://isss.uoregon.edu/icsp
+2027-01-01 | oregon-al-rafeef-saudi-global-health-2027 | أمريكا | السعودية | https://gsi.uoregon.edu/alrafeef-scholarship
+2027-01-01 | soas-shapoorji-pallonji-ma-2027 | بريطانيا | ALL | https://www.soas.ac.uk/study/student-life/finance/scholarships/shapoorji-pallonji-scholarships
 2026-12-31 | knight-bagehot-columbia-2027 | أمريكا | ALL | https://journalism.columbia.edu/kb
 2026-12-31 | claude-ake-visiting-chair-2027 | السويد | مصر، ليبيا، تونس، الجزائر، المغرب، موريتانيا، السودان، الصومال، جيبوتي، جزر القمر | https://nai.uu.se/opportunities/claudeake.html
 2026-12-31 | ieg-mainz-doctoral-fellowship-2027 | ألمانيا | ALL | https://www.ieg-mainz.de/en/fellows/fellowships/phd/
