@@ -66,6 +66,13 @@
   {"ats": "ashby", "board": "percona", "name": "Percona", "about": "شركة عالمية لقواعد البيانات مفتوحة المصدر (MySQL وPostgreSQL وMongoDB)، فريقها كله عن بُعد بأكتر من 50 دولة."},
   {"ats": "ashby", "board": "baseten", "name": "Baseten", "about": "منصة أمريكية لتشغيل نماذج الذكاء الاصطناعي في الإنتاج، بيستخدمها Canva وCoinbase وغيرهم."},
   {"ats": "ashby", "board": "nethermind", "name": "Nethermind", "about": "شركة أبحاث وتطوير بتقنيات البلوك تشين وإيثيريوم، فريقها موزّع عن بُعد حول العالم."},
-  {"ats": "ashby", "board": "blockstream", "name": "Blockstream", "about": "شركة بنية تحتية لعملة البيتكوين (شبكة Liquid ومحفظة Jade)، فريقها موزّع عن بُعد حول العالم."}
+  {"ats": "ashby", "board": "blockstream", "name": "Blockstream", "about": "شركة بنية تحتية لعملة البيتكوين (شبكة Liquid ومحفظة Jade)، فريقها موزّع عن بُعد حول العالم."},
+  {"ats": "ashby", "board": "injective", "name": "Injective", "about": "شركة بلوكتشين تبني شبكة Injective المخصصة لتطبيقات التمويل اللامركزي، وفريقها يعمل عن بُعد."},
+  {"ats": "lever", "board": "offchainlabs", "name": "Offchain Labs", "about": "الشركة المطوّرة لشبكة Arbitrum، من أكبر حلول توسيع شبكة إيثيريوم، وفريقها موزّع حول العالم."},
+  {"ats": "ashby", "board": "helius", "name": "Helius", "about": "مزوّد بنية تحتية وأدوات للمطورين على شبكة Solana، وفريقه موزّع بالكامل."},
+  {"ats": "gh", "board": "netlify", "name": "Netlify", "about": "منصة عالمية لنشر واستضافة مواقع وتطبيقات الويب، يستخدمها ملايين المطورين."},
+  {"ats": "gh", "board": "strike", "name": "Strike", "about": "تطبيق مدفوعات مبني على البيتكوين ومتاح بأكثر من 100 دولة، وفريقه يعمل عن بُعد."},
+  {"ats": "ashby", "board": "lightning", "name": "Lightning Labs", "about": "الشركة المطوّرة لشبكة Lightning للمدفوعات السريعة على البيتكوين."},
+  {"ats": "ashby", "board": "provable", "name": "Provable", "about": "شركة تقنية تطوّر أدوات الخصوصية وإثباتات المعرفة الصفرية (شبكة Aleo)."}
  ]
 }

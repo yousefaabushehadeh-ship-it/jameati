@@ -149,3 +149,23 @@
 | 2027-01-01 | Canonical | Senior Organisational Development Practitioner | Home Based - Americas; Home based - EMEA; Home Based - World | https://job-boards.greenhouse.io/canonical/jobs/8090587 |
 | 2027-01-01 | Canonical | Threat Intelligence Lead | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5144666 |
 | 2027-01-01 | Canonical | Sustaining Operations Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/3737190 |
+| 2027-01-02 | Canonical | Performance Engineer - Open Source | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5792361 |
+| 2027-01-02 | Canonical | Senior Site Reliability / Gitops Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/5517891 |
+| 2027-01-02 | Canonical | Staff Security Operations Engineer | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/6485081 |
+| 2027-01-02 | Canonical | Telecom Account Executive | Home based - Worldwide; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/7440248 |
+| 2027-01-02 | Canonical | Enterprise Customer Success Manager (French speaker) | Home based - EMEA; Home Based - Worldwide | https://job-boards.greenhouse.io/canonical/jobs/7084000 |
+| 2027-01-02 | Blockstream | Director of Enterprise Solutions | Remote | https://jobs.ashbyhq.com/blockstream/910e6c3e-2323-43b2-b67c-1325f54e1a98 |
+| 2027-01-02 | Blockstream | Business Development Manager | Remote | https://jobs.ashbyhq.com/blockstream/b6b26925-b078-4012-9138-963a5c75d9aa |
+| 2027-01-02 | Blockstream | QA Engineering Manager | Remote | https://jobs.ashbyhq.com/blockstream/e01609d4-4668-4a1b-b4e4-a040ffcbd02f |
+| 2027-01-02 | Injective | DeFi Protocol Engineer (Injective Labs) | Remote | https://jobs.ashbyhq.com/injective/96e073d3-618c-415d-9f6a-068dad40e7c8 |
+| 2027-01-02 | Injective | Golang/Blockchain Engineer (Injective Labs) | Remote | https://jobs.ashbyhq.com/injective/d6d572f0-dab6-4045-826a-aa5cbc78c9c8 |
+| 2027-01-02 | Injective | Senior Product Designer (Injective Labs) | Remote | https://jobs.ashbyhq.com/injective/5ed7847a-1354-4a4b-a69a-316d3f1a9971 |
+| 2027-01-02 | Offchain Labs | Security Engineer | Remote | Remote | remote | https://jobs.lever.co/offchainlabs/d7724d91-fc91-4697-baf3-008de0ee5e37 |
+| 2027-01-02 | Offchain Labs | Senior Offensive Security Engineer | Remote | Remote | remote | https://jobs.lever.co/offchainlabs/5dc0b755-8c1f-43c8-b268-df4b372a31d1 |
+| 2027-01-02 | Offchain Labs | Senior Product Marketing Manager | Remote | Remote | remote | https://jobs.lever.co/offchainlabs/ab942e1a-e976-4837-a666-d8ff24606829 |
+| 2027-01-02 | Offchain Labs | Technical Program Manager (Security & Compliance) | Remote | Remote | remote | https://jobs.lever.co/offchainlabs/34d275bf-bc13-4ee8-b401-67f1d778b9e3 |
+| 2027-01-02 | Helius | Solutions Engineer | North America; EMEA | https://jobs.ashbyhq.com/helius/e98b2c54-2baa-4bc5-8bd8-eb5b1b35b910 |
+| 2027-01-02 | Netlify | Senior Staff Product Data Scientist (Growth) | Remote; Remote | https://job-boards.greenhouse.io/netlify/jobs/8859322002 |
+| 2027-01-02 | Strike | Software Engineer, Backend | Remote; Remote | https://job-boards.greenhouse.io/strike/jobs/4003945004 |
+| 2027-01-02 | Lightning Labs | Lightning Evangelist (Remote) | Remote | https://jobs.ashbyhq.com/lightning/b03a4439-c737-49d0-a8bb-bfd1f2e06b51 |
+| 2027-01-02 | Provable | Senior Software Engineer, CUDA | Remote | https://jobs.ashbyhq.com/provable/a2553878-9523-44a4-810a-6e30b0c128f5 |
