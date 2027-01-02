@@ -2,6 +2,26 @@
 
 التاريخ | slug | الدولة | الجنسيات | الرابط الرسمي
 --- | --- | --- | --- | ---
+2027-01-02 | buaa-csc-high-level-postgraduate-2027 | الصين | ALL | https://is.buaa.edu.cn/en/info/1416/3091.htm
+2027-01-02 | swufe-csc-high-level-postgraduate-2027 | الصين | ALL | https://international.swufe.edu.cn/info/1131/1635.htm
+2027-01-02 | nju-csc-high-level-postgraduate-2027 | الصين | ALL | https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html
+2027-01-02 | muc-csc-high-level-postgraduate-2027 | الصين | ALL | https://cie.muc.edu.cn/info/1111/13839.htm
+2027-01-02 | chd-csc-university-program-2027 | الصين | ALL | https://ies.chd.edu.cn/en/2026/1109/c8889a263520/page.htm
+2027-01-02 | cmu-csc-high-level-graduate-2027 | الصين | ALL | https://www.cmu.edu.cn/intleduschool/info/1927/1515.htm
+2027-01-02 | shou-csc-high-level-postgraduate-2027 | الصين | ALL | https://ieo.shou.edu.cn/2026/1019/c18223a356309/page.htm
+2027-01-02 | nwafu-csc-phd-2027 | الصين | ALL | https://gjs.nwafu.edu.cn/en/ApplicationGuide/ace4ba3963804e9e997013811a99c17b.htm
+2027-01-02 | hust-csc-university-program-2027 | الصين | ALL | https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm
+2027-01-02 | buct-csc-high-level-postgraduate-2027 | الصين | ALL | https://apply.buct.edu.cn/MasterwsPrograms_14732/list.htm
+2027-01-02 | sjtu-csc-type-b-2027 | الصين | ALL | https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271
+2027-01-02 | bfsu-csc-university-postgraduate-2027 | الصين | ALL | https://osao.bfsu.edu.cn/info/2462/6792.htm
+2027-01-02 | shmtu-csc-high-level-graduate-2027 | الصين | ALL | https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.htm
+2027-01-02 | nuaa-csc-high-level-postgraduate-2027 | الصين | ALL | https://cie.nuaa.edu.cn/2026/1130/c16510a419230/page.htm
+2027-01-02 | hainanu-csc-high-level-graduate-2027 | الصين | ALL | https://sie.hainanu.edu.cn/info/1559/10634.htm
+2027-01-02 | uibe-csc-high-level-postgraduate-2027 | الصين | ALL | https://sie.uibe.edu.cn/en/AppEnr/ScAp/ChiGovSch/c366ae37347442108670be1a0bd4a452.htm
+2027-01-02 | bnu-csc-graduate-2027 | الصين | ALL | https://international.bnu.edu.cn/user/sysNews/detail/30
+2027-01-02 | dhu-csc-high-level-postgraduate-2027 | الصين | ALL | https://iec.dhu.edu.cn/2022/1125/c5080a318639/page.htm
+2027-01-02 | sustech-csc-postgraduate-2027 | الصين | ALL | https://cse.sustech.edu.cn/en/graduate/3796.html
+2027-01-02 | njmu-csc-university-program-masters-2027 | الصين | ALL | https://xxgk.njmu.edu.cn/2026/0120/c20186a297053/page.htm
 2027-01-01 | hit-csc-high-level-postgraduate-2027 | الصين | ALL | https://studyathit.hit.edu.cn/18366/list.htm
 2027-01-01 | xjtu-csc-high-level-graduate-2027 | الصين | ALL | https://sie.xjtu.edu.cn/en/info/1020/3291.htm
 2027-01-01 | xmu-csc-high-level-silk-road-2027 | الصين | ALL | https://admissions.xmu.edu.cn/info/1038/1863.htm

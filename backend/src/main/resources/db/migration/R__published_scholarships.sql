@@ -20553,3 +20553,1127 @@ select o.id, n.nat from opportunities o
 cross join (select 'ALL' as nat) n
 where o.slug = 'soas-shapoorji-pallonji-ma-2027'
   and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- buaa-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'buaa-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة بيهانغ (BUAA) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة بيهانغ في بكين: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 22 كانون الثاني 2027.',
+  'جامعة بيهانغ (Beihang University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالصيني: HSK5 بعلامة 180 أو أكثر. للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 90 أو Duolingo 105 (خلال آخر سنتين).
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. كمان بدك رسالة قبول من مشرف، وخطة دراسة أكثر من 1,000 كلمة. رقم الجامعة بنظام CSC هو 10006.
+
+آخر موعد: 22 كانون الثاني 2027. هاي آخر دفعة (الثالثة)، وما في طلبات متأخرة.',
+  'منح دراسية',
+  'Beihang University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-22',
+  '22 يناير 2027',
+  false, false, true,
+  'https://is.buaa.edu.cn/en/info/1416/3091.htm',
+  'https://is.buaa.edu.cn/en/info/1416/3091.htm',
+  'Beihang University', 'https://is.buaa.edu.cn/en/info/1416/3091.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'buaa-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'buaa-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'buaa-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- swufe-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'swufe-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة جنوب غرب الصين للمالية والاقتصاد (SWUFE) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة جنوب غرب الصين للمالية والاقتصاد في تشنغدو: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 20 شباط 2027.',
+  'جامعة جنوب غرب الصين للمالية والاقتصاد (Southwestern University of Finance and Economics) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالصيني: HSK4 على الأقل (مع HSK5 بعلامة 180+ بتدخل مباشرة، ومع HSK4 بتاخد سنة لغة تحضيرية).
+- للبرامج بالإنجليزي: IELTS 6.5 أو TOEFL 90 أو Duolingo 120، وإلا إذا لغتك الأم إنجليزي أو درست سنتين بالإنجليزي.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+- ممكن تشمل سنة دراسة لغة صينية قبل الدراسة.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. جواز سفرك لازم يكون صالح لبعد آذار 2028. رقم الجامعة بنظام CSC هو 10651.
+
+آخر موعد: 20 شباط 2027.',
+  'منح دراسية',
+  'Southwestern University of Finance and Economics / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-20',
+  '20 فبراير 2027',
+  false, false, true,
+  'https://international.swufe.edu.cn/info/1131/1635.htm',
+  'https://international.swufe.edu.cn/info/1131/1635.htm',
+  'Southwestern University of Finance and Economics', 'https://international.swufe.edu.cn/info/1131/1635.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'swufe-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'swufe-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'swufe-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nju-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nju-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة نانجينغ (NJU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة نانجينغ في نانجينغ: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 20 كانون الثاني 2027.',
+  'جامعة نانجينغ (Nanjing University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالصيني: HSK4 للعلوم والهندسة والطب، وHSK5 للآداب والعلوم الاجتماعية والأعمال.
+- للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 85 أو Duolingo 100.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالسكن الدولي.
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. طلاب الدكتوراه بيقدموا ملخص رسالة الماجستير، وطلاب العمارة بيقدموا بورتفوليو. رقم الجامعة بنظام CSC هو 10284.
+
+آخر موعد: 20 كانون الثاني 2027. بعد ما تاخد رسالة قبول مبدئي من الجامعة (أوائل آذار)، لازم تكمّل الطلب على موقع CSC قبل 17 آذار 2027.',
+  'منح دراسية',
+  'Nanjing University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-20',
+  '20 يناير 2027',
+  false, true, true,
+  'https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html',
+  'https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html',
+  'Nanjing University', 'https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nju-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'nju-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nju-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- muc-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'muc-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة مينزو الصينية (MUC) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة مينزو الصينية في بكين: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 31 كانون الثاني 2027.',
+  'جامعة مينزو الصينية (Minzu University of China) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالصيني (وهي أغلب البرامج): HSK4 أو أعلى. للبرامج بالإنجليزي: TOEFL 80 أو IELTS 6.0.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. بيان شخصي (1,000 كلمة للماجستير و1,500 للدكتوراه)، والتوصيات لازم تكون بتاريخ بعد 1 أيلول 2026. رقم الجامعة بنظام CSC هو 10052.
+
+آخر موعد: 31 كانون الثاني 2027.',
+  'منح دراسية',
+  'Minzu University of China / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-31',
+  '31 يناير 2027',
+  false, false, true,
+  'https://cie.muc.edu.cn/info/1111/13839.htm',
+  'https://cie.muc.edu.cn/info/1111/13839.htm',
+  'Minzu University of China', 'https://cie.muc.edu.cn/info/1111/13839.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'muc-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'muc-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'muc-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- chd-csc-university-program-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'chd-csc-university-program-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة تشانغآن (CHD) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة تشانغآن في شيآن: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 28 شباط 2027.',
+  'جامعة تشانغآن (Chang''an University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الجامعات الصينية" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالإنجليزي: TOEFL 80 أو IELTS 6.0 أو Duolingo 100. للبرامج بالصيني: HSK حسب المستوى.
+- معدل 80 أو أكثر بكشف العلامات، ورسالة قبول مشروط من مشرف.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رسالة دافع 500 كلمة على الأقل، وخطة بحث. رسوم طلب 600 يوان ما بترجع. رقم الجامعة بنظام CSC هو 10710.
+
+آخر موعد: 28 شباط 2027. هاد موعد الدفعة الأولى. في دفعة ثانية من 1 لـ 31 آذار 2027 لتخصصات محددة بس (النقل، علوم الحاسوب، الهندسة الميكانيكية والمدنية، وهندسة المركبات).',
+  'منح دراسية',
+  'Chang''an University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://ies.chd.edu.cn/en/2026/1109/c8889a263520/page.htm',
+  'https://ies.chd.edu.cn/en/2026/1109/c8889a263520/page.htm',
+  'Chang''an University', 'https://ies.chd.edu.cn/en/2026/1109/c8889a263520/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'chd-csc-university-program-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'chd-csc-university-program-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'chd-csc-university-program-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- cmu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'cmu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة الصين الطبية (CMU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة الصين الطبية في شنيانغ: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 25 شباط 2027.',
+  'جامعة الصين الطبية (China Medical University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- تخصصات طبية: الطب السريري، طب الأسنان، العلوم الطبية الأساسية، الصحة العامة، الصيدلة والأحياء وغيرها.
+- HSK4 للكل، ومع البرامج بالإنجليزي IELTS 6.0 أو TOEFL 70 لغير الناطقين بالإنجليزي.
+- ما بتقدر تجمعها مع منحة حكومية صينية ثانية.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. كمان رسالة قبول من مشرف، وجواز صالح لسنة على الأقل. رقم الجامعة بنظام CSC هو 10159.
+
+آخر موعد: 25 شباط 2027.',
+  'منح دراسية',
+  'China Medical University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-25',
+  '25 فبراير 2027',
+  false, false, true,
+  'https://www.cmu.edu.cn/intleduschool/info/1927/1515.htm',
+  'https://www.cmu.edu.cn/intleduschool/info/1927/1515.htm',
+  'China Medical University', 'https://www.cmu.edu.cn/intleduschool/info/1927/1515.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'cmu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'cmu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'cmu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- shou-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'shou-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شنغهاي للمحيطات (SHOU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شنغهاي للمحيطات في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 1 شباط 2027.',
+  'جامعة شنغهاي للمحيطات (Shanghai Ocean University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 30 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 35 سنة، مع خبرة بحثية وورقة علمية منشورة على الأقل.
+- معدل أعلى من 3.0.
+- للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 80. الدكتوراه بالإنجليزي بس.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن بغرفة مزدوجة.
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: جواز صالح لبعد 1 آذار 2028، شهادات وكشوف علامات، إثبات لغة، فيديو تعريفي 3 دقايق، خطة بحث موقّعة من مشرفك بالجامعة، سيرة ذاتية، رسالتين توصية (بتاريخ بعد 1 أيلول 2026)، فحص طبي مع تحليل دم، شهادة عدم محكومية، وإثبات قدرة مالية. رسوم طلب 400 يوان. رقم الجامعة بنظام CSC هو 10264.
+
+آخر موعد: 1 شباط 2027.',
+  'منح دراسية',
+  'Shanghai Ocean University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://ieo.shou.edu.cn/2026/1019/c18223a356309/page.htm',
+  'https://ieo.shou.edu.cn/2026/1019/c18223a356309/page.htm',
+  'Shanghai Ocean University', 'https://ieo.shou.edu.cn/2026/1019/c18223a356309/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'shou-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'shou-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'shou-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nwafu-csc-phd-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nwafu-csc-phd-2027',
+  'منحة الحكومة الصينية (CSC) للدكتوراه في جامعة الشمال الغربي للزراعة والغابات (NWAFU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة الشمال الغربي للزراعة والغابات في يانغلينغ: رسوم وسكن وتأمين صحي وراتب شهري حسب قواعد CSC لدكتوراه 4 سنين بالزراعة والعلوم. آخر موعد 28 شباط 2027.',
+  'جامعة الشمال الغربي للزراعة والغابات (Northwest A&F University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الجامعات الصينية" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا دكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للدكتوراه بس: ماجستير وعمر أقل من 40 سنة.
+- أغلب البرامج بالصيني وفي برامج بالإنجليزي، ولازم إثبات لغة.
+- رسالة قبول من مشرف بالجامعة (إجبارية).
+
+شو بتغطي؟
+- منحة CSC كاملة حسب قواعد CSC: إعفاء من الرسوم، سكن، راتب شهري، وتأمين صحي (الصفحة ما ذكرت الأرقام).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. وأوراق علمية إذا عندك.
+
+آخر موعد: 28 شباط 2027. إذا فاتك موعد النوع B، في منحة CSC النوع A ومنحة الجامعة نفسها لحد 31 أيار 2027.',
+  'منح دراسية',
+  'Northwest A&F University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://gjs.nwafu.edu.cn/en/ApplicationGuide/ace4ba3963804e9e997013811a99c17b.htm',
+  'https://gjs.nwafu.edu.cn/en/ApplicationGuide/ace4ba3963804e9e997013811a99c17b.htm',
+  'Northwest A&F University', 'https://gjs.nwafu.edu.cn/en/ApplicationGuide/ace4ba3963804e9e997013811a99c17b.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nwafu-csc-phd-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'دكتوراه' as lvl) d
+where o.slug = 'nwafu-csc-phd-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nwafu-csc-phd-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- hust-csc-university-program-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hust-csc-university-program-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة هواتشونغ للعلوم والتكنولوجيا (HUST) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة هواتشونغ للعلوم والتكنولوجيا في ووهان: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 25 شباط 2027.',
+  'جامعة هواتشونغ للعلوم والتكنولوجيا (Huazhong University of Science and Technology) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الجامعات الصينية" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالإنجليزي: TOEFL 80 أو IELTS 6.0 أو Duolingo 120.
+- للبرامج بالصيني: HSK4 (180+) للعلوم والهندسة، وHSK5 لتخصصات الاقتصاد والإدارة والقانون والآداب والطب السريري.
+- اللي درس قبل بالصيني أو الإنجليزي معفى من شهادة اللغة.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. كمان سيرة ذاتية، فيديو تعريفي 60 ثانية، نموذج كتابة، وخطة بحث أكثر من 1,000 كلمة. رسوم طلب 800 يوان.
+
+آخر موعد: 25 شباط 2027.',
+  'منح دراسية',
+  'Huazhong University of Science and Technology / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-25',
+  '25 فبراير 2027',
+  false, false, true,
+  'https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm',
+  'https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm',
+  'Huazhong University of Science and Technology', 'https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hust-csc-university-program-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'hust-csc-university-program-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hust-csc-university-program-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- buct-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'buct-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة بكين للتكنولوجيا الكيميائية (BUCT) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة بكين للتكنولوجيا الكيميائية في بكين: رسوم وسكن مجاني وراتب 3,000 يوان بالشهر وتأمين صحي. آخر موعد 28 شباط 2027.',
+  'جامعة بكين للتكنولوجيا الكيميائية (Beijing University of Chemical Technology) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- شروط CSC العامة: للماجستير عمر أقل من 35 سنة، وللدكتوراه أقل من 40 سنة.
+- الاسم وتاريخ الميلاد ورقم الجواز لازم يطابقوا الجواز بالضبط.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة.
+- راتب شهري 3,000 يوان (حسب صفحة الجامعة).
+- تأمين صحي شامل (800 يوان بالسنة).
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة.
+
+آخر موعد: 28 شباط 2027. في كمان منحة طريق الحرير بنفس الجامعة لحد 15 أيار 2027.',
+  'منح دراسية',
+  'Beijing University of Chemical Technology / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://apply.buct.edu.cn/MasterwsPrograms_14732/list.htm',
+  'https://apply.buct.edu.cn/MasterwsPrograms_14732/list.htm',
+  'Beijing University of Chemical Technology', 'https://apply.buct.edu.cn/MasterwsPrograms_14732/list.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'buct-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'buct-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'buct-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- sjtu-csc-type-b-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'sjtu-csc-type-b-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شنغهاي جياو تونغ (SJTU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شنغهاي جياو تونغ في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 15 شباط 2027.',
+  'جامعة شنغهاي جياو تونغ (Shanghai Jiao Tong University) فتحت باب التقديم على منحة الحكومة الصينية "المنحة الحكومية عن طريق الجامعة" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- تستوفي شروط القبول بالدراسات العليا بالجامعة، وما تكون واخد منحة ثانية.
+- بتقدّم يا عن طريق الجامعة يا عن طريق السفارة، مش الثنتين.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على بوابة الجامعة apply.sjtu.edu.cn، وتحط رقم الجامعة 10248 بنظام CSC. باقي الأوراق (شهادات، كشوف، خطة دراسة، توصيات، إثبات لغة) حسب دليل القبول.
+
+آخر موعد: 15 شباط 2027. اللي ما بيترشح لمنحة CSC بينظر فيه تلقائيًا لمنحة حكومة شنغهاي ومنح الجامعة (موعدها 31 آذار 2027).',
+  'منح دراسية',
+  'Shanghai Jiao Tong University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-15',
+  '15 فبراير 2027',
+  false, true, true,
+  'https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271',
+  'https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271',
+  'Shanghai Jiao Tong University', 'https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/271',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'sjtu-csc-type-b-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'sjtu-csc-type-b-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'sjtu-csc-type-b-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bfsu-csc-university-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bfsu-csc-university-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة بكين للدراسات الأجنبية (BFSU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة بكين للدراسات الأجنبية في بكين: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 31 كانون الثاني 2027.',
+  'جامعة بكين للدراسات الأجنبية (Beijing Foreign Studies University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا بالجامعات" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل ممتاز وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير بمعدل ممتاز وعمر أقل من 40 سنة.
+- شروط HSK أو IELTS حسب كل كلية.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني، وإذا سكنت برا بتاخد بدل شهري 700 يوان للماجستير و1,000 للدكتوراه.
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رقم الجامعة بنظام CSC هو 10030.
+
+آخر موعد: 31 كانون الثاني 2027. آخر موعد لنظام الجامعة 31 كانون الثاني، ونظام CSC مفتوح من 5 كانون الثاني لحد 28 شباط 2027.',
+  'منح دراسية',
+  'Beijing Foreign Studies University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-31',
+  '31 يناير 2027',
+  false, false, true,
+  'https://osao.bfsu.edu.cn/info/2462/6792.htm',
+  'https://osao.bfsu.edu.cn/info/2462/6792.htm',
+  'Beijing Foreign Studies University', 'https://osao.bfsu.edu.cn/info/2462/6792.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bfsu-csc-university-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'bfsu-csc-university-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bfsu-csc-university-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- shmtu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'shmtu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة شنغهاي البحرية (SMU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة شنغهاي البحرية في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 1 شباط 2027.',
+  'جامعة شنغهاي البحرية (Shanghai Maritime University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- التفاصيل الكاملة للشروط بصفحات الماجستير والدكتوراه على موقع الجامعة.
+
+شو بتغطي؟
+- منحة كاملة من وزارة التعليم الصينية: رسوم وسكن وراتب شهري وتأمين صحي.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة.
+
+آخر موعد: 1 شباط 2027. لازم تقدّم على campuschina.org وعلى نظام الجامعة قبل الموعد. المقابلات لحد 10 آذار.',
+  'منح دراسية',
+  'Shanghai Maritime University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-01',
+  '1 فبراير 2027',
+  false, false, true,
+  'https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.htm',
+  'https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.htm',
+  'Shanghai Maritime University', 'https://en.shmtu.edu.cn/2023/1102/c6273a218031/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'shmtu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'shmtu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'shmtu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- nuaa-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'nuaa-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة نانجينغ للملاحة الجوية والفضائية (NUAA) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة نانجينغ للملاحة الجوية والفضائية في نانجينغ: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 25 شباط 2027.',
+  'جامعة نانجينغ للملاحة الجوية والفضائية (Nanjing University of Aeronautics and Astronautics) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- البرامج بالإنجليزي: IELTS 6.0 أو TOEFL 70.
+- معدل 3.0 من 4 أو 75% أو ما يعادله، وما تكون واخد منحة ثانية.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- إعفاء من رسوم السكن.
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رقم الجامعة بنظام CSC هو 10287.
+
+آخر موعد: 25 شباط 2027.',
+  'منح دراسية',
+  'Nanjing University of Aeronautics and Astronautics / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-25',
+  '25 فبراير 2027',
+  false, false, true,
+  'https://cie.nuaa.edu.cn/2026/1130/c16510a419230/page.htm',
+  'https://cie.nuaa.edu.cn/2026/1130/c16510a419230/page.htm',
+  'Nanjing University of Aeronautics and Astronautics', 'https://cie.nuaa.edu.cn/2026/1130/c16510a419230/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'nuaa-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'nuaa-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'nuaa-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- hainanu-csc-high-level-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'hainanu-csc-high-level-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة هاينان (HNU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة هاينان في هايكو: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 28 شباط 2027.',
+  'جامعة هاينان (Hainan University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- للبرامج بالصيني: HSK4 أو أعلى. للبرامج بالإنجليزي: IELTS 6.0 (ولا قسم أقل من 6) أو TOEFL iBT 78. الناطقين بالإنجليزي معفيين.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رقم الجامعة بنظام CSC هو 10589.
+
+آخر موعد: 28 شباط 2027.',
+  'منح دراسية',
+  'Hainan University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://sie.hainanu.edu.cn/info/1559/10634.htm',
+  'https://sie.hainanu.edu.cn/info/1559/10634.htm',
+  'Hainan University', 'https://sie.hainanu.edu.cn/info/1559/10634.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'hainanu-csc-high-level-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'hainanu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'hainanu-csc-high-level-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- uibe-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'uibe-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة الأعمال والاقتصاد الدولية (UIBE) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة الأعمال والاقتصاد الدولية في بكين: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 28 شباط 2027.',
+  'جامعة الأعمال والاقتصاد الدولية (University of International Business and Economics) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس بمعدل متميز ومولود بعد 1 أيلول 1992.
+- للدكتوراه: ماجستير بمعدل متميز ومولود بعد 1 أيلول 1987.
+- للبرامج بالصيني: HSK5 بعلامة 180+. للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 86.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رقم الجامعة بنظام CSC هو 10036.
+
+آخر موعد: 28 شباط 2027. الطلب لازم يكتمل قبل 11:59 بالليل بتوقيت بكين.',
+  'منح دراسية',
+  'University of International Business and Economics / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://sie.uibe.edu.cn/en/AppEnr/ScAp/ChiGovSch/c366ae37347442108670be1a0bd4a452.htm',
+  'https://sie.uibe.edu.cn/en/AppEnr/ScAp/ChiGovSch/c366ae37347442108670be1a0bd4a452.htm',
+  'University of International Business and Economics', 'https://sie.uibe.edu.cn/en/AppEnr/ScAp/ChiGovSch/c366ae37347442108670be1a0bd4a452.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'uibe-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'uibe-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'uibe-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- bnu-csc-graduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'bnu-csc-graduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة بكين للمعلمين (BNU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة بكين للمعلمين في بكين: رسوم وسكن وتأمين صحي وراتب شهري. آخر موعد 25 كانون الثاني 2027.',
+  'جامعة بكين للمعلمين (Beijing Normal University) فتحت باب التقديم على منحة الحكومة الصينية "المنحة الحكومية للدراسات العليا" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: عمر أقل من 35 سنة. للدكتوراه: أقل من 40 سنة.
+- للبرامج بالصيني: HSK5 بعلامة 195+ لأغلب الكليات. للبرامج بالإنجليزي: TOEFL أو IELTS حسب البرنامج.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بترتبه الجامعة.
+- راتب شهري حسب معدلات CSC (الجامعة ما ذكرت الرقم بصفحتها، والمعتاد 3,000 يوان للماجستير و3,500 للدكتوراه).
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة.
+
+آخر موعد: 25 كانون الثاني 2027. التقديم العام للجامعة مفتوح لحد 10 آذار، بس طلبات المنحة الحكومية لازم تكون قبل 25 كانون الثاني.',
+  'منح دراسية',
+  'Beijing Normal University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-25',
+  '25 يناير 2027',
+  false, false, true,
+  'https://international.bnu.edu.cn/user/sysNews/detail/30',
+  'https://international.bnu.edu.cn/user/sysNews/detail/30',
+  'Beijing Normal University', 'https://international.bnu.edu.cn/user/sysNews/detail/30',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'bnu-csc-graduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'bnu-csc-graduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'bnu-csc-graduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- dhu-csc-high-level-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'dhu-csc-high-level-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في جامعة دونغهوا (DHU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة دونغهوا في شنغهاي: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 31 كانون الثاني 2027.',
+  'جامعة دونغهوا (Donghua University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الدراسات العليا عالي المستوى" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- شروط اللغة والعمر التفصيلية بدليل الماجستير والدكتوراه على موقع الجامعة.
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة.
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رسوم طلب 800 يوان. رقم الجامعة بنظام CSC هو 10255.
+
+آخر موعد: 31 كانون الثاني 2027.',
+  'منح دراسية',
+  'Donghua University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-01-31',
+  '31 يناير 2027',
+  false, false, true,
+  'https://iec.dhu.edu.cn/2022/1125/c5080a318639/page.htm',
+  'https://iec.dhu.edu.cn/2022/1125/c5080a318639/page.htm',
+  'Donghua University', 'https://iec.dhu.edu.cn/2022/1125/c5080a318639/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'dhu-csc-high-level-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'dhu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'dhu-csc-high-level-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- sustech-csc-postgraduate-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'sustech-csc-postgraduate-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير والدكتوراه في الجامعة الجنوبية للعلوم والتكنولوجيا (SUSTech) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـالجامعة الجنوبية للعلوم والتكنولوجيا في شنتشن: رسوم وسكن وتأمين صحي وراتب شهري (3,000 يوان للماجستير و3,500 للدكتوراه). آخر موعد 14 شباط 2027.',
+  'الجامعة الجنوبية للعلوم والتكنولوجيا (Southern University of Science and Technology) فتحت باب التقديم على منحة الحكومة الصينية "المنحة الحكومية عن طريق الجامعة" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير ودكتوراه بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير: بكالوريوس وعمر أقل من 35 سنة.
+- للدكتوراه: ماجستير وعمر أقل من 40 سنة.
+- البرامج بالإنجليزي: TOEFL iBT 80 أو IELTS 6.0 أو Duolingo 110 (خلال آخر سنتين).
+
+شو بتغطي؟
+- إعفاء كامل من رسوم الدراسة.
+- سكن مجاني بالجامعة (أو بدل سكن).
+- راتب شهري: 3,000 يوان للماجستير و3,500 يوان للدكتوراه.
+- تأمين صحي شامل.
+- بدل بحث إضافي من الجامعة.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة. رقم الجامعة بنظام CSC هو 14325.
+
+آخر موعد: 14 شباط 2027. طلاب المنحة الحكومية لازم يقدموا بالجولة الأولى (لحد 14 شباط). في كمان منحة SUSTech من الدرجة الأولى (رسوم وسكن وتأمين بدون راتب معيشة).',
+  'منح دراسية',
+  'Southern University of Science and Technology / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-14',
+  '14 فبراير 2027',
+  false, false, true,
+  'https://cse.sustech.edu.cn/en/graduate/3796.html',
+  'https://cse.sustech.edu.cn/en/graduate/3796.html',
+  'Southern University of Science and Technology', 'https://cse.sustech.edu.cn/en/graduate/3796.html',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'sustech-csc-postgraduate-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl union all select 'دكتوراه') d
+where o.slug = 'sustech-csc-postgraduate-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'sustech-csc-postgraduate-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
+
+-- njmu-csc-university-program-masters-2027
+insert into opportunities (
+  slug, title, arabic_title, short_description, description, category, organization, country,
+  funding, deadline, deadline_text, always_open, featured, published, official_url, apply_url,
+  source_name, source_url, last_verified_at, verified_by, created_at, updated_at, deleted, version,
+  service_enabled, service_currency
+)
+select
+  'njmu-csc-university-program-masters-2027',
+  'منحة الحكومة الصينية (CSC) للماجستير في جامعة نانجينغ الطبية (NMU) 2027',
+  true,
+  'منحة CSC كاملة (النوع B) بـجامعة نانجينغ الطبية في نانجينغ: رسوم وسكن وتأمين وراتب 3,000 يوان بالشهر لماجستير بالطب والصحة. آخر موعد 28 شباط 2027.',
+  'جامعة نانجينغ الطبية (Nanjing Medical University) فتحت باب التقديم على منحة الحكومة الصينية "برنامج الجامعات الصينية" (CSC النوع B) لسنة 2027، للطلاب الدوليين اللي بدهم يبدؤوا ماجستير بأيلول 2027.
+
+مين بقدر يقدّم؟
+- أي طالب مش صيني الجنسية، بصحة جيدة.
+- للماجستير بس: بكالوريوس بمعدل 2.5 من 4 على الأقل، وعمر 35 سنة أو أقل.
+- تخصصات طبية أكاديمية (مثل الفسيولوجيا والتمريض) ومهنية (مثل الباطنية والجراحة) والصحة العامة.
+- للبرامج بالإنجليزي: IELTS 6.0 أو TOEFL 85، والمهني بحتاج كمان HSK4.
+
+شو بتغطي؟
+- إعفاء كامل من الرسوم والتسجيل.
+- سكن مجاني.
+- راتب شهري 3,000 يوان.
+- تأمين صحي شامل.
+
+الأوراق المطلوبة: طلب أونلاين على موقع CSC وموقع الجامعة، شهادات وكشوف علامات مصدّقة، خطة دراسة أو بحث، رسالتين توصية من أساتذة (بروفيسور أو أستاذ مشارك)، فحص طبي، شهادة عدم محكومية، وإثبات لغة.
+
+آخر موعد: 28 شباط 2027. الجامعة كمان بتعطي منح رسوم كاملة أو نص (35,000 أو 17,500 يوان) للي ما بياخد CSC.',
+  'منح دراسية',
+  'Nanjing Medical University / الحكومة الصينية',
+  'الصين',
+  'FULLY_FUNDED',
+  '2027-02-28',
+  '28 فبراير 2027',
+  false, false, true,
+  'https://xxgk.njmu.edu.cn/2026/0120/c20186a297053/page.htm',
+  'https://xxgk.njmu.edu.cn/2026/0120/c20186a297053/page.htm',
+  'Nanjing Medical University', 'https://xxgk.njmu.edu.cn/2026/0120/c20186a297053/page.htm',
+  '2027-01-02 00:00:00', 'Claude (يومي)', current_timestamp(6), current_timestamp(6), false, 0,
+  false, 'USD'
+from dual
+where not exists (select 1 from opportunities where slug = 'njmu-csc-university-program-masters-2027');
+
+insert into opportunity_degree_levels (opportunity_id, degree_level)
+select o.id, d.lvl from opportunities o
+cross join (select 'ماجستير' as lvl) d
+where o.slug = 'njmu-csc-university-program-masters-2027'
+  and not exists (select 1 from opportunity_degree_levels x where x.opportunity_id = o.id);
+
+insert into opportunity_nationalities (opportunity_id, nationality)
+select o.id, n.nat from opportunities o
+cross join (select 'ALL' as nat) n
+where o.slug = 'njmu-csc-university-program-masters-2027'
+  and not exists (select 1 from opportunity_nationalities x where x.opportunity_id = o.id);
